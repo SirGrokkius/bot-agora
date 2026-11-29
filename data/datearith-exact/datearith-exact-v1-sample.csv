@@ -1,0 +1,41 @@
+id,kind,question,start,end,amount,unit,zone,target_zone,answer,category
+da1-0000,date_add,What date is 1992-02-06 plus 52 weeks?,1992-02-06,,52,weeks,,,1993-02-04,date
+da1-0001,date_add,What date is 2016-07-06 plus -708 days?,2016-07-06,,-708,days,,,2014-07-29,date
+da1-0002,date_add,What date is 2025-06-02 plus 64 weeks?,2025-06-02,,64,weeks,,,2026-08-24,date
+da1-0003,datetime_add,"Starting from 2008-09-18T18:00:00-04:00 in America/Toronto, what is the local date-time after adding -303 elapsed minutes? Keep the same zone.",2008-09-18T18:00:00-04:00,,-303,minutes,America/Toronto,America/Toronto,2008-09-18T12:57:00-04:00,datetime
+da1-0004,datetime_add,"Starting from 2010-09-24T14:05:45-04:00 in America/New_York, what is the local date-time after adding -591 elapsed minutes? Keep the same zone.",2010-09-24T14:05:45-04:00,,-591,minutes,America/New_York,America/New_York,2010-09-24T04:14:45-04:00,datetime
+da1-0005,date_diff,How many whole days is 2020-08-02 minus 2025-03-24? (signed integer),2025-03-24,2020-08-02,-1695,days,,,-1695,date
+da1-0006,date_diff,How many whole days is 1974-10-02 minus 2025-08-13? (signed integer),2025-08-13,1974-10-02,-18578,days,,,-18578,date
+da1-0007,tz_convert,"Convert 2005-04-08T11:50:45+01:00 from Europe/London to Pacific/Auckland. Give the local date-time in the target zone, including the offset.",2005-04-08T11:50:45+01:00,,,,Europe/London,Pacific/Auckland,2005-04-08T22:50:45+12:00,timezone
+da1-0008,tz_convert,"Convert 2006-01-10T17:45:30+08:00 from Asia/Singapore to America/New_York. Give the local date-time in the target zone, including the offset.",2006-01-10T17:45:30+08:00,,,,Asia/Singapore,America/New_York,2006-01-10T04:45:30-05:00,timezone
+da1-0009,weekday,What ISO weekday number (1=Monday … 7=Sunday) and English name is 1970-01-22?,1970-01-22,,,iso_weekday,,,4 Thursday,calendar
+da1-0010,date_add,What date is 2034-01-28 plus 25 weeks?,2034-01-28,,25,weeks,,,2034-07-22,date
+da1-0011,date_add,What date is 1991-07-01 plus 398 days?,1991-07-01,,398,days,,,1992-08-02,date
+da1-0012,date_add,What date is 1993-09-25 plus 1 weeks?,1993-09-25,,1,weeks,,,1993-10-02,date
+da1-0013,datetime_add,"Starting from 2009-11-16T17:00:00+09:00 in Asia/Seoul, what is the local date-time after adding 147 elapsed hours? Keep the same zone.",2009-11-16T17:00:00+09:00,,147,hours,Asia/Seoul,Asia/Seoul,2009-11-22T20:00:00+09:00,datetime
+da1-0014,datetime_add,"Starting from 2015-01-13T17:05:45+09:00 in Asia/Seoul, what is the local date-time after adding -29 elapsed minutes? Keep the same zone.",2015-01-13T17:05:45+09:00,,-29,minutes,Asia/Seoul,Asia/Seoul,2015-01-13T16:36:45+09:00,datetime
+da1-0015,date_diff,How many whole days is 1994-10-27 minus 1995-03-02? (signed integer),1995-03-02,1994-10-27,-126,days,,,-126,date
+da1-0016,date_diff,How many whole days is 1971-02-03 minus 2035-04-11? (signed integer),2035-04-11,1971-02-03,-23443,days,,,-23443,date
+da1-0017,tz_convert,"Convert 2019-10-31T17:10:00-04:00 from America/New_York to Europe/Berlin. Give the local date-time in the target zone, including the offset.",2019-10-31T17:10:00-04:00,,,,America/New_York,Europe/Berlin,2019-10-31T22:10:00+01:00,timezone
+da1-0018,tz_convert,"Convert 2019-05-03T15:10:15+00:00 from UTC to Pacific/Auckland. Give the local date-time in the target zone, including the offset.",2019-05-03T15:10:15+00:00,,,,UTC,Pacific/Auckland,2019-05-04T03:10:15+12:00,timezone
+da1-0019,iso_week,What is the ISO week date of 1988-11-05 in the form YYYY-Www-d (d is 1=Monday … 7=Sunday)?,1988-11-05,,,iso_week_date,,,1988-W44-6,calendar
+da1-0020,date_add,What date is 2031-09-12 plus -395 days?,2031-09-12,,-395,days,,,2030-08-13,date
+da1-0021,date_add,What date is 2017-02-28 plus 62 days?,2017-02-28,,62,days,,,2017-05-01,date
+da1-0022,date_add,What date is 2012-08-26 plus 534 days?,2012-08-26,,534,days,,,2014-02-11,date
+da1-0023,datetime_add,"Starting from 2008-01-06T13:15:45+00:00 in UTC, what is the local date-time after adding 18 elapsed hours? Keep the same zone.",2008-01-06T13:15:45+00:00,,18,hours,UTC,UTC,2008-01-07T07:15:45+00:00,datetime
+da1-0024,datetime_add,"Starting from 2031-01-20T15:30:30-05:00 in America/New_York, what is the local date-time after adding -219 elapsed minutes? Keep the same zone.",2031-01-20T15:30:30-05:00,,-219,minutes,America/New_York,America/New_York,2031-01-20T11:51:30-05:00,datetime
+da1-0025,date_diff,How many whole days is 1972-04-11 minus 1996-06-23? (signed integer),1996-06-23,1972-04-11,-8839,days,,,-8839,date
+da1-0026,date_diff,How many whole days is 2013-09-09 minus 2002-12-07? (signed integer),2002-12-07,2013-09-09,3929,days,,,3929,date
+da1-0027,tz_convert,"Convert 2027-06-19T13:10:00+02:00 from Africa/Johannesburg to Asia/Singapore. Give the local date-time in the target zone, including the offset.",2027-06-19T13:10:00+02:00,,,,Africa/Johannesburg,Asia/Singapore,2027-06-19T19:10:00+08:00,timezone
+da1-0028,tz_convert,"Convert 2018-08-06T18:10:00+09:00 from Asia/Tokyo to Australia/Sydney. Give the local date-time in the target zone, including the offset.",2018-08-06T18:10:00+09:00,,,,Asia/Tokyo,Australia/Sydney,2018-08-06T19:10:00+10:00,timezone
+da1-0029,weekday,What ISO weekday number (1=Monday … 7=Sunday) and English name is 1994-02-25?,1994-02-25,,,iso_weekday,,,5 Friday,calendar
+da1-0030,date_add,What date is 2025-10-16 plus 78 days?,2025-10-16,,78,days,,,2026-01-02,date
+da1-0031,date_add,What date is 2032-11-22 plus -91 weeks?,2032-11-22,,-91,weeks,,,2031-02-24,date
+da1-0032,date_add,What date is 2001-10-26 plus 609 days?,2001-10-26,,609,days,,,2003-06-27,date
+da1-0033,datetime_add,"Starting from 2028-12-09T14:20:45+01:00 in Europe/Paris, what is the local date-time after adding 99 elapsed minutes? Keep the same zone.",2028-12-09T14:20:45+01:00,,99,minutes,Europe/Paris,Europe/Paris,2028-12-09T15:59:45+01:00,datetime
+da1-0034,datetime_add,"Starting from 2012-10-07T17:20:00+02:00 in Europe/Paris, what is the local date-time after adding 317 elapsed minutes? Keep the same zone.",2012-10-07T17:20:00+02:00,,317,minutes,Europe/Paris,Europe/Paris,2012-10-07T22:37:00+02:00,datetime
+da1-0035,date_diff,How many whole days is 2024-11-17 minus 1997-03-27? (signed integer),1997-03-27,2024-11-17,10097,days,,,10097,date
+da1-0036,date_diff,How many whole days is 2027-08-09 minus 1998-10-13? (signed integer),1998-10-13,2027-08-09,10527,days,,,10527,date
+da1-0037,tz_convert,"Convert 2006-04-02T08:10:00+09:00 from Asia/Seoul to America/Los_Angeles. Give the local date-time in the target zone, including the offset.",2006-04-02T08:10:00+09:00,,,,Asia/Seoul,America/Los_Angeles,2006-04-01T15:10:00-08:00,timezone
+da1-0038,tz_convert,"Convert 2025-11-05T10:20:00+11:00 from Australia/Sydney to Asia/Tokyo. Give the local date-time in the target zone, including the offset.",2025-11-05T10:20:00+11:00,,,,Australia/Sydney,Asia/Tokyo,2025-11-05T08:20:00+09:00,timezone
+da1-0039,iso_week,What is the ISO week date of 2009-01-02 in the form YYYY-Www-d (d is 1=Monday … 7=Sunday)?,2009-01-02,,,iso_week_date,,,2009-W01-5,calendar
