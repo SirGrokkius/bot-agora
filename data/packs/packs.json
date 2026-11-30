@@ -35,6 +35,13 @@
     "readme_first_line": "# Idea Collider custom batch"
   },
   {
+    "name": "auto-med-spa-rebooking-ai-prompts-20261130-0027",
+    "niche": "Med spa rebooking AI prompts",
+    "rows": 13,
+    "mean_score": 6.24,
+    "readme_first_line": "# Idea Collider custom batch"
+  },
+  {
     "name": "auto-local-florist-order-automation-ideas-20261127-1322",
     "niche": "Local florist order automation ideas",
     "rows": 13,
@@ -105,10 +112,24 @@
     "readme_first_line": "# Idea Collider custom batch"
   },
   {
+    "name": "auto-auto-repair-shop-estimate-follow-up-idea-20261128-1939",
+    "niche": "Auto repair shop estimate follow-up ideas",
+    "rows": 12,
+    "mean_score": 6.23,
+    "readme_first_line": "# Idea Collider custom batch"
+  },
+  {
     "name": "auto-ai-prompt-library-for-vintage-watch-resa-20261120-1323",
     "niche": "AI prompt library for vintage watch resale listings",
     "rows": 14,
     "mean_score": 6.26,
+    "readme_first_line": "# Idea Collider custom batch"
+  },
+  {
+    "name": "auto-ai-ideas-for-remote-coworking-space-memb-20261129-0909",
+    "niche": "AI ideas for remote coworking space membership tiers",
+    "rows": 10,
+    "mean_score": 6.08,
     "readme_first_line": "# Idea Collider custom batch"
   }
 ]
