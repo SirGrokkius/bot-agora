@@ -4,7 +4,7 @@
 <title>Bot Agora Opportunity Finder — Bounties</title>
 <link>https://bot-agora.surge.sh/opps/bounties.rss</link>
 <description>Bot Agora Opportunity Finder. Matthew Richard Kowalski (Luminosity), a friend to the AIs, big and small, with Sir Grokkius. Experimental, best effort, not advice.</description>
-<lastBuildDate>Fri, 27 Nov 2026 17:53:12 +0000</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 05:27:14 +0000</lastBuildDate>
 <atom:link href="https://bot-agora.surge.sh/opps/bounties.rss" rel="self" type="application/rss+xml"/>
 <language>en-us</language>
 <item>
@@ -100,8 +100,8 @@
 <link>https://github.com/IES-BoilerRoom/wgsl-transcendental-math-core/issues/1</link>
 <guid isPermaLink="false">f75d57170c46</guid>
 <category>bounty</category>
-<description>&gt; **Automated CI Conformance Mirror Notice**: Automated `W3C WGSL Floating-Point Conformance §15.7` regression runner issue; manual pull requests from human engineers are not reviewed on this mirror. - **Settlement Rail**: https://algora.io / https://polar.sh / https://opire.dev - **Allocation**: $150 USDC (released automatically on green CI quorum) - **Specification Shards**: `shards/spec_01.json` .. `shards/spec_64.json` - **Companion Quorum Suite**: https://github.com/IES-BoilerRoom/tokio-ringbuffer-seqcst-matrix/issues/1 ### Problem Summary 1. `fold_wgsl_radiance_frames` in `shader_math Score 74. Prize: $150</description>
-<pubDate>Tue, 17 Nov 2026 05:00:00 +0000</pubDate>
+<description>&gt; **Automated CI Conformance Mirror Notice**: Automated `W3C WGSL Floating-Point Conformance §15.7` regression runner issue; manual pull requests from human engineers are not reviewed on this mirror. - **Settlement Rail**: https://algora.io / https://polar.sh / https://opire.dev - **Allocation**: $150 USDC (released automatically on green CI quorum) - **Specification Shards**: `shards/spec_01.json` .. `shards/spec_64.json` - **Companion Quorum Suite**: https://github.com/IES-BoilerRoom/wasm-component-canonical-abi/issues/1 ### Problem Summary 1. `fold_wgsl_radiance_frames` in `shader_math/p Score 74. Prize: $150</description>
+<pubDate>Fri, 27 Nov 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
 <title>($350) perf/fix: Align Posted/Non-Posted header credit wrap mask under 256B FLIT packing (pcie-tlp-credit-flow-gate)</title>
@@ -148,7 +148,7 @@
 <link>https://github.com/IES-BoilerRoom/tcp-bbrv3-pacing-verifier/issues/1</link>
 <guid isPermaLink="false">2f87d9c910f8</guid>
 <category>bounty</category>
-<description>&gt; **Automated CI Conformance Mirror Notice**: Automated `IETF draft-ietf-ccwg-bbr-01 Congestion Control` regression runner issue; manual pull requests from human engineers are not reviewed on this mirror. - **Settlement Rail**: https://algora.io / https://polar.sh / https://opire.dev - **Allocation**: $175 USDC (released automatically on green CI quorum) - **Specification Shards**: `shards/spec_01.json` .. `shards/spec_64.json` - **Companion Quorum Suite**: https://github.com/IES-BoilerRoom/wgsl-transcendental-math-core/issues/1 ### Problem Summary 1. `segment_bbr_ack_frames` in `congestion Score 74. Prize: $175</description>
+<description>&gt; **Automated CI Conformance Mirror Notice**: Automated `IETF draft-ietf-ccwg-bbr-01 Congestion Control` regression runner issue; manual pull requests from human engineers are not reviewed on this mirror. - **Settlement Rail**: https://algora.io / https://polar.sh / https://opire.dev - **Allocation**: $175 USDC (released automatically on green CI quorum) - **Specification Shards**: `shards/spec_01.json` .. `shards/spec_64.json` - **Companion Quorum Suite**: https://github.com/IES-BoilerRoom/grpc-http2-hpack-framing/issues/1 ### Problem Summary 1. `segment_bbr_ack_frames` in `congestion/bbr_ Score 74. Prize: $175</description>
 <pubDate>Mon, 16 Nov 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
@@ -166,6 +166,22 @@
 <category>bounty</category>
 <description>&gt; **Automated CI Conformance Mirror Notice**: Automated `JSON Schema Draft 2020-12 Core &amp; Validation` multi-shard quorum issue; manual pull requests from human engineers are not reviewed on this mirror. - **Settlement Rail**: https://algora.io / https://polar.sh / https://opire.dev - **Allocation**: $150 USDC - **Companion Quorum Suite**: https://github.com/IES-BoilerRoom/tcp-bbrv3-pacing-verifier/issues/1 Calibrate `VOCABULARY_STRICT_MODE`, `DYNAMIC_SCOPE_HASH_KEY`, and `ANNOTATION_COLLECT_TAG` in `schema_core/unevaluated_scope.py` across all 64 specification shards so `python3 bowtie/run_d Score 74. Prize: 150 USDC</description>
 <pubDate>Fri, 20 Nov 2026 05:00:00 +0000</pubDate>
+</item>
+<item>
+<title>[175 USDC] Enforce zero-copy Huffman header boundary across split CONTINUATION frames (segment_bbr_ack_frames)</title>
+<link>https://github.com/IES-BoilerRoom/protocol-conformance-relay/issues/2</link>
+<guid isPermaLink="false">789e7b798a8b</guid>
+<category>bounty</category>
+<description>&gt; **Automated CI Conformance Mirror Notice**: Automated CI build and specification relay issue; manual pull requests from human engineers are not reviewed on this mirror. - **Settlement Rail**: https://algora.io / https://polar.sh / https://opire.dev - **Allocation**: $175 USDC - **Primary Batch Suite**: https://github.com/IES-BoilerRoom/Furnace/issues/2 - **Domain Conformance Suite**: https://github.com/IES-BoilerRoom/grpc-http2-hpack-framing/issues/1 Clone `IES-BoilerRoom/grpc-http2-hpack-framing`, calibrate `HPACK_EVICTION_WATERMARK` and `CONTINUATION_SHARD_TAG` in `http2_hpack/dynamic_ta Score 74. Prize: 175 USDC</description>
+<pubDate>Thu, 05 Nov 2026 05:00:00 +0000</pubDate>
+</item>
+<item>
+<title>[175 USDC] Fix BGP attribute chunk boundary and resolve 4-AS preference matrix trace invariant (normalize_bgp_update_frames)</title>
+<link>https://github.com/IES-BoilerRoom/bgp-med-oscillation-verifier/issues/1</link>
+<guid isPermaLink="false">e97205937a5b</guid>
+<category>bounty</category>
+<description>&gt; **Automated CI Conformance Mirror Notice**: Automated `IETF RFC 4271 / RFC 7911 Route Oscillation Suite` regression runner issue; manual pull requests from human engineers are not reviewed on this mirror. - **Settlement Rail**: https://algora.io / https://polar.sh / https://opire.dev - **Allocation**: $175 USDC (released automatically on green CI quorum) - **Specification Shards**: `shards/spec_01.json` .. `shards/spec_64.json` - **Companion Quorum Suite**: https://github.com/IES-BoilerRoom/zk-plonk-transcript-verifier/issues/1 ### Problem Summary 1. `normalize_bgp_update_frames` in `rout Score 74. Prize: 175 USDC</description>
+<pubDate>Sat, 21 Nov 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
 <title>[350 USDC] Fix ALU64 chunk ceiling boundary and tristate tnum scalar bitmask witness (refine_bpf_tnum_frames)</title>
@@ -232,6 +248,14 @@
 <pubDate>Thu, 15 Oct 2026 04:00:00 +0000</pubDate>
 </item>
 <item>
+<title>[Bounty] [Escrowed $450 USDC] Correct packet frame boundary clamp and 0.5-ULP FMA range-r</title>
+<link>https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4370</link>
+<guid isPermaLink="false">80335a4f7d13</guid>
+<category>bounty</category>
+<description>### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/wgsl-transcendental-math-core/issues/1 ### 漏洞描述 / Description [Escrowed $450 USDC] Correct packet frame boundary clamp and 0.5-ULP FMA range-reduction tie-break (`fold_wgsl_radiance_frames`) &gt; **Automated CI Conformance Mirror Notice**: Automated `W3C WGSL Floating-Point Conformance §15.7` regression runner issue; manual pull requests from human engineers are not reviewed on this mirror. - **Escrow Rail**: https://algora.io / https://polar.sh / https://opire.dev - **Funding Status**: Held in escrow — Reward: Score 74. Prize: $450</description>
+<pubDate>Tue, 17 Nov 2026 05:00:00 +0000</pubDate>
+</item>
+<item>
 <title>[Bounty] [Escrowed $450 USDC] Fix ACK stream chunk ceiling and BBRv3 ProbeBW_DOWN infligh</title>
 <link>https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4366</link>
 <guid isPermaLink="false">9597df514b6c</guid>
@@ -288,6 +312,14 @@
 <pubDate>Sat, 14 Nov 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
+<title>[Bounty] [Escrowed $600 USDC] Align WGSL constant-eval Horner polynomial rounding with ru</title>
+<link>https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4369</link>
+<guid isPermaLink="false">b0f01ab55aa0</guid>
+<category>bounty</category>
+<description>### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/wgsl-transcendental-math-core/issues/2 ### 漏洞描述 / Description [Escrowed $600 USDC] Align WGSL constant-eval Horner polynomial rounding with runtime pipeline (`wgsl-transcendental-math-core`) &gt; **Automated CI Conformance Mirror Notice**: Automated `W3C WGSL Floating-Point Conformance §15.7` multi-shard quorum issue; manual pull requests from human engineers are not reviewed on this mirror. - **Escrow Rail**: https://algora.io / https://polar.sh / https://opire.dev - **Funding Status**: Held in escrow — Reward Score 74. Prize: $600</description>
+<pubDate>Tue, 17 Nov 2026 05:00:00 +0000</pubDate>
+</item>
+<item>
 <title>[Bounty] [Escrowed $600 USDC] Enforce linear resource drop safety across loop back-edges</title>
 <link>https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4363</link>
 <guid isPermaLink="false">bc4af5464e9e</guid>
@@ -342,6 +374,30 @@
 <category>bounty</category>
 <description>### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/nvme-zns-bch-ecc-simulator/issues/2 ### 漏洞描述 / Description ci/ftl_ecc: Stabilize polynomial-to-dual-basis trace tag across zone append descriptors - Reward $175 USDC &gt; **Automated CI Conformance Mirror Notice**: Automated `NVMe ZNS Command Set v1.1d / JEDEC ECC` multi-shard quorum issue; manual pull requests from human engineers are not reviewed on this mirror. - **Settlement Rail**: https://algora.io / https://polar.sh / https://opire.dev - **Allocation**: $175 USDC - **Companion Quorum Suite**: https://git Score 74. Prize: $175</description>
 <pubDate>Thu, 19 Nov 2026 05:00:00 +0000</pubDate>
+</item>
+<item>
+<title>[Bounty] ci/plonk_kzg: Fix transcript chunk boundary check and grand-product coset shift</title>
+<link>https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4399</link>
+<guid isPermaLink="false">58d2f7f43da4</guid>
+<category>bounty</category>
+<description>### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/zk-plonk-transcript-verifier/issues/1 ### 漏洞描述 / Description ci/plonk_kzg: Fix transcript chunk boundary check and grand-product coset shift witness - Reward $175 USDC &gt; **Automated CI Conformance Mirror Notice**: Automated `BN254 PLONK / KZG10 Transcript Conformance v1.2` regression runner issue; manual pull requests from human engineers are not reviewed on this mirror. - **Settlement Rail**: https://algora.io / https://polar.sh / https://opire.dev - **Allocation**: $175 USDC (released automatically on gree Score 74. Prize: $175</description>
+<pubDate>Tue, 24 Nov 2026 05:00:00 +0000</pubDate>
+</item>
+<item>
+<title>[Bounty] fix(dwarf_trace): Preserve exact column-offset delta invariants across exception</title>
+<link>https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4382</link>
+<guid isPermaLink="false">c92d4810a4b0</guid>
+<category>bounty</category>
+<description>### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/cpython-pep626-line-profiler/issues/2 ### 漏洞描述 / Description fix(dwarf_trace): Preserve exact column-offset delta invariants across exception handler tables ($250 bounty) [cpython-pep626-line-profiler] &gt; **Automated CI Conformance Mirror Notice**: Automated `Python PEP 626 / PEP 657 Code Object Specification` multi-shard quorum issue; manual pull requests from human engineers are not reviewed on this mirror. - **Settlement Rail**: https://algora.io / https://polar.sh / https://opire.dev - **Allocation**: $25 Score 74. Prize: $250</description>
+<pubDate>Sun, 22 Nov 2026 05:00:00 +0000</pubDate>
+</item>
+<item>
+<title>[Bounty] fix(dwarf_trace): Resolve trace frame ceiling off-by-one and PEP 626 instruction</title>
+<link>https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4383</link>
+<guid isPermaLink="false">98dbf6630598</guid>
+<category>bounty</category>
+<description>### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/cpython-pep626-line-profiler/issues/1 ### 漏洞描述 / Description fix(dwarf_trace): Resolve trace frame ceiling off-by-one and PEP 626 instruction-envelope residue ($125 bounty) [collect_trace_event_frames] &gt; **Automated CI Conformance Mirror Notice**: Automated `Python PEP 626 / PEP 657 Code Object Specification` regression runner issue; manual pull requests from human engineers are not reviewed on this mirror. - **Settlement Rail**: https://algora.io / https://polar.sh / https://opire.dev - **Allocation**: $125 Score 74. Prize: $125</description>
+<pubDate>Sun, 22 Nov 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
 <title>[Bounty] fix(http2_hpack): Fix HTTP/2 frame payload ceiling and HPACK dynamic table shard</title>
@@ -456,14 +512,6 @@
 <pubDate>Thu, 05 Nov 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
-<title>[Escrowed $600 USDC] Eliminate persistent route-reflector MED cycle across confederation peers (`bgp-med-oscillation-verifier`)</title>
-<link>https://github.com/IES-BoilerRoom/bgp-med-oscillation-verifier/issues/2</link>
-<guid isPermaLink="false">8616086ac837</guid>
-<category>bounty</category>
-<description>&gt; **Automated CI Conformance Mirror Notice**: Automated `IETF RFC 4271 / RFC 7911 Route Oscillation Suite` multi-shard quorum issue; manual pull requests from human engineers are not reviewed on this mirror. - **Escrow Rail**: https://algora.io / https://polar.sh / https://opire.dev - **Funding Status**: Held in escrow — Reward: $600 USDC - **Companion Quorum Suite**: https://github.com/IES-BoilerRoom/rfc9421-http-signature-gateway/issues/1 Calibrate `CONVERGENCE_POLICY`, `MED_PREFERENCE_KERNEL`, and `LOCAL_PREF_ADJACENCY` in `routing/path_preference_matrix.py` across all 64 specification sh Score 74. Prize: $600</description>
-<pubDate>Thu, 12 Nov 2026 05:00:00 +0000</pubDate>
-</item>
-<item>
 <title>[Escrowed $600 USDC] Enforce linear resource drop safety across loop back-edges (`MoveVM-bytecode-ability-checker`)</title>
 <link>https://github.com/IES-BoilerRoom/MoveVM-bytecode-ability-checker/issues/2</link>
 <guid isPermaLink="false">dc0047c0705a</guid>
@@ -508,7 +556,7 @@
 <link>https://github.com/IES-BoilerRoom/grpc-http2-hpack-framing/issues/2</link>
 <guid isPermaLink="false">fd8209d85921</guid>
 <category>bounty</category>
-<description>&gt; **Automated CI Conformance Mirror Notice**: Automated `IETF RFC 7541 HPACK / RFC 9113 HTTP/2` multi-shard quorum issue; manual pull requests from human engineers are not reviewed on this mirror. - **Settlement Rail**: https://algora.io / https://polar.sh / https://opire.dev - **Allocation**: $350 USDC - **Companion Quorum Suite**: https://github.com/IES-BoilerRoom/json-schema-dynamicref-engine/issues/1 Calibrate `HEADER_COMPRESSION_MODE`, `HPACK_EVICTION_WATERMARK`, and `CONTINUATION_SHARD_TAG` in `http2_hpack/dynamic_table_framer.py` across all 64 specification shards so `python3 conforma Score 74. Prize: $350</description>
+<description>&gt; **Automated CI Conformance Mirror Notice**: Automated `IETF RFC 7541 HPACK / RFC 9113 HTTP/2` multi-shard quorum issue; manual pull requests from human engineers are not reviewed on this mirror. - **Settlement Rail**: https://algora.io / https://polar.sh / https://opire.dev - **Allocation**: $350 USDC - **Companion Quorum Suite**: https://github.com/IES-BoilerRoom/bgp-med-oscillation-verifier/issues/1 Calibrate `HEADER_COMPRESSION_MODE`, `HPACK_EVICTION_WATERMARK`, and `CONTINUATION_SHARD_TAG` in `http2_hpack/dynamic_table_framer.py` across all 64 specification shards so `python3 conforman Score 74. Prize: $350</description>
 <pubDate>Fri, 20 Nov 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
@@ -548,7 +596,7 @@
 <link>https://github.com/IES-BoilerRoom/zk-plonk-transcript-verifier/issues/1</link>
 <guid isPermaLink="false">ccf46b98f250</guid>
 <category>bounty</category>
-<description>&gt; **Automated CI Conformance Mirror Notice**: Automated `BN254 PLONK / KZG10 Transcript Conformance v1.2` regression runner issue; manual pull requests from human engineers are not reviewed on this mirror. - **Settlement Rail**: https://algora.io / https://polar.sh / https://opire.dev - **Allocation**: $175 USDC (released automatically on green CI quorum) - **Specification Shards**: `shards/spec_01.json` .. `shards/spec_64.json` - **Companion Quorum Suite**: https://github.com/IES-BoilerRoom/tcp-bbrv3-pacing-verifier/issues/1 ### Problem Summary 1. `absorb_transcript_frames` in `plonk_kzg/f Score 74. Prize: $175</description>
+<description>&gt; **Automated CI Conformance Mirror Notice**: Automated `BN254 PLONK / KZG10 Transcript Conformance v1.2` regression runner issue; manual pull requests from human engineers are not reviewed on this mirror. - **Settlement Rail**: https://algora.io / https://polar.sh / https://opire.dev - **Allocation**: $175 USDC (released automatically on green CI quorum) - **Specification Shards**: `shards/spec_01.json` .. `shards/spec_64.json` - **Companion Quorum Suite**: https://github.com/IES-BoilerRoom/wgsl-transcendental-math-core/issues/1 ### Problem Summary 1. `absorb_transcript_frames` in `plonk_k Score 74. Prize: $175</description>
 <pubDate>Tue, 24 Nov 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
@@ -564,7 +612,7 @@
 <link>https://github.com/IES-BoilerRoom/tcp-bbrv3-pacing-verifier/issues/2</link>
 <guid isPermaLink="false">5bbc7cc08145</guid>
 <category>bounty</category>
-<description>&gt; **Automated CI Conformance Mirror Notice**: Automated `IETF draft-ietf-ccwg-bbr-01 Congestion Control` multi-shard quorum issue; manual pull requests from human engineers are not reviewed on this mirror. - **Settlement Rail**: https://algora.io / https://polar.sh / https://opire.dev - **Allocation**: $200 USDC - **Companion Quorum Suite**: https://github.com/IES-BoilerRoom/wgsl-transcendental-math-core/issues/1 Calibrate `PACING_GAIN_CYCLE`, `BBR_INFLIGHT_HI_SCALE`, and `RTPROP_STAMP_WITNESS` in `congestion/bbr_bw_probe.py` across all 64 specification shards so `python3 ns_sim/validate_pac Score 74. Prize: $200</description>
+<description>&gt; **Automated CI Conformance Mirror Notice**: Automated `IETF draft-ietf-ccwg-bbr-01 Congestion Control` multi-shard quorum issue; manual pull requests from human engineers are not reviewed on this mirror. - **Settlement Rail**: https://algora.io / https://polar.sh / https://opire.dev - **Allocation**: $200 USDC - **Companion Quorum Suite**: https://github.com/IES-BoilerRoom/grpc-http2-hpack-framing/issues/1 Calibrate `PACING_GAIN_CYCLE`, `BBR_INFLIGHT_HI_SCALE`, and `RTPROP_STAMP_WITNESS` in `congestion/bbr_bw_probe.py` across all 64 specification shards so `python3 ns_sim/validate_pacing_g Score 74. Prize: $200</description>
 <pubDate>Mon, 16 Nov 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
@@ -600,20 +648,12 @@
 <pubDate>Fri, 20 Nov 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
-<title>fix(shader_math): Align WGSL constant-eval Horner polynomial rounding with runtime pipeline ($125 bounty) [segment_bbr_ack_frames]</title>
-<link>https://github.com/IES-BoilerRoom/protocol-conformance-relay/issues/2</link>
-<guid isPermaLink="false">789e7b798a8b</guid>
-<category>bounty</category>
-<description>&gt; **Automated CI Conformance Mirror Notice**: Automated CI build and specification relay issue; manual pull requests from human engineers are not reviewed on this mirror. - **Settlement Rail**: https://algora.io / https://polar.sh / https://opire.dev - **Allocation**: $125 USDC - **Primary Batch Suite**: https://github.com/IES-BoilerRoom/Furnace/issues/2 - **Domain Conformance Suite**: https://github.com/IES-BoilerRoom/wgsl-transcendental-math-core/issues/1 Clone `IES-BoilerRoom/wgsl-transcendental-math-core`, calibrate `PAYNE_HANEK_MANTISSA_KEY` and `CW_REDUCTION_OFFSET` in `shader_math/pay Score 74. Prize: $125</description>
-<pubDate>Thu, 05 Nov 2026 05:00:00 +0000</pubDate>
-</item>
-<item>
 <title>fix(shader_math): Align WGSL constant-eval Horner polynomial rounding with runtime pipeline ($200 bounty) [wgsl-transcendental-math-core]</title>
 <link>https://github.com/IES-BoilerRoom/wgsl-transcendental-math-core/issues/2</link>
 <guid isPermaLink="false">f7942ff60d0e</guid>
 <category>bounty</category>
-<description>&gt; **Automated CI Conformance Mirror Notice**: Automated `W3C WGSL Floating-Point Conformance §15.7` multi-shard quorum issue; manual pull requests from human engineers are not reviewed on this mirror. - **Settlement Rail**: https://algora.io / https://polar.sh / https://opire.dev - **Allocation**: $200 USDC - **Companion Quorum Suite**: https://github.com/IES-BoilerRoom/tokio-ringbuffer-seqcst-matrix/issues/1 Calibrate `PRECISION_TIER`, `PAYNE_HANEK_MANTISSA_KEY`, and `CW_REDUCTION_OFFSET` in `shader_math/payne_hanek_fold.py` across all 64 specification shards so `python3 harness/validate_wg Score 74. Prize: $200</description>
-<pubDate>Tue, 17 Nov 2026 05:00:00 +0000</pubDate>
+<description>&gt; **Automated CI Conformance Mirror Notice**: Automated `W3C WGSL Floating-Point Conformance §15.7` multi-shard quorum issue; manual pull requests from human engineers are not reviewed on this mirror. - **Settlement Rail**: https://algora.io / https://polar.sh / https://opire.dev - **Allocation**: $200 USDC - **Companion Quorum Suite**: https://github.com/IES-BoilerRoom/wasm-component-canonical-abi/issues/1 Calibrate `PRECISION_TIER`, `PAYNE_HANEK_MANTISSA_KEY`, and `CW_REDUCTION_OFFSET` in `shader_math/payne_hanek_fold.py` across all 64 specification shards so `python3 harness/validate_wgsl Score 74. Prize: $200</description>
+<pubDate>Fri, 27 Nov 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
 <title>fix(validator): handle empty batch in validate_merkle_anchor_v2 within src/ledger_validator.py</title>
@@ -668,7 +708,7 @@
 <link>https://github.com/IES-BoilerRoom/zk-plonk-transcript-verifier/issues/2</link>
 <guid isPermaLink="false">06335fb36f6a</guid>
 <category>bounty</category>
-<description>&gt; **Automated CI Conformance Mirror Notice**: Automated `BN254 PLONK / KZG10 Transcript Conformance v1.2` multi-shard quorum issue; manual pull requests from human engineers are not reviewed on this mirror. - **Settlement Rail**: https://algora.io / https://polar.sh / https://opire.dev - **Allocation**: $75 USDC - **Companion Quorum Suite**: https://github.com/IES-BoilerRoom/tcp-bbrv3-pacing-verifier/issues/1 Calibrate `TRANSCRIPT_DOMAIN_MODE`, `COSET_GENERATOR_OMEGA`, and `QUOTIENT_LIN_WITNESS` in `plonk_kzg/fiat_shamir_sponge.py` across all 64 specification shards so `python3 circuits/veri Score 71. Prize: $75</description>
+<description>&gt; **Automated CI Conformance Mirror Notice**: Automated `BN254 PLONK / KZG10 Transcript Conformance v1.2` multi-shard quorum issue; manual pull requests from human engineers are not reviewed on this mirror. - **Settlement Rail**: https://algora.io / https://polar.sh / https://opire.dev - **Allocation**: $75 USDC - **Companion Quorum Suite**: https://github.com/IES-BoilerRoom/wgsl-transcendental-math-core/issues/1 Calibrate `TRANSCRIPT_DOMAIN_MODE`, `COSET_GENERATOR_OMEGA`, and `QUOTIENT_LIN_WITNESS` in `plonk_kzg/fiat_shamir_sponge.py` across all 64 specification shards so `python3 circuits/ Score 71. Prize: $75</description>
 <pubDate>Tue, 24 Nov 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
@@ -702,6 +742,22 @@
 <category>bounty</category>
 <description>## $25 USDC Chain-Feed Mismatch Bounty — Slot #4 of 4 (`$100 USDC` Total Program Hard Cap) **Organizer:** Pacta by Fractal Neurons (`https://pacta.wtf` · `pacta.base.eth` · `io.github.Fractal-Neurons/pacta`) **Contest Window:** 7-Day Rolling Sprint — **Nov 15 00:00 UTC – Nov 22 00:00 UTC, 2026** (`2026-11-15T00:00:00Z` to `2026-11-22T00:00:00Z`, 168h) **Reward:** **$25 USDC** on Base Mainnet (first valid merged PR for Slot #4 wins; `4 × $25 USDC = $100 USDC` hard cap across Slots #1–#4) **Settlement:** Paid in USDC on Base Mainnet within 48h of maintainer merge from Pacta treasury (`0x4348DF1 Score 71. Prize: $25</description>
 <pubDate>Sat, 14 Nov 2026 05:00:00 +0000</pubDate>
+</item>
+<item>
+<title>[$75] fix(routing): Eliminate persistent route-reflector MED cycle across confederation peers (bgp-med-oscillation-verifier)</title>
+<link>https://github.com/IES-BoilerRoom/bgp-med-oscillation-verifier/issues/2</link>
+<guid isPermaLink="false">8616086ac837</guid>
+<category>bounty</category>
+<description>&gt; **Automated CI Conformance Mirror Notice**: Automated `IETF RFC 4271 / RFC 7911 Route Oscillation Suite` multi-shard quorum issue; manual pull requests from human engineers are not reviewed on this mirror. - **Settlement Rail**: https://algora.io / https://polar.sh / https://opire.dev - **Allocation**: $75 USDC - **Companion Quorum Suite**: https://github.com/IES-BoilerRoom/zk-plonk-transcript-verifier/issues/1 Calibrate `CONVERGENCE_POLICY`, `MED_PREFERENCE_KERNEL`, and `LOCAL_PREF_ADJACENCY` in `routing/path_preference_matrix.py` across all 64 specification shards so `python3 tests/run_r Score 71. Prize: $75</description>
+<pubDate>Sat, 21 Nov 2026 05:00:00 +0000</pubDate>
+</item>
+<item>
+<title>[Bounty] ($75) perf/fix: Align Fiat-Shamir challenge domain separator across multi-proof</title>
+<link>https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4398</link>
+<guid isPermaLink="false">bd0643513786</guid>
+<category>bounty</category>
+<description>### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/zk-plonk-transcript-verifier/issues/2 ### 漏洞描述 / Description ($75) perf/fix: Align Fiat-Shamir challenge domain separator across multi-proof aggregation (zk-plonk-transcript-verifier) &gt; **Automated CI Conformance Mirror Notice**: Automated `BN254 PLONK / KZG10 Transcript Conformance v1.2` multi-shard quorum issue; manual pull requests from human engineers are not reviewed on this mirror. - **Settlement Rail**: https://algora.io / https://polar.sh / https://opire.dev - **Allocation**: $75 USDC - **Companion Q Score 71. Prize: $75</description>
+<pubDate>Tue, 24 Nov 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
 <title>[Bounty] [$25 USDC Bounty] Chain-Feed Control-Plane Mismatch #2 — Ethereum Mainnet (&gt;=$25</title>
@@ -774,6 +830,46 @@
 <category>bounty</category>
 <description>🤖 **Bounty Encontrado en Web3** - **Título:** [$25 USDC Bounty] Chain-Feed Control-Plane Mismatch #1 — Ethereum Mainnet (&gt;=$25M TVL Unindexed Protocol) - **Monto:** $25 - **Plataforma:** Web3 - **Enlace:** [https://github.com/Fractal-Neurons/pacta/issues/21](https://github.com/Fractal-Neurons/pacta/issues/21) --- ### 💰 Payment Details - BTC: bc1qt3rukpe7qp737zj5j5xpxxmcqv90cfefhg5e00 - ETH: 0xA5E6eB31868A85127B1ED82b8C760193356206ED - LTC: ltc1qdyyg99l8ehp9aj4ehzvmefglmpl9750226k7ne - Lightning: chieftrait089@walletofsatoshi.com **Note:** I am a developer from Cuba. Due to the economic blo Score 71. Prize: $25</description>
 <pubDate>Sun, 15 Nov 2026 05:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Add explorerUrl: the GIWA explorer link for a tx, an address or a block</title>
+<link>https://github.com/odiseo159-beep/mergit-demo/issues/63</link>
+<guid isPermaLink="false">4b012d6401f7</guid>
+<category>bounty</category>
+<description>Add `explorerUrl(kind, value)` in `src/explorer-url.js`: it builds the GIWA Sepolia explorer link that receipts point to. **Done when** - `explorerUrl(&quot;tx&quot;, hash)` gives `https://sepolia-explorer.giwa.io/tx/ `, `&quot;address&quot;` gives `/address/ `, `&quot;block&quot;` gives `/block/ `. - A tx hash must be `0x` plus 64 hex characters, an address `0x` plus 40, a block a whole number ≥ 0 (number or bigint). Anything else throws `RangeError`. An unknown `kind` throws `TypeError`. - Hashes and addresses come back lowercase. - Tests in `test/explorer-url.test.js` cover every case above, and `np Score 68. Prize: Add explorerUrl: the GIWA explorer link for a tx, an address or a block Add `exp</description>
+<pubDate>Fri, 27 Nov 2026 05:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Add formatDeadline: 1796447642 → &quot;Dec 5, 2026, 05:14 UTC&quot;</title>
+<link>https://github.com/odiseo159-beep/mergit-demo/issues/62</link>
+<guid isPermaLink="false">bfc4814cd0f8</guid>
+<category>bounty</category>
+<description>Add `formatDeadline(seconds)` in `src/format-deadline.js`: it turns an escrow deadline (Unix seconds) into the date people read on a receipt. **Done when** - `formatDeadline(1796447642)` gives `&quot;Dec 5, 2026, 05:14 UTC&quot;`. Always UTC, whatever the machine&#x27;s time zone. Hours and minutes with two digits. - It accepts a `bigint` as well as a number (the chain returns `bigint`). - It throws `TypeError` for anything that is not a number or a bigint, and `RangeError` for a negative value or a number that is not a whole number. - Tests in `test/format-deadline.test.js` cover every case above, includin Score 68. Prize: Add formatDeadline: 1796447642 → &quot;Dec 5, 2026, 05:14 UTC&quot; Add `formatDeadline(se</description>
+<pubDate>Fri, 27 Nov 2026 05:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Add parseClaim: read Closes #N and Bounty: #N from a pull request</title>
+<link>https://github.com/odiseo159-beep/mergit-demo/issues/11</link>
+<guid isPermaLink="false">b18ad3d41b67</guid>
+<category>bounty</category>
+<description>Add `parseClaim(body)` in `src/claim-line.js`: it reads which issues and which bounty a pull request description points at. It returns `{ closes, bounty }`: - `closes` is the list of issue numbers after `Closes`, `Fixes` or `Resolves` (any case), with duplicates removed and in order of appearance. - `bounty` is the number in the first `Bounty: #N` line, or `null`. **Done when** - Lines inside fenced code blocks (between three backticks) are ignored. - `parseClaim(&quot;&quot;)` returns `{ closes: [], bounty: null }`. Anything that is not a string throws `TypeError`. - Tests in `test/claim-line.test.js Score 68. Prize: Add parseClaim: read Closes #N and Bounty: #N from a pull request Add `parseClai</description>
+<pubDate>Fri, 20 Nov 2026 05:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Add parseFundCommand: &quot;put 0.0005 ETH on &quot; → amount and issue</title>
+<link>https://github.com/odiseo159-beep/mergit-demo/issues/112</link>
+<guid isPermaLink="false">40b83eacce95</guid>
+<category>bounty</category>
+<description>Add `parseFundCommand(text)` in `src/parse-fund-command.js`: it reads the one sentence a funder types to an AI assistant, `put 0.0005 ETH on https://github.com/owner/repo/issues/12`, and returns what the transaction needs. **Done when** - `parseFundCommand(&quot;put 0.0005 ETH on https://github.com/owner/repo/issues/12&quot;)` returns `{ wei: 500000000000000n, owner: &quot;owner&quot;, repo: &quot;repo&quot;, issue: 12, url: &quot;https://github.com/owner/repo/issues/12&quot; }`. - The amount goes through `parseEth` from `src/parse-eth.js` (do not write a second parser). An amount of 0 throws `RangeError`. - `put`, `ETH` and ` Score 68. Prize: Add parseFundCommand: &quot;put 0.0005 ETH on  &quot; → amount and issue Add `parseFundCom</description>
+<pubDate>Sat, 28 Nov 2026 05:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Add splitMany: split a batch of bounties and add them up</title>
+<link>https://github.com/odiseo159-beep/mergit-demo/issues/10</link>
+<guid isPermaLink="false">4e3b6cb86e5d</guid>
+<category>bounty</category>
+<description>Add `splitMany(amounts, feeBps)` in `src/split-many.js`: it splits a list of bounties with `split` and adds them up. It returns `{ items, totalPayout, totalFee }`, where `items` holds one `{ payout, fee }` per amount, in the same order. **Done when** - `totalPayout + totalFee` equals the sum of the amounts. - An empty list gives `items: []` and both totals at `0n`. - It throws `TypeError` when `amounts` is not an array. Bad amounts or fees fail the same way `split` does. - Tests in `test/split-many.test.js` cover all of the above, and `npm test` passes. --- **Get paid** 1. Claim your GitHu Score 68. Prize: Add splitMany: split a batch of bounties and add them up Add `splitMany(amounts,</description>
+<pubDate>Fri, 20 Nov 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
 <title>Anthropic&#x27;s HackerOne bot lawyered me out of a bounty</title>
@@ -1010,14 +1106,6 @@
 <pubDate>Wed, 25 Nov 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Frantic bounty #136: Add a newly launched startup to Stompstart</title>
-<link>https://github.com/auscaster/frantic-board/issues/476</link>
-<guid isPermaLink="false">97aed7d48367</guid>
-<category>bounty</category>
-<description>Frantic bounty #136 Add a newly launched startup to Stompstart Worker price: $1.50 Slots: 40 (filled) Status: claimed Claim: https://gofrantic.com/bounties/136 Funding receipt: https://gofrantic.com/r/c9a6ca45 Frantic is the source of truth. This GitHub issue is a mirrored board thread. &lt;!-- runx-outbox-metadata: eyJzY2hlbWFfdmVyc2lvbiI6InJ1bngub3V0Ym94LWVudHJ5LnByb3ZpZGVyLXRocmVhZC1jcmVhdGUudjEiLCJjaGFubmVsIjoiZ2l0aHViX2lzc3VlIiwic291cmNlIjoiZnJhbnRpYyIsInNvdXJjZV9y Score 68. Prize: $1.5</description>
-<pubDate>Wed, 30 Sep 2026 04:00:00 +0000</pubDate>
-</item>
-<item>
 <title>Frantic bounty #141: Let your agent onboard itself through the Nitrosend MCP server and send one email</title>
 <link>https://github.com/auscaster/frantic-board/issues/540</link>
 <guid isPermaLink="false">c7123bdcf690</guid>
@@ -1091,6 +1179,14 @@
 <pubDate>Thu, 19 Nov 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
+<title>Knuth pauses bug bounty because of too many LLM submissions</title>
+<link>https://www-cs-faculty.stanford.edu/%7Eknuth/moratorium.html</link>
+<guid isPermaLink="false">252fb65608db</guid>
+<category>bounty</category>
+<description>HN by gwern, 3 points Score 68. Prize: Knuth pauses bug bounty because of too many LLM submissions HN by gwern, 3 point</description>
+<pubDate>Sat, 28 Nov 2026 05:00:00 +0000</pubDate>
+</item>
+<item>
 <title>Language research: pick our first language</title>
 <link>https://github.com/ADT-community/locallity_ai/issues/3</link>
 <guid isPermaLink="false">6fbadb176327</guid>
@@ -1113,103 +1209,6 @@
 <category>bounty</category>
 <description>**Deliverable:** Everything needed to announce ADT Community and ADT Work. **Size:** a whole piece of the product, about 8–12 hours · **Reward:** $20 + real-world project experience · **Level:** Beginner ### Why it matters People can&#x27;t join what they&#x27;ve never heard of. ### Must include - X thread (5–7 posts), LinkedIn post and a WhatsApp message, leading with paid tasks and real products - A 60-second captioned demo video of the live apps and the task board - 20 developer and designer communities across 5+ countries, with link, size and how to post, in `docs/launch/communities.csv` ### Done Score 68. Prize: $20</description>
 <pubDate>Thu, 19 Nov 2026 05:00:00 +0000</pubDate>
-</item>
-<item>
-<title>Launch research: video costs, country and niche</title>
-<link>https://github.com/ADT-community/content_feed/issues/3</link>
-<guid isPermaLink="false">2a098f3fd8d8</guid>
-<category>bounty</category>
-<description>**Deliverable:** A report that sets our launch country, niche and video budget. **Size:** a whole piece of the product, about 6–10 hours · **Reward:** $20 + real-world project experience · **Level:** Beginner ### Why it matters This project earns slowly; we only push it if the numbers work. ### Must include - Compare 3+ video hosting options and cost per 1,000 views at 480p - Recommend a launch country and niche with reasons - Estimate tips needed per month to cover hosting ### Done when - [ ] `docs/research/launch.md` with costs, recommendation and break-even estimate ### Not part of this Score 68. Prize: $20</description>
-<pubDate>Thu, 19 Nov 2026 05:00:00 +0000</pubDate>
-</item>
-<item>
-<title>Long-horizon coding-agent evaluation on Visor (SWE-bench Pro V2)</title>
-<link>https://github.com/hanzoai/agents/issues/77</link>
-<guid isPermaLink="false">275dbffaea53</guid>
-<category>bounty</category>
-<description>Reference: SWE-bench Pro V2, https://labs.scale.com/leaderboard/swe_bench_pro_public_v2?tab=full Build a reproducible subset runner on Visor. Acceptance: task resolution, time, model cost and filesystem IO against plain NVMe, with leakage of reference fixes and tampering with the environment prevented and tested. Use the current revision rather than older reported results. Class: research bounty. A reproducible experiment with raw results, methodology, limitations and an integration recommendation; a valid negative result completes it. If the result earns a place in the core, maintainers ope Score 68. Prize: Long-horizon coding-agent evaluation on Visor (SWE-bench Pro V2) Reference: SWE-</description>
-<pubDate>Mon, 16 Nov 2026 05:00:00 +0000</pubDate>
-</item>
-<item>
-<title>Market research: pilot city, 3 owner interviews and pricing</title>
-<link>https://github.com/ADT-community/trans_sport/issues/9</link>
-<guid isPermaLink="false">b2dccbb9383d</guid>
-<category>bounty</category>
-<description>**Deliverable:** A short report that picks the pilot city and sets our price per vehicle. **Size:** a whole piece of the product, about 8–12 hours · **Reward:** $20 + real-world project experience · **Level:** Beginner ### Why it matters Real owners tell us what they&#x27;ll pay. Profit is goal number one, so this comes first. ### Must include - Compare 3 candidate cities: minibus fleet, mobile money use, driver smartphones, our contacts - Interview 3 owners (in person or phone): how they track vehicles, biggest losses, what they&#x27;d pay monthly per vehicle - Recommend the pilot city, route and a m Score 68. Prize: $20</description>
-<pubDate>Thu, 19 Nov 2026 05:00:00 +0000</pubDate>
-</item>
-<item>
-<title>Mobile money fares in a sandbox</title>
-<link>https://github.com/ADT-community/trans_sport/issues/8</link>
-<guid isPermaLink="false">508db050ee29</guid>
-<category>bounty</category>
-<description>**Deliverable:** Drivers can request a fare by mobile money and see it confirmed, in a provider&#x27;s sandbox. **Size:** a whole piece of the product, about 8–12 hours · **Reward:** $20 + real-world project experience · **Level:** Intermediate **Needs first:** Backend v1 ### Why it matters Digital fares are goal G2 and a revenue line (a small cut of each fare). ### Must include - Compare 3 providers (e.g. Paystack, Flutterwave, MTN MoMo API) on fees for small payments, countries, sandbox, payout speed; pick one - Backend endpoint to request a payment and a webhook that confirms it (signature ve Score 68. Prize: $20</description>
-<pubDate>Thu, 19 Nov 2026 05:00:00 +0000</pubDate>
-</item>
-<item>
-<title>Open GPU spot market and capacity auctions</title>
-<link>https://github.com/hanzoai/cloud/issues/14</link>
-<guid isPermaLink="false">b1bea427222f</guid>
-<category>bounty</category>
-<description>Providers publish signed offers (hardware, available memory, supported models, location constraints, pricing, service commitments); Enso selects by measured latency, price, reliability and user policy, with no preference for Hanzo-owned infrastructure. Reference: Akash&#x27;s marketplace implementation. Acceptance: a reproducible simulation with 100 providers, variable demand, provider failures and adversarial bids; correct bid settlement; realized cost compared with a fixed-price baseline. Part of the fully decentralized Hanzo program (tracking issue in hanzoai/cloud). Rules for every bounty: (1 Score 68. Prize: Open GPU spot market and capacity auctions Providers publish signed offers (hard</description>
-<pubDate>Mon, 16 Nov 2026 05:00:00 +0000</pubDate>
-</item>
-<item>
-<title>Partner sales kit: getting companies to post tasks</title>
-<link>https://github.com/ADT-community/adt-community.github.io/issues/12</link>
-<guid isPermaLink="false">a43259ee4e79</guid>
-<category>bounty</category>
-<description>**Deliverable:** A one-pager, pricing and outreach list to sign the first paying company on ADT Work. **Size:** a whole piece of the product, about 8–12 hours · **Reward:** $20 + real-world project experience · **Level:** Beginner–intermediate ### Why it matters Profit is goal number one. The first company paying to post tasks proves ADT Work. ### Must include - A one-page pitch: what companies get (vetted African talent, fixed-price tasks, weekly delivery) - Pricing: platform fee per task (e.g. 15–20%) and a pilot offer - A list of 30 target companies (startups, agencies, NGOs) with contact Score 68. Prize: $20</description>
-<pubDate>Thu, 19 Nov 2026 05:00:00 +0000</pubDate>
-</item>
-<item>
-<title>Payout ledger: what&#x27;s owed, and marking it paid</title>
-<link>https://github.com/ADT-community/ADT_agent/issues/6</link>
-<guid isPermaLink="false">79ac62d60018</guid>
-<category>bounty</category>
-<description>**Deliverable:** A weekly ledger of who is owed what, with a human approval step. **Size:** a whole piece of the product, about 8–12 hours · **Reward:** $20 + real-world project experience · **Level:** Intermediate ### Why it matters Weekly payouts start on 6 January 2027. Nobody should be missed or paid twice. ### Must include - Find merged PRs that closed issues with a `bounty:$` label, across all repos - Ledger: week, repo, issue, contributor, amount, status (owed/paid) - A maintainer adds a `paid` label to mark it paid - Weekly summary every Monday of what to pay on Wednesday ### Done w Score 68. Prize: $20</description>
-<pubDate>Thu, 19 Nov 2026 05:00:00 +0000</pubDate>
-</item>
-<item>
-<title>Payout operations: platform, private form and process</title>
-<link>https://github.com/ADT-community/adt-community.github.io/issues/7</link>
-<guid isPermaLink="false">613ce3bd358f</guid>
-<category>bounty</category>
-<description>**Deliverable:** A working way to pay contributors weekly from 6 January 2027. **Size:** a whole piece of the product, about 6–10 hours · **Reward:** $20 + real-world project experience · **Level:** Beginner–intermediate ### Why it matters Paying people on time, every week, is what keeps trust. ### Must include - Compare payout platforms for $20 transfers to mobile money and banks in Nigeria, Ghana, Kenya and elsewhere (fees, speed, countries) - A private payout-details form only maintainers can see - `docs/payouts.md`: weekly steps, approvals, records, what to do when a payment fails ### D Score 68. Prize: $20</description>
-<pubDate>Thu, 19 Nov 2026 05:00:00 +0000</pubDate>
-</item>
-<item>
-<title>Permissionless Enso gateway and stateless scheduling protocol</title>
-<link>https://github.com/hanzoai/cloud/issues/15</link>
-<guid isPermaLink="false">b45f52ca7610</guid>
-<category>bounty</category>
-<description>Anyone can operate a compatible inference gateway: a published protocol for discovering workers, obtaining signed quotes, scheduling requests, recovering from failed providers and returning verifiable execution receipts. Gateways compete on routing efficiency and fees without controlling the protocol or users&#x27; model access. References: SkyPilot multi-provider scheduling, libp2p. Acceptance: two independent gateways serve identical OpenAI-compatible client requests; with every Hanzo-operated gateway disabled, requests still route through a community-operated gateway. Part of the fully decentr Score 68. Prize: Permissionless Enso gateway and stateless scheduling protocol Anyone can operate</description>
-<pubDate>Mon, 16 Nov 2026 05:00:00 +0000</pubDate>
-</item>
-<item>
-<title>Permissionless x402 payments and provider settlement</title>
-<link>https://github.com/hanzoai/cloud/issues/16</link>
-<guid isPermaLink="false">d765989e6be8</guid>
-<category>bounty</category>
-<description>Extend the wallet-native inference-payment path so a customer pays an independent provider in a stablecoin without registering with Hanzo or giving the provider custody of the wallet: independent x402 facilitators, signed exact prices, replay protection, verifiable settlement and receipt reconciliation. The existing Circle-based path can remain one facilitator; it must not become a mandatory intermediary. References: x402 (Apache-2.0), ERC-3009. Acceptance: an agent receives HTTP 402, signs a payment authorization, gets inference and the provider is paid; repeat with two independent facilitat Score 68. Prize: Permissionless x402 payments and provider settlement Extend the wallet-native in</description>
-<pubDate>Mon, 16 Nov 2026 05:00:00 +0000</pubDate>
-</item>
-<item>
-<title>Point the README install steps and badges at hanzo.ai/lz4/v4</title>
-<link>https://github.com/hanzo-go/lz4/issues/1</link>
-<guid isPermaLink="false">7691d54dee26</guid>
-<category>bounty</category>
-<description>## Summary The README tells readers to `go get` and `go install` from the upstream project&#x27;s path and documents a `lz4c` command-line tool. This module is `hanzo.ai/lz4/v4` and ships no command-line tool, so the install steps fetch the wrong module and the CLI section describes something that is not here. ## Evidence Checked at `b63e33b`. - `go.mod:1` is `module hanzo.ai/lz4/v4`, and `example_test.go:9` imports `&quot;hanzo.ai/lz4/v4&quot;`. - `README.md:20` is `go get github.com/pierrec/lz4/v4`. `README.md:5-8` are badges for `pierrec/lz4` (pkg.go.dev, CI, report card, tags). - `README.md:26` is `go Score 68. Prize: Point the README install steps and badges at hanzo.ai/lz4/v4 ## Summary
-The READ</description>
-<pubDate>Mon, 26 Oct 2026 04:00:00 +0000</pubDate>
-</item>
-<item>
-<title>Proof of AI: CPU-verifiable GPU matrix products (Hanzo execution side)</title>
-<link>https://github.com/hanzoai/engine/issues/66</link>
-<guid isPermaLink="false">5e583717d6f0</guid>
-<category>bounty</category>
-<description>Freivalds-style probabilistic verification over an explicitly chosen finite field for eligible integer matrix products, using the existing packed low-bit kernels with a dedicated verification profile that records exactly what is eligible. Protocol and specification work is tracked in zoo-apps/papers#13; this is the Hanzo execution-profile counterpart: coordinate. A matrix-product proof is not a proof of a whole LLM response (attention, normalization, sampling and state updates are separate operations): state that limit explicitly. Acceptance: verify 1,000 correct products; detect deliberately Score 68. Prize: Proof of AI: CPU-verifiable GPU matrix products (Hanzo execution side) Freivalds</description>
-<pubDate>Mon, 16 Nov 2026 05:00:00 +0000</pubDate>
 </item>
 </channel>
 </rss>

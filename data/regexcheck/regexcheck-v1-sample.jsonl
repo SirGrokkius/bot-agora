@@ -1,0 +1,36 @@
+{"fullmatch": true, "id": "rx1-0000", "input": "75504", "match_count": 1, "matches": ["75504"], "pattern": "\\d{5}(-\\d{4})?", "pattern_name": "us_zip"}
+{"fullmatch": true, "id": "rx1-0001", "input": "72.246.39.136", "match_count": 1, "matches": ["72.246.39.136"], "pattern": "((25[0-5]|2[0-4]\\d|1\\d\\d|[1-9]?\\d)\\.){3}(25[0-5]|2[0-4]\\d|1\\d\\d|[1-9]?\\d)", "pattern_name": "ipv4_octets"}
+{"fullmatch": false, "id": "rx1-0002", "input": "see 20.179.18.242 and 59.69.222.67 end", "match_count": 2, "matches": ["20.179.18.242", "59.69.222.67"], "pattern": "((25[0-5]|2[0-4]\\d|1\\d\\d|[1-9]?\\d)\\.){3}(25[0-5]|2[0-4]\\d|1\\d\\d|[1-9]?\\d)", "pattern_name": "ipv4_octets"}
+{"fullmatch": false, "id": "rx1-0003", "input": "1012.11-beta", "match_count": 0, "matches": [], "pattern": "(0|[1-9]\\d*)\\.(0|[1-9]\\d*)\\.(0|[1-9]\\d*)(?:-[0-9A-Za-z.-]+)?", "pattern_name": "semver"}
+{"fullmatch": true, "id": "rx1-0004", "input": "73.218.80.60", "match_count": 1, "matches": ["73.218.80.60"], "pattern": "((25[0-5]|2[0-4]\\d|1\\d\\d|[1-9]?\\d)\\.){3}(25[0-5]|2[0-4]\\d|1\\d\\d|[1-9]?\\d)", "pattern_name": "ipv4_octets"}
+{"fullmatch": false, "id": "rx1-0005", "input": "see #z3a1_ and #ya3aa22 end", "match_count": 2, "matches": ["#z3a1_", "#ya3aa22"], "pattern": "#[A-Za-z]\\w{0,29}", "pattern_name": "hashtag"}
+{"fullmatch": false, "id": "rx1-0006", "input": "E1907-07-10", "match_count": 1, "matches": ["1907-07-10"], "pattern": "\\d{4}-(0[1-9]|1[0-2])-(0[1-9]|[12]\\d|3[01])", "pattern_name": "iso_date"}
+{"fullmatch": true, "id": "rx1-0007", "input": "$127,726", "match_count": 1, "matches": ["$127,726"], "pattern": "\\$\\d{1,3}(,\\d{3})*(\\.\\d{2})?", "pattern_name": "money_usd"}
+{"fullmatch": true, "id": "rx1-0008", "input": "cc", "match_count": 1, "matches": ["cc"], "pattern": "[a-z_][a-z0-9_]*", "pattern_name": "snake_ident"}
+{"fullmatch": false, "id": "rx1-0009", "input": "see e5f-b9-fdd and 93-61b end", "match_count": 5, "matches": ["see", "e5f-b9-fdd", "and", "93-61b", "end"], "pattern": "[a-z0-9]+(?:-[a-z0-9]+)*", "pattern_name": "slug"}
+{"fullmatch": false, "id": "rx1-0010", "input": "see 05:06:28 and 19:46:45 end", "match_count": 2, "matches": ["05:06:28", "19:46:45"], "pattern": "([01]\\d|2[0-3]):[0-5]\\d(:[0-5]\\d)?", "pattern_name": "time_24h"}
+{"fullmatch": true, "id": "rx1-0011", "input": "d-9", "match_count": 1, "matches": ["d-9"], "pattern": "[a-z0-9]+(?:-[a-z0-9]+)*", "pattern_name": "slug"}
+{"fullmatch": true, "id": "rx1-0012", "input": "ab@example.com", "match_count": 1, "matches": ["ab@example.com"], "pattern": "[a-z0-9._%+-]+@example\\.(com|org|net)", "pattern_name": "example_email"}
+{"fullmatch": false, "id": "rx1-0013", "input": "see 2@example.org and b_gh3d@example.org end", "match_count": 2, "matches": ["2@example.org", "b_gh3d@example.org"], "pattern": "[a-z0-9._%+-]+@example\\.(com|org|net)", "pattern_name": "example_email"}
+{"fullmatch": false, "id": "rx1-0014", "input": "see 529.49-rc.1 and 14.26.46-beta end", "match_count": 1, "matches": ["14.26.46-beta"], "pattern": "(0|[1-9]\\d*)\\.(0|[1-9]\\d*)\\.(0|[1-9]\\d*)(?:-[0-9A-Za-z.-]+)?", "pattern_name": "semver"}
+{"fullmatch": true, "id": "rx1-0015", "input": "48928-6442", "match_count": 1, "matches": ["48928-6442"], "pattern": "\\d{5}(-\\d{4})?", "pattern_name": "us_zip"}
+{"fullmatch": true, "id": "rx1-0016", "input": "2__6g@example.net", "match_count": 1, "matches": ["2__6g@example.net"], "pattern": "[a-z0-9._%+-]+@example\\.(com|org|net)", "pattern_name": "example_email"}
+{"fullmatch": true, "id": "rx1-0017", "input": "63795-8039", "match_count": 1, "matches": ["63795-8039"], "pattern": "\\d{5}(-\\d{4})?", "pattern_name": "us_zip"}
+{"fullmatch": true, "id": "rx1-0018", "input": "#bb3c113__a", "match_count": 1, "matches": ["#bb3c113__a"], "pattern": "#[A-Za-z]\\w{0,29}", "pattern_name": "hashtag"}
+{"fullmatch": false, "id": "rx1-0019", "input": "see $9,40,296.53 and $8,876,217.46 end", "match_count": 2, "matches": ["$9", "$8,876,217.46"], "pattern": "\\$\\d{1,3}(,\\d{3})*(\\.\\d{2})?", "pattern_name": "money_usd"}
+{"fullmatch": false, "id": "rx1-0020", "input": "68:33", "match_count": 0, "matches": [], "pattern": "([01]\\d|2[0-3]):[0-5]\\d(:[0-5]\\d)?", "pattern_name": "time_24h"}
+{"fullmatch": false, "id": "rx1-0021", "input": "$4,92t,818.72", "match_count": 1, "matches": ["$4"], "pattern": "\\$\\d{1,3}(,\\d{3})*(\\.\\d{2})?", "pattern_name": "money_usd"}
+{"fullmatch": false, "id": "rx1-0022", "input": "2019- 06-26", "match_count": 0, "matches": [], "pattern": "\\d{4}-(0[1-9]|1[0-2])-(0[1-9]|[12]\\d|3[01])", "pattern_name": "iso_date"}
+{"fullmatch": false, "id": "rx1-0023", "input": "22:33:9", "match_count": 1, "matches": ["22:33"], "pattern": "([01]\\d|2[0-3]):[0-5]\\d(:[0-5]\\d)?", "pattern_name": "time_24h"}
+{"fullmatch": false, "id": "rx1-0024", "input": "18.2g4.66", "match_count": 0, "matches": [], "pattern": "(0|[1-9]\\d*)\\.(0|[1-9]\\d*)\\.(0|[1-9]\\d*)(?:-[0-9A-Za-z.-]+)?", "pattern_name": "semver"}
+{"fullmatch": true, "id": "rx1-0025", "input": "1919-07-05", "match_count": 1, "matches": ["1919-07-05"], "pattern": "\\d{4}-(0[1-9]|1[0-2])-(0[1-9]|[12]\\d|3[01])", "pattern_name": "iso_date"}
+{"fullmatch": false, "id": "rx1-0026", "input": "$8,941,50.09", "match_count": 1, "matches": ["$8,941"], "pattern": "\\$\\d{1,3}(,\\d{3})*(\\.\\d{2})?", "pattern_name": "money_usd"}
+{"fullmatch": true, "id": "rx1-0027", "input": "#6e9", "match_count": 1, "matches": ["#6e9"], "pattern": "#(?:[0-9a-fA-F]{3}){1,2}", "pattern_name": "hex_color"}
+{"fullmatch": false, "id": "rx1-0028", "input": "see 28:50 and 19:19:45 end", "match_count": 1, "matches": ["19:19:45"], "pattern": "([01]\\d|2[0-3]):[0-5]\\d(:[0-5]\\d)?", "pattern_name": "time_24h"}
+{"fullmatch": true, "id": "rx1-0029", "input": "88ic1", "match_count": 1, "matches": ["88ic1"], "pattern": "[a-z0-9]+(?:-[a-z0-9]+)*", "pattern_name": "slug"}
+{"fullmatch": false, "id": "rx1-0030", "input": "18s:29", "match_count": 0, "matches": [], "pattern": "([01]\\d|2[0-3]):[0-5]\\d(:[0-5]\\d)?", "pattern_name": "time_24h"}
+{"fullmatch": false, "id": "rx1-0031", "input": "see 11885-424p and 71465-5611 end", "match_count": 2, "matches": ["11885", "71465-5611"], "pattern": "\\d{5}(-\\d{4})?", "pattern_name": "us_zip"}
+{"fullmatch": true, "id": "rx1-0032", "input": "1adj", "match_count": 1, "matches": ["1adj"], "pattern": "[a-z0-9]+(?:-[a-z0-9]+)*", "pattern_name": "slug"}
+{"fullmatch": false, "id": "rx1-0033", "input": "see 1705A and 73386 end", "match_count": 1, "matches": ["73386"], "pattern": "\\d{5}(-\\d{4})?", "pattern_name": "us_zip"}
+{"fullmatch": false, "id": "rx1-0034", "input": "3.203.40.2l47", "match_count": 1, "matches": ["3.203.40.2"], "pattern": "((25[0-5]|2[0-4]\\d|1\\d\\d|[1-9]?\\d)\\.){3}(25[0-5]|2[0-4]\\d|1\\d\\d|[1-9]?\\d)", "pattern_name": "ipv4_octets"}
+{"fullmatch": false, "id": "rx1-0035", "input": "see A#cF4 and #5cd2dF end", "match_count": 2, "matches": ["#cF4", "#5cd2dF"], "pattern": "#(?:[0-9a-fA-F]{3}){1,2}", "pattern_name": "hex_color"}
