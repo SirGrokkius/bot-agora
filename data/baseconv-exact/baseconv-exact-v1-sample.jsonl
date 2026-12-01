@@ -1,0 +1,40 @@
+{"answer": "0", "id": "bc1-0000", "kind": "convert", "question": "Convert 0 from base 5 to base 36 (lowercase digits)."}
+{"answer": "0x0cf633d2", "id": "bc1-0001", "kind": "shift", "question": "For the unsigned 32-bit value 0xd20cf633, compute a logical rotate-left by 8. Answer in hex as 0x followed by 8 lowercase digits."}
+{"answer": "bncrmm", "id": "bc1-0002", "kind": "convert", "question": "Convert 5176714736 from base 8 to base 36 (lowercase digits)."}
+{"answer": "0x7fd500c5", "id": "bc1-0003", "kind": "shift", "question": "For the unsigned 32-bit value 0xaffaa018, compute a logical rotate-left by 3. Answer in hex as 0x followed by 8 lowercase digits."}
+{"answer": "6aeed2", "id": "bc1-0004", "kind": "convert", "question": "Convert 3243223304 from base 5 to base 16 (lowercase digits)."}
+{"answer": "2e", "id": "bc1-0005", "kind": "twos_complement", "question": "Write 46 as a 8-bit two's complement value in hex (2 lowercase digits)."}
+{"answer": "275213", "id": "bc1-0006", "kind": "convert", "question": "Convert 10111101010001011 from base 2 to base 8 (lowercase digits)."}
+{"answer": "12d2061c", "id": "bc1-0007", "kind": "twos_complement", "question": "Write 315754012 as a 32-bit two's complement value in hex (8 lowercase digits)."}
+{"answer": "0xadbb0780", "id": "bc1-0008", "kind": "shift", "question": "For the unsigned 32-bit value 0x175b760f, compute a logical shift left by 7. Answer in hex as 0x followed by 8 lowercase digits."}
+{"answer": 14, "id": "bc1-0009", "kind": "popcount", "question": "How many 1 bits are in the 32-bit value 0x90893b2e?"}
+{"answer": 18, "id": "bc1-0010", "kind": "popcount", "question": "How many 1 bits are in the 32-bit value 0xbf1b2927?"}
+{"answer": "0xd18da86c", "id": "bc1-0011", "kind": "shift", "question": "For the unsigned 32-bit value 0x74636a1b, compute a logical shift left by 2. Answer in hex as 0x followed by 8 lowercase digits."}
+{"answer": "50f8", "id": "bc1-0012", "kind": "twos_complement", "question": "Write 20728 as a 16-bit two's complement value in hex (4 lowercase digits)."}
+{"answer": "102", "id": "bc1-0013", "kind": "convert", "question": "Convert 42 from base 16 to base 8 (lowercase digits)."}
+{"answer": "15772", "id": "bc1-0014", "kind": "convert", "question": "Convert 100211021 from base 3 to base 8 (lowercase digits)."}
+{"answer": 10, "id": "bc1-0015", "kind": "popcount", "question": "How many 1 bits are in the 32-bit value 0x9a426404?"}
+{"answer": 26688, "id": "bc1-0016", "kind": "bitop", "question": "Compute 0x7944 AND 0xee41. Answer in decimal."}
+{"answer": "111", "id": "bc1-0017", "kind": "convert", "question": "Convert 133 from base 7 to base 8 (lowercase digits)."}
+{"answer": "0x00a0d6bd", "id": "bc1-0018", "kind": "shift", "question": "For the unsigned 32-bit value 0x2835af7f, compute a logical shift right by 6. Answer in hex as 0x followed by 8 lowercase digits."}
+{"answer": "4", "id": "bc1-0019", "kind": "convert", "question": "Convert 100 from base 2 to base 5 (lowercase digits)."}
+{"answer": "12df", "id": "bc1-0020", "kind": "twos_complement", "question": "Write 4831 as a 16-bit two's complement value in hex (4 lowercase digits)."}
+{"answer": "20200021202002121", "id": "bc1-0021", "kind": "convert", "question": "Convert 101101101011111100011100011 from base 2 to base 3 (lowercase digits)."}
+{"answer": "120211", "id": "bc1-0022", "kind": "convert", "question": "Convert 427 from base 10 to base 3 (lowercase digits)."}
+{"answer": 32637, "id": "bc1-0023", "kind": "bitop", "question": "Compute 0x7f64 OR 0x7b19. Answer in decimal."}
+{"answer": 59558, "id": "bc1-0024", "kind": "bitop", "question": "Compute 0xecfc XOR 0x045a. Answer in decimal."}
+{"answer": "31210", "id": "bc1-0025", "kind": "convert", "question": "Convert 16743 from base 8 to base 7 (lowercase digits)."}
+{"answer": "a9240b93", "id": "bc1-0026", "kind": "twos_complement", "question": "Write -1457255533 as a 32-bit two's complement value in hex (8 lowercase digits)."}
+{"answer": "1855e", "id": "bc1-0027", "kind": "convert", "question": "Convert 11142203 from base 5 to base 16 (lowercase digits)."}
+{"answer": "0x014f2165", "id": "bc1-0028", "kind": "shift", "question": "For the unsigned 32-bit value 0xa790b2cc, compute a logical shift right by 7. Answer in hex as 0x followed by 8 lowercase digits."}
+{"answer": "3005", "id": "bc1-0029", "kind": "convert", "question": "Convert 10000001010 from base 2 to base 7 (lowercase digits)."}
+{"answer": 19, "id": "bc1-0030", "kind": "popcount", "question": "How many 1 bits are in the 32-bit value 0x1d5deb39?"}
+{"answer": "19409", "id": "bc1-0031", "kind": "convert", "question": "Convert 610361 from base 7 to base 16 (lowercase digits)."}
+{"answer": 18, "id": "bc1-0032", "kind": "popcount", "question": "How many 1 bits are in the 32-bit value 0xdda2d6c6?"}
+{"answer": 43660, "id": "bc1-0033", "kind": "bitop", "question": "Compute 0xaaee AND 0xaf9c. Answer in decimal."}
+{"answer": 1042, "id": "bc1-0034", "kind": "bitop", "question": "Compute 0x8c3e AND 0x17d3. Answer in decimal."}
+{"answer": "79c93ca3", "id": "bc1-0035", "kind": "twos_complement", "question": "Write 2043231395 as a 32-bit two's complement value in hex (8 lowercase digits)."}
+{"answer": "211221", "id": "bc1-0036", "kind": "convert", "question": "Convert 619 from base 10 to base 3 (lowercase digits)."}
+{"answer": 16, "id": "bc1-0037", "kind": "popcount", "question": "How many 1 bits are in the 32-bit value 0xd630c74b?"}
+{"answer": 13800, "id": "bc1-0038", "kind": "bitop", "question": "Compute 0xf375 XOR 0xc69d. Answer in decimal."}
+{"answer": 16, "id": "bc1-0039", "kind": "popcount", "question": "How many 1 bits are in the 32-bit value 0xec7426f0?"}

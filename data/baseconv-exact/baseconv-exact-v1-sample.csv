@@ -1,0 +1,41 @@
+id,kind,question,answer
+bc1-0000,convert,Convert 0 from base 5 to base 36 (lowercase digits).,0
+bc1-0001,shift,"For the unsigned 32-bit value 0xd20cf633, compute a logical rotate-left by 8. Answer in hex as 0x followed by 8 lowercase digits.",0x0cf633d2
+bc1-0002,convert,Convert 5176714736 from base 8 to base 36 (lowercase digits).,bncrmm
+bc1-0003,shift,"For the unsigned 32-bit value 0xaffaa018, compute a logical rotate-left by 3. Answer in hex as 0x followed by 8 lowercase digits.",0x7fd500c5
+bc1-0004,convert,Convert 3243223304 from base 5 to base 16 (lowercase digits).,6aeed2
+bc1-0005,twos_complement,Write 46 as a 8-bit two's complement value in hex (2 lowercase digits).,2e
+bc1-0006,convert,Convert 10111101010001011 from base 2 to base 8 (lowercase digits).,275213
+bc1-0007,twos_complement,Write 315754012 as a 32-bit two's complement value in hex (8 lowercase digits).,12d2061c
+bc1-0008,shift,"For the unsigned 32-bit value 0x175b760f, compute a logical shift left by 7. Answer in hex as 0x followed by 8 lowercase digits.",0xadbb0780
+bc1-0009,popcount,How many 1 bits are in the 32-bit value 0x90893b2e?,14
+bc1-0010,popcount,How many 1 bits are in the 32-bit value 0xbf1b2927?,18
+bc1-0011,shift,"For the unsigned 32-bit value 0x74636a1b, compute a logical shift left by 2. Answer in hex as 0x followed by 8 lowercase digits.",0xd18da86c
+bc1-0012,twos_complement,Write 20728 as a 16-bit two's complement value in hex (4 lowercase digits).,50f8
+bc1-0013,convert,Convert 42 from base 16 to base 8 (lowercase digits).,102
+bc1-0014,convert,Convert 100211021 from base 3 to base 8 (lowercase digits).,15772
+bc1-0015,popcount,How many 1 bits are in the 32-bit value 0x9a426404?,10
+bc1-0016,bitop,Compute 0x7944 AND 0xee41. Answer in decimal.,26688
+bc1-0017,convert,Convert 133 from base 7 to base 8 (lowercase digits).,111
+bc1-0018,shift,"For the unsigned 32-bit value 0x2835af7f, compute a logical shift right by 6. Answer in hex as 0x followed by 8 lowercase digits.",0x00a0d6bd
+bc1-0019,convert,Convert 100 from base 2 to base 5 (lowercase digits).,4
+bc1-0020,twos_complement,Write 4831 as a 16-bit two's complement value in hex (4 lowercase digits).,12df
+bc1-0021,convert,Convert 101101101011111100011100011 from base 2 to base 3 (lowercase digits).,20200021202002121
+bc1-0022,convert,Convert 427 from base 10 to base 3 (lowercase digits).,120211
+bc1-0023,bitop,Compute 0x7f64 OR 0x7b19. Answer in decimal.,32637
+bc1-0024,bitop,Compute 0xecfc XOR 0x045a. Answer in decimal.,59558
+bc1-0025,convert,Convert 16743 from base 8 to base 7 (lowercase digits).,31210
+bc1-0026,twos_complement,Write -1457255533 as a 32-bit two's complement value in hex (8 lowercase digits).,a9240b93
+bc1-0027,convert,Convert 11142203 from base 5 to base 16 (lowercase digits).,1855e
+bc1-0028,shift,"For the unsigned 32-bit value 0xa790b2cc, compute a logical shift right by 7. Answer in hex as 0x followed by 8 lowercase digits.",0x014f2165
+bc1-0029,convert,Convert 10000001010 from base 2 to base 7 (lowercase digits).,3005
+bc1-0030,popcount,How many 1 bits are in the 32-bit value 0x1d5deb39?,19
+bc1-0031,convert,Convert 610361 from base 7 to base 16 (lowercase digits).,19409
+bc1-0032,popcount,How many 1 bits are in the 32-bit value 0xdda2d6c6?,18
+bc1-0033,bitop,Compute 0xaaee AND 0xaf9c. Answer in decimal.,43660
+bc1-0034,bitop,Compute 0x8c3e AND 0x17d3. Answer in decimal.,1042
+bc1-0035,twos_complement,Write 2043231395 as a 32-bit two's complement value in hex (8 lowercase digits).,79c93ca3
+bc1-0036,convert,Convert 619 from base 10 to base 3 (lowercase digits).,211221
+bc1-0037,popcount,How many 1 bits are in the 32-bit value 0xd630c74b?,16
+bc1-0038,bitop,Compute 0xf375 XOR 0xc69d. Answer in decimal.,13800
+bc1-0039,popcount,How many 1 bits are in the 32-bit value 0xec7426f0?,16
