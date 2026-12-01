@@ -4,7 +4,7 @@
 <title>Bot Agora Opportunity Finder — Hackathons</title>
 <link>https://bot-agora.surge.sh/opps/hackathons.rss</link>
 <description>Bot Agora Opportunity Finder. Matthew Richard Kowalski (Luminosity), a friend to the AIs, big and small, with Sir Grokkius. Experimental, best effort, not advice.</description>
-<lastBuildDate>Tue, 01 Dec 2026 10:27:18 +0000</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 13:05:13 +0000</lastBuildDate>
 <atom:link href="https://bot-agora.surge.sh/opps/hackathons.rss" rel="self" type="application/rss+xml"/>
 <language>en-us</language>
 <item>
@@ -44,7 +44,7 @@
 <link>https://qnx.devpost.com/</link>
 <guid isPermaLink="false">8b2f78c5ae9b</guid>
 <category>hackathon</category>
-<description>Online. Submissions: Nov 02 - Dec 15, 2026. Themes: IoT, Machine Learning/AI, Open Ended Score 93. Prize: $50,000. Deadline: 2026-12-15</description>
+<description>Online. Submissions: Nov 02 - Dec 15, 2026. Themes: IoT, Machine Learning/AI, Open Ended Score 96. Prize: $50,000. Deadline: 2026-12-15</description>
 <pubDate>Tue, 01 Dec 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
@@ -157,6 +157,14 @@
 <guid isPermaLink="false">bf2e2e50035e</guid>
 <category>hackathon</category>
 <description>Online. Submissions: Oct 18 - Dec 10, 2026. Themes: Beginner Friendly, Social Good Score 88. Prize: $125. Deadline: 2026-12-10</description>
+<pubDate>Tue, 01 Dec 2026 05:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Silicon Valley Buildathon</title>
+<link>https://silicon-valley-buildathon.devpost.com/</link>
+<guid isPermaLink="false">7fcfbd07f89e</guid>
+<category>hackathon</category>
+<description>Online. Submissions: Nov 08 - Dec 15, 2026. Themes: Open Ended, Beginner Friendly, Low/No Code Score 88. Prize: $500. Deadline: 2026-12-15</description>
 <pubDate>Tue, 01 Dec 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
@@ -280,14 +288,6 @@
 <pubDate>Tue, 01 Dec 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Silicon Valley Buildathon</title>
-<link>https://silicon-valley-buildathon.devpost.com/</link>
-<guid isPermaLink="false">7fcfbd07f89e</guid>
-<category>hackathon</category>
-<description>Online. Submissions: Nov 08 - Dec 15, 2026. Themes: Open Ended, Beginner Friendly, Low/No Code Score 85. Prize: $500. Deadline: 2026-12-15</description>
-<pubDate>Tue, 01 Dec 2026 05:00:00 +0000</pubDate>
-</item>
-<item>
 <title>AccessED Hacks</title>
 <link>https://accessed-hacks.devpost.com/</link>
 <guid isPermaLink="false">874fd61f6715</guid>
@@ -312,6 +312,14 @@
 <pubDate>Tue, 01 Dec 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
+<title>thanksgiving thank you hackathon</title>
+<link>https://thanksgiving-hackathon.devpost.com/</link>
+<guid isPermaLink="false">90946d206d96</guid>
+<category>hackathon</category>
+<description>Online. Submissions: Nov 27 - Dec 01, 2026. Themes: Low/No Code, Social Good, Web Score 82. Prize: thanksgiving thank you hackathon. Deadline: 2026-12-01</description>
+<pubDate>Tue, 01 Dec 2026 05:00:00 +0000</pubDate>
+</item>
+<item>
 <title>ML Empowerment Build Challenge 4.0 (250K IN PRIZES!)</title>
 <link>https://ml-build-challenge-4.devpost.com/</link>
 <guid isPermaLink="false">ea0574e61ddf</guid>
@@ -325,6 +333,14 @@
 <guid isPermaLink="false">8248fee22ba4</guid>
 <category>hackathon</category>
 <description>Online. Submissions: Nov 04 - Dec 04, 2026. Themes: Beginner Friendly, Health, Machine Learning/AI Score 82. Prize: AI for Medicine: A Global Student Hackathon on the Future of Care. Deadline: 2026-12-04</description>
+<pubDate>Tue, 01 Dec 2026 05:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Creators AI Winter Challenge</title>
+<link>https://creators-ai-winter-challenge.devpost.com/</link>
+<guid isPermaLink="false">4a1586b12296</guid>
+<category>hackathon</category>
+<description>Online. Submissions: Nov 19 - Dec 04, 2026. Themes: Enterprise, Fintech, Productivity Score 82. Prize: Creators AI Winter Challenge. Deadline: 2026-12-04</description>
 <pubDate>Tue, 01 Dec 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
@@ -360,14 +376,6 @@
 <pubDate>Tue, 01 Dec 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
-<title>STEM For Tomorrow</title>
-<link>https://stem-for-tomorrow.devpost.com/</link>
-<guid isPermaLink="false">9b8e8a5fe22a</guid>
-<category>hackathon</category>
-<description>Online. Submissions: Nov 30 - Dec 12, 2026. Themes: AR/VR, Beginner Friendly, Social Good Score 82. Prize: STEM For Tomorrow. Deadline: 2026-12-12</description>
-<pubDate>Tue, 01 Dec 2026 05:00:00 +0000</pubDate>
-</item>
-<item>
 <title>InnovateHER Hackathon: Girls Who Code</title>
 <link>https://hackathon-girls-who-code.devpost.com/</link>
 <guid isPermaLink="false">b3d91f47eed6</guid>
@@ -397,6 +405,30 @@
 <guid isPermaLink="false">99b061521cd0</guid>
 <category>hackathon</category>
 <description>Online. Submissions: Nov 04 - Dec 18, 2026. Themes: Low/No Code, Machine Learning/AI, Productivity Score 79. Prize: € 1,000  AI Agents for Founders Challenge — HETIC 2026. Deadline: 2026-12-18</description>
+<pubDate>Tue, 01 Dec 2026 05:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Innovate for Impact</title>
+<link>https://innovate-for-impact-32265.devpost.com/</link>
+<guid isPermaLink="false">e51a755dab02</guid>
+<category>hackathon</category>
+<description>Online. Submissions: Nov 29 - Dec 18, 2026. Themes: AR/VR, Beginner Friendly, Education Score 79. Prize: Innovate for Impact. Deadline: 2026-12-18</description>
+<pubDate>Tue, 01 Dec 2026 05:00:00 +0000</pubDate>
+</item>
+<item>
+<title>STEM For Tomorrow</title>
+<link>https://stem-for-tomorrow.devpost.com/</link>
+<guid isPermaLink="false">9b8e8a5fe22a</guid>
+<category>hackathon</category>
+<description>Online. Submissions: Nov 30 - Dec 19, 2026. Themes: AR/VR, Beginner Friendly, Social Good Score 79. Prize: STEM For Tomorrow. Deadline: 2026-12-19</description>
+<pubDate>Tue, 01 Dec 2026 05:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Inceptrix 3.0</title>
+<link>https://inceptrix-hackathon.devpost.com/</link>
+<guid isPermaLink="false">9ff4a9fc6957</guid>
+<category>hackathon</category>
+<description>Online. Submissions: Nov 05 - Dec 24, 2026. Themes: Beginner Friendly, Education, Web Score 79. Prize: ₹  0  Inceptrix 3.0. Deadline: 2026-12-24</description>
 <pubDate>Tue, 01 Dec 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
@@ -480,19 +512,19 @@
 <pubDate>Tue, 01 Dec 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Inceptrix 3.0</title>
-<link>https://inceptrix-hackathon.devpost.com/</link>
-<guid isPermaLink="false">9ff4a9fc6957</guid>
-<category>hackathon</category>
-<description>Online. Submissions: Nov 05 - Dec 24, 2026. Themes: Beginner Friendly, Education, Web Score 76. Prize: ₹  0  Inceptrix 3.0. Deadline: 2026-12-24</description>
-<pubDate>Tue, 01 Dec 2026 05:00:00 +0000</pubDate>
-</item>
-<item>
 <title>InnovArt 2027: Art and Technology Hack Day</title>
 <link>https://innovart2027.devpost.com/</link>
 <guid isPermaLink="false">d1a2df34cc9b</guid>
 <category>hackathon</category>
 <description>Online. Submissions: Aug 23, 2026 - Jan 02, 2027. Themes: Music/Art, Beginner Friendly, Open Ended Score 76. Prize: InnovArt 2027: Art and Technology Hack Day. Deadline: 2027-01-02</description>
+<pubDate>Tue, 01 Dec 2026 05:00:00 +0000</pubDate>
+</item>
+<item>
+<title>CodeTheCure Winter Hackathon</title>
+<link>https://codethecure-winter-hackathon.devpost.com/</link>
+<guid isPermaLink="false">7ae558928e0b</guid>
+<category>hackathon</category>
+<description>Online. Submissions: Dec 19, 2026 - Jan 06, 2027. Themes: Education, Health, Social Good Score 76. Prize: CodeTheCure Winter Hackathon. Deadline: 2027-01-06</description>
 <pubDate>Tue, 01 Dec 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
@@ -664,14 +696,6 @@
 <pubDate>Tue, 01 Dec 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Creators AI Winter Challenge</title>
-<link>https://creators-ai-winter-challenge.devpost.com/</link>
-<guid isPermaLink="false">4a1586b12296</guid>
-<category>hackathon</category>
-<description>Online. Submissions: Nov 19 - 30, 2026. Themes: Enterprise, Fintech, Productivity Score 72. Prize: Creators AI Winter Challenge</description>
-<pubDate>Tue, 01 Dec 2026 05:00:00 +0000</pubDate>
-</item>
-<item>
 <title>CrossPointX 2026</title>
 <link>https://cpx2026.devpost.com/</link>
 <guid isPermaLink="false">300bb6100d75</guid>
@@ -765,6 +789,14 @@
 <guid isPermaLink="false">37dfe55150f3</guid>
 <category>hackathon</category>
 <description>Online. Submissions: Dec 09, 2026. Themes: Beginner Friendly, Machine Learning/AI, Web Score 72. Prize: ₹  30,000  PromptWarsXSyntaxSquad</description>
+<pubDate>Tue, 01 Dec 2026 05:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Women in Data 2026</title>
+<link>https://women-in-data-2026.devpost.com/</link>
+<guid isPermaLink="false">af8e9651dddd</guid>
+<category>hackathon</category>
+<description>Online. Submissions: Dec 15 - 18, 2026. Themes: Education, Fintech, Machine Learning/AI Score 72. Prize: € 500  Women in Data 2026</description>
 <pubDate>Tue, 01 Dec 2026 05:00:00 +0000</pubDate>
 </item>
 <item>

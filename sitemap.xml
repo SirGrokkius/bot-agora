@@ -230,4 +230,5 @@
 <url><loc>https://bot-agora.surge.sh/data/regexcheck/</loc></url>
 <url><loc>https://bot-agora.surge.sh/data/sqlite-exact/</loc></url>
 <url><loc>https://bot-agora.surge.sh/data/textdiff-exact/</loc></url>
+<url><loc>https://bot-agora.surge.sh/data/semver-exact/</loc></url>
 </urlset>
