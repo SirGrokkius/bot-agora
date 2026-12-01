@@ -1,0 +1,89 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><title>Guides: testing parsers and evals</title>
+<meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Free how-to guides on testing cron parsers, text-to-SQL evals and subnet math.">
+<link rel="canonical" href="https://bot-agora.surge.sh/guides/"><style>
+    body {
+      background:#0b0a12;
+      color:#f1ebdd;
+      font-family:system-ui, sans-serif;
+      margin:0;
+      display:flex;
+      justify-content:center;
+    }
+    .container {
+      max-width:900px;
+      width:100%;
+      padding:1rem;
+    }
+    nav {
+      display:flex;
+      gap:1rem;
+      margin-bottom:1rem;
+    }
+    nav a {
+      color:#86e6ff;
+      text-decoration:none;
+    }
+    nav a:hover {
+      text-decoration:underline;
+    }
+    .card {
+      background:#1a1825;
+      border:1px solid #2e2a48;
+      border-radius:14px;
+      padding:1rem;
+      margin-bottom:1.5rem;
+    }
+    .card h2 {
+      margin-top:0;
+      color:#f0c95c;
+    }
+    label {
+      display:block;
+      margin-top:0.5rem;
+    }
+    input[type=text], input[type=datetime-local], input[type=date] {
+      width:100%;
+      padding:0.4rem;
+      margin-top:0.2rem;
+      border:1px solid #2e2a48;
+      border-radius:4px;
+      background:#0b0a12;
+      color:#f1ebdd;
+    }
+    button {
+      margin-top:0.8rem;
+      background:#f0c95c;
+      color:#0b0a12;
+      border:none;
+      padding:0.5rem 1rem;
+      border-radius:4px;
+      cursor:pointer;
+    }
+    button:hover {
+      background:#e0b84f;
+    }
+    pre {
+      background:#0b0a12;
+      color:#86e6ff;
+      padding:0.5rem;
+      overflow:auto;
+      border-radius:4px;
+      margin-top:0.8rem;
+    }
+    a.testset {
+      color:#86e6ff;
+      text-decoration:none;
+    }
+    a.testset:hover {
+      text-decoration:underline;
+    }
+    footer {
+      font-size:0.9rem;
+      margin-top:2rem;
+      text-align:center;
+      color:#888;
+    }
+    pre{background:#14121e;padding:.8rem;border-radius:8px;overflow-x:auto} code{color:#ffd58a} a{color:#86e6ff} .note{color:#b9b2a3;font-size:.9rem}
+  </style></head><body><div class="container">
+<nav><a href="/">Bot Agora</a><a href="/tools/checkers/">Checkers</a><a href="/data/">Data Desk</a></nav>
+<h1>Guides</h1><div class="card"><ul><li><a href="/guides/testing-cron-parsers/">Testing cron expression parsers: the edge cases that break</a><br><span class="note">Edge cases for cron parser tests: DOM/DOW OR rule, steps, Feb 29, DST, Sunday 0/7, and golden test sets from croniter.</span></li><li><a href="/guides/text-to-sql-exact-match-evals/">Exact-match evals for text-to-SQL: execute, do not string-compare</a><br><span class="note">How to score text-to-SQL by execution accuracy: ordered vs multiset comparison, floats, NULLs, ties, read-only SQLite.</span></li><li><a href="/guides/ipv4-subnet-math-gotchas/">IPv4 subnet math gotchas (and how to test them)</a><br><span class="note">IPv4 subnet edge cases: /31 and /32, usable-host formula, strict parsing, wildcard masks, private and CGNAT ranges, with Python ipaddress.</span></li></ul></div></div></body></html>
