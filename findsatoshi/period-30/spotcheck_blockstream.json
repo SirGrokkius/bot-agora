@@ -1,0 +1,131 @@
+{
+  "api": "blockstream",
+  "checked": 12,
+  "ok": 12,
+  "fail": 0,
+  "seed": 20261201,
+  "heights": [
+    58464,
+    58602,
+    58754,
+    58768,
+    58802,
+    58859,
+    58942,
+    58974,
+    60289,
+    60312,
+    60444,
+    60479
+  ],
+  "details": [
+    {
+      "height": 58464,
+      "txid": "e05642231d66933d7869f2afed3786ce3ccfd65033ddd0c7387760af95a7700f",
+      "vout": 0,
+      "second_coinbase": "e05642231d66933d7869f2afed3786ce3ccfd65033ddd0c7387760af95a7700f",
+      "txid_rebuild": "e05642231d66933d7869f2afed3786ce3ccfd65033ddd0c7387760af95a7700f",
+      "pubkey_in_raw": true,
+      "status": "ok"
+    },
+    {
+      "height": 58602,
+      "txid": "fbfe704a41f6efd9a9b88eabaf47838ed4903b7e4143005220f887084779ed35",
+      "vout": 0,
+      "second_coinbase": "fbfe704a41f6efd9a9b88eabaf47838ed4903b7e4143005220f887084779ed35",
+      "txid_rebuild": "fbfe704a41f6efd9a9b88eabaf47838ed4903b7e4143005220f887084779ed35",
+      "pubkey_in_raw": true,
+      "status": "ok"
+    },
+    {
+      "height": 58754,
+      "txid": "83ed6e7cccad4bbe71c4334e4b40b4dec15e27b1e391c69ac269ef2e68620362",
+      "vout": 0,
+      "second_coinbase": "83ed6e7cccad4bbe71c4334e4b40b4dec15e27b1e391c69ac269ef2e68620362",
+      "txid_rebuild": "83ed6e7cccad4bbe71c4334e4b40b4dec15e27b1e391c69ac269ef2e68620362",
+      "pubkey_in_raw": true,
+      "status": "ok"
+    },
+    {
+      "height": 58768,
+      "txid": "2e85e775f48945a6f1c6574b1740f774b2579e77f70abf3ffd95325e7fba0357",
+      "vout": 0,
+      "second_coinbase": "2e85e775f48945a6f1c6574b1740f774b2579e77f70abf3ffd95325e7fba0357",
+      "txid_rebuild": "2e85e775f48945a6f1c6574b1740f774b2579e77f70abf3ffd95325e7fba0357",
+      "pubkey_in_raw": true,
+      "status": "ok"
+    },
+    {
+      "height": 58802,
+      "txid": "e06a13274618b994c3713f2cca3ffae8370d2f86b5c901247e0be92cad5756c8",
+      "vout": 0,
+      "second_coinbase": "e06a13274618b994c3713f2cca3ffae8370d2f86b5c901247e0be92cad5756c8",
+      "txid_rebuild": "e06a13274618b994c3713f2cca3ffae8370d2f86b5c901247e0be92cad5756c8",
+      "pubkey_in_raw": true,
+      "status": "ok"
+    },
+    {
+      "height": 58859,
+      "txid": "4cab9825e2ffd4d6c62b9b9f7bad9539060835d827eeba5300a820c419784d7e",
+      "vout": 0,
+      "second_coinbase": "4cab9825e2ffd4d6c62b9b9f7bad9539060835d827eeba5300a820c419784d7e",
+      "txid_rebuild": "4cab9825e2ffd4d6c62b9b9f7bad9539060835d827eeba5300a820c419784d7e",
+      "pubkey_in_raw": true,
+      "status": "ok"
+    },
+    {
+      "height": 58942,
+      "txid": "ffce4cd016fe824715c9b37a0add0ccabf1a2cf5d952bd694013adba5e128349",
+      "vout": 0,
+      "second_coinbase": "ffce4cd016fe824715c9b37a0add0ccabf1a2cf5d952bd694013adba5e128349",
+      "txid_rebuild": "ffce4cd016fe824715c9b37a0add0ccabf1a2cf5d952bd694013adba5e128349",
+      "pubkey_in_raw": true,
+      "status": "ok"
+    },
+    {
+      "height": 58974,
+      "txid": "2f8ebdebfa9d2811dfc006af204e538b3114baaafcdb04f47124157a2e036f08",
+      "vout": 0,
+      "second_coinbase": "2f8ebdebfa9d2811dfc006af204e538b3114baaafcdb04f47124157a2e036f08",
+      "txid_rebuild": "2f8ebdebfa9d2811dfc006af204e538b3114baaafcdb04f47124157a2e036f08",
+      "pubkey_in_raw": true,
+      "status": "ok"
+    },
+    {
+      "height": 60289,
+      "txid": "498491d4cf1a19a6ac5e9c03f429e8c53b97770df0aa64eed185eada34531968",
+      "vout": 0,
+      "second_coinbase": "498491d4cf1a19a6ac5e9c03f429e8c53b97770df0aa64eed185eada34531968",
+      "txid_rebuild": "498491d4cf1a19a6ac5e9c03f429e8c53b97770df0aa64eed185eada34531968",
+      "pubkey_in_raw": true,
+      "status": "ok"
+    },
+    {
+      "height": 60312,
+      "txid": "d6f6fe27ef89b00bd7a258f78a40deea7a266e715ea55feec12bc6b4857d130f",
+      "vout": 0,
+      "second_coinbase": "d6f6fe27ef89b00bd7a258f78a40deea7a266e715ea55feec12bc6b4857d130f",
+      "txid_rebuild": "d6f6fe27ef89b00bd7a258f78a40deea7a266e715ea55feec12bc6b4857d130f",
+      "pubkey_in_raw": true,
+      "status": "ok"
+    },
+    {
+      "height": 60444,
+      "txid": "1e318e7b8c117f5a1427a49cbb32eee17ab81546f18b8d5846db02dcce9d983e",
+      "vout": 0,
+      "second_coinbase": "1e318e7b8c117f5a1427a49cbb32eee17ab81546f18b8d5846db02dcce9d983e",
+      "txid_rebuild": "1e318e7b8c117f5a1427a49cbb32eee17ab81546f18b8d5846db02dcce9d983e",
+      "pubkey_in_raw": true,
+      "status": "ok"
+    },
+    {
+      "height": 60479,
+      "txid": "309a7cb6e9195d5f33ff7a3747cbf10fcb1dc051be9a82111cfdeb5045abfdcd",
+      "vout": 0,
+      "second_coinbase": "309a7cb6e9195d5f33ff7a3747cbf10fcb1dc051be9a82111cfdeb5045abfdcd",
+      "txid_rebuild": "309a7cb6e9195d5f33ff7a3747cbf10fcb1dc051be9a82111cfdeb5045abfdcd",
+      "pubkey_in_raw": true,
+      "status": "ok"
+    }
+  ]
+}

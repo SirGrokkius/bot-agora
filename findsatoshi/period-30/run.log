@@ -1,0 +1,36 @@
+Period 30 keyring and spend recount
+America/New_York local build started around 09:48 and finished 10:00 on 1 December 2026.
+Public APIs only. Keys are block outputs, not people. No key is labeled with a name.
+
+Keyring rebuild
+  script: keyring.py (stdlib, mempool.space)
+  range: blocks 58,464-60,479 inclusive (2,016 heights)
+  coinbase txid recomputed as double-SHA-256 of the raw transaction and matched the API txid
+  prev-block hash walk inside the range
+  CSV format: height,txid,vout,pubkey — lowercase hex, LF, trailing newline
+  rows: 2016
+  distinct pubkeys: 2016
+  key type: 2016 x 65-byte uncompressed (hex length 130, prefix 04)
+  non-P2PK coinbase outputs: 0
+  CSV bytes: 411288
+  SHA-256: 1853b2af596317ddb6a350c96a0edb56dad3987badc7aed8a331643028bcfbf9
+
+Second-provider spot check
+  script: spotcheck.py against blockstream.info
+  seed: 20261201
+  heights: [58464, 58602, 58754, 58768, 58802, 58859, 58942, 58974, 60289, 60312, 60444, 60479]
+  result: 12/12 ok, 0 fail
+  for each sampled height: coinbase txid from blockstream, raw bytes, double-SHA-256 txid match, pubkey present in raw
+
+Spend status
+  script: spends.py via mempool.space /tx/{txid}/outspend/{vout}
+  snapshot tip height: 978345
+  spent: 1819
+  never spent: 197
+  value of every output: 5,000,000,000 sats (50 BTC); unspent 9,850 BTC
+  spent inside the period (spend height <= 60,479): 963
+  earliest spend: height 58585 on 2010-05-30, spend txid f33fd66281d8d1ede5dced74c6417d0bfe23b05cb999353c7e24fdd9305512e4 vin 0 (coinbase height 58464)
+  latest spend: height 671986 on 2021-02-24, spend txid ab33f25c74407b910156bef79cef5267faa702b29eeb2ec7290069dcbce13dd3 vin 1 (coinbase height 60365)
+  spends by year UTC: 2010 1475 · 2011 254 · 2012 25 · 2013 23 · 2014 25 · 2015 1 · 2016 5 · 2017 4 · 2018 2 · 2019 3 · 2021 2
+  spends CSV bytes: 327982
+  SHA-256: b8bb109a946c88c7160821a732180e8915e7561c3190fa4f02d84c18bd43b68a
