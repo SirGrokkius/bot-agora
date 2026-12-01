@@ -1,0 +1,606 @@
+id,context_lines,a_text,b_text,unified_diff,added_lines,removed_lines,hunks
+td1-0000,0,"juniper-alpha-xenon-ember-quartz
+juniper
+umber ember ember
+juniper_violet_violet
+orbit & violet115","juniper-alpha-xenon-ember-quartz
+juniper
+umber ember ember
+pixel_fjord_lumen_grain","--- a.txt
++++ b.txt
+@@ -4,2 +4 @@
+-juniper_violet_violet
+-orbit & violet115
++pixel_fjord_lumen_grain",1,2,1
+td1-0001,3,"harbor=cedar=delta
+nectar & lumen & maple
+yarrow-iris-orbit804
+maple
+violet & maple
+delta330
+river river
+solar?zephyr?harbor?harbor
+zephyr","harbor=cedar=delta
+nectar & lumen & maple
+yarrow-iris-orbit804
+maple
+violet & maple
+delta330
+grain & nectar & kettle & cedar & maple
+zephyr","--- a.txt
++++ b.txt
+@@ -4,6 +4,5 @@
+ maple
+ violet & maple
+ delta330
+-river river
+-solar?zephyr?harbor?harbor
++grain & nectar & kettle & cedar & maple
+ zephyr",1,2,1
+td1-0002,3,"cedar-delta-solar-juniper-iris73
+bravo pixel orbit fjord482
+nectar_fjord_nectar
+quartz=grain=alpha=solar650
+bravo=solar=tundra299
+maple umber willow nectar
+willow & willow & kettle
+umber orbit
+bravo_violet997","cedar-delta-solar-juniper-iris73
+bravo pixel orbit fjord482
+nectar_fjord_nectar
+quartz=grain=alpha=solar650
+bravo=solar=tundra299
+maple umber willow nectar
+umber orbit
+bravo_violet997","--- a.txt
++++ b.txt
+@@ -4,6 +4,5 @@
+ quartz=grain=alpha=solar650
+ bravo=solar=tundra299
+ maple umber willow nectar
+-willow & willow & kettle
+ umber orbit
+ bravo_violet997",0,1,1
+td1-0003,1,"river881
+grain juniper iris cedar
+tundra=zephyr","river881
+grain juniper iris cedar
+tundra=zephyr
+zephyr_quartz_delta630","--- a.txt
++++ b.txt
+@@ -3 +3,2 @@
+ tundra=zephyr
++zephyr_quartz_delta630",1,0,1
+td1-0004,0,"quartz
+pixel_nectar_juniper_zephyr
+willow-bravo-yarrow-lumen-grain911
+iris=fjord=zephyr=river=umber717
+xenon_harbor_kettle
+harbor grain iris orbit violet26
+alpha=lumen=kettle
+umber-river-orbit","quartz
+pixel_nectar_juniper_zephyr
+willow-bravo-yarrow-lumen-grain911
+xenon_harbor_kettle
+alpha=lumen=kettle
+umber-river-orbit","--- a.txt
++++ b.txt
+@@ -4 +3,0 @@
+-iris=fjord=zephyr=river=umber717
+@@ -6 +4,0 @@
+-harbor grain iris orbit violet26",0,2,2
+td1-0005,1,"iris_harbor
+willow & grain43
+ember-yarrow-umber
+delta xenon quartz cedar juniper
+pixel-ember-quartz-xenon296
+violet
+bravo=alpha=bravo=willow
+bravo
+tundra-cedar-maple434
+yarrow?cedar?river?alpha
+bravo-umber-kettle-xenon-cedar","iris_harbor
+willow & grain43
+ember-yarrow-umber
+delta xenon quartz cedar juniper
+pixel-ember-quartz-xenon296
+violet
+bravo=alpha=bravo=willow
+bravo
+yarrow?cedar?river?alpha
+bravo-umber-kettle-xenon-cedar","--- a.txt
++++ b.txt
+@@ -8,3 +8,2 @@
+ bravo
+-tundra-cedar-maple434
+ yarrow?cedar?river?alpha",0,1,1
+td1-0006,3,"iris & cedar & harbor & river
+pixel268
+willow & zephyr720","iris & cedar & harbor & river
+pixel268
+nectar/violet/bravo405","--- a.txt
++++ b.txt
+@@ -1,3 +1,3 @@
+ iris & cedar & harbor & river
+ pixel268
+-willow & zephyr720
++nectar/violet/bravo405",1,1,1
+td1-0007,3,"iris
+kettle_lumen_pixel_pixel
+bravo_nectar_grain_river_grain
+delta willow589
+bravo_fjord_delta
+willow maple harbor","iris
+kettle_lumen_pixel_pixel
+bravo_nectar_grain_river_grain
+kettle
+willow maple harbor","--- a.txt
++++ b.txt
+@@ -1,6 +1,5 @@
+ iris
+ kettle_lumen_pixel_pixel
+ bravo_nectar_grain_river_grain
+-delta willow589
+-bravo_fjord_delta
++kettle
+ willow maple harbor",1,2,1
+td1-0008,3,"solar
+willow?tundra?solar
+alpha-cedar-yarrow-nectar
+grain zephyr harbor251
+grain/umber/harbor/pixel/quartz239","solar
+willow?tundra?solar
+xenon & river & delta
+alpha-cedar-yarrow-nectar
+grain zephyr harbor251
+harbor & ember
+grain/umber/harbor/pixel/quartz239
+zephyr/river","--- a.txt
++++ b.txt
+@@ -1,5 +1,8 @@
+ solar
+ willow?tundra?solar
++xenon & river & delta
+ alpha-cedar-yarrow-nectar
+ grain zephyr harbor251
++harbor & ember
+ grain/umber/harbor/pixel/quartz239
++zephyr/river",3,0,1
+td1-0009,1,"umber=iris=tundra=maple680
+pixel=iris=harbor
+harbor/willow
+solar?orbit?delta?willow?tundra
+grain_river_iris_umber
+pixel/alpha/tundra/grain
+kettle
+maple & ember
+fjord71
+harbor?grain?alpha?maple?lumen","umber=iris=tundra=maple680
+pixel=iris=harbor
+harbor/willow
+solar?orbit?delta?willow?tundra
+grain_river_iris_umber
+pixel/alpha/tundra/grain
+orbit?bravo
+xenon?umber628
+fjord71
+harbor?grain?alpha?maple?lumen","--- a.txt
++++ b.txt
+@@ -6,4 +6,4 @@
+ pixel/alpha/tundra/grain
+-kettle
+-maple & ember
++orbit?bravo
++xenon?umber628
+ fjord71",2,2,1
+td1-0010,0,"pixel/bravo/alpha/lumen/nectar
+harbor xenon solar cedar tundra
+alpha-river-river-harbor
+grain_tundra_quartz
+quartz juniper
+alpha515
+fjord81
+harbor & xenon & juniper
+tundra=solar=nectar=fjord=umber74
+willow?quartz?alpha?quartz?fjord
+cedar","pixel/bravo/alpha/lumen/nectar
+harbor xenon solar cedar tundra
+alpha-river-river-harbor
+grain_tundra_quartz
+quartz juniper
+alpha515
+fjord81
+harbor & xenon & juniper
+tundra & cedar & bravo & iris & juniper293
+willow?quartz?alpha?quartz?fjord
+cedar","--- a.txt
++++ b.txt
+@@ -9 +9 @@
+-tundra=solar=nectar=fjord=umber74
++tundra & cedar & bravo & iris & juniper293",1,1,1
+td1-0011,3,"tundra & tundra & maple & bravo
+juniper757
+iris_kettle","quartz?kettle
+tundra & tundra & maple & bravo
+iris_kettle","--- a.txt
++++ b.txt
+@@ -1,3 +1,3 @@
++quartz?kettle
+ tundra & tundra & maple & bravo
+-juniper757
+ iris_kettle",1,1,1
+td1-0012,0,"lumen & nectar
+ember & alpha & yarrow887
+solar/solar
+cedar-willow-orbit
+cedar & alpha
+kettle924
+violet-willow-iris-ember-iris","ember & alpha & yarrow887
+tundra & lumen
+cedar-willow-orbit
+xenon-orbit-alpha
+kettle924
+violet-willow-iris-ember-iris","--- a.txt
++++ b.txt
+@@ -1 +0,0 @@
+-lumen & nectar
+@@ -3 +2 @@
+-solar/solar
++tundra & lumen
+@@ -5 +4 @@
+-cedar & alpha
++xenon-orbit-alpha",2,3,3
+td1-0013,3,"zephyr/juniper/lumen
+harbor=violet=pixel=fjord
+cedar-ember-solar
+lumen-maple-grain-kettle411
+willow_harbor
+cedar?bravo?pixel?cedar
+kettle
+delta
+harbor_ember_solar_pixel_bravo861
+fjord/xenon","zephyr/juniper/lumen
+harbor=violet=pixel=fjord
+cedar-ember-solar
+lumen-maple-grain-kettle411
+willow_harbor
+cedar?bravo?pixel?cedar
+nectar-juniper-fjord-ember-river
+kettle
+delta
+harbor_ember_solar_pixel_bravo861
+fjord/xenon","--- a.txt
++++ b.txt
+@@ -4,6 +4,7 @@
+ lumen-maple-grain-kettle411
+ willow_harbor
+ cedar?bravo?pixel?cedar
++nectar-juniper-fjord-ember-river
+ kettle
+ delta
+ harbor_ember_solar_pixel_bravo861",1,0,1
+td1-0014,1,"fjord-violet-lumen-solar
+harbor-river-fjord-solar
+violet_cedar_bravo_xenon_bravo
+zephyr
+nectar=umber
+grain?fjord?cedar
+pixel930","fjord-violet-lumen-solar
+willow-zephyr-zephyr-tundra
+violet_cedar_bravo_xenon_bravo
+zephyr
+bravo?juniper?river?delta?orbit
+grain?fjord?cedar
+river-maple-solar-alpha-alpha
+pixel930","--- a.txt
++++ b.txt
+@@ -1,7 +1,8 @@
+ fjord-violet-lumen-solar
+-harbor-river-fjord-solar
++willow-zephyr-zephyr-tundra
+ violet_cedar_bravo_xenon_bravo
+ zephyr
+-nectar=umber
++bravo?juniper?river?delta?orbit
+ grain?fjord?cedar
++river-maple-solar-alpha-alpha
+ pixel930",3,2,1
+td1-0015,1,"ember & grain964
+quartz-umber185
+zephyr/zephyr/tundra
+lumen=lumen=delta436
+delta & willow & cedar372
+willow527
+nectar
+bravo=pixel=river762
+delta?solar?lumen?bravo?zephyr
+xenon587","zephyr/lumen/umber205
+quartz-umber185
+zephyr/zephyr/tundra
+lumen=lumen=delta436
+willow527
+nectar
+bravo=pixel=river762
+delta?solar?lumen?bravo?zephyr
+xenon587","--- a.txt
++++ b.txt
+@@ -1,2 +1,2 @@
+-ember & grain964
++zephyr/lumen/umber205
+ quartz-umber185
+@@ -4,3 +4,2 @@
+ lumen=lumen=delta436
+-delta & willow & cedar372
+ willow527",1,2,2
+td1-0016,1,"fjord_tundra847
+kettle & solar & kettle & fjord & nectar
+maple delta lumen maple orbit
+fjord & grain & xenon & bravo
+alpha_xenon_nectar_willow_fjord
+bravo?ember?solar?fjord?yarrow708
+solar & iris
+nectar_lumen_yarrow","grain & pixel
+kettle & solar & kettle & fjord & nectar
+maple delta lumen maple orbit
+fjord & grain & xenon & bravo
+alpha_xenon_nectar_willow_fjord
+bravo?ember?solar?fjord?yarrow708
+grain & iris
+solar & iris
+harbor803","--- a.txt
++++ b.txt
+@@ -1,2 +1,2 @@
+-fjord_tundra847
++grain & pixel
+ kettle & solar & kettle & fjord & nectar
+@@ -6,3 +6,4 @@
+ bravo?ember?solar?fjord?yarrow708
++grain & iris
+ solar & iris
+-nectar_lumen_yarrow
++harbor803",3,2,2
+td1-0017,0,"cedar umber solar zephyr487
+river/willow/ember/pixel
+yarrow/quartz108
+nectar solar718","river/willow/ember/pixel
+xenon=umber=violet86
+nectar solar718","--- a.txt
++++ b.txt
+@@ -1 +0,0 @@
+-cedar umber solar zephyr487
+@@ -3 +2 @@
+-yarrow/quartz108
++xenon=umber=violet86",1,2,2
+td1-0018,3,"fjord & maple
+fjord
+quartz?tundra?umber238
+juniper946
+delta?river?river?iris","fjord & maple
+quartz?tundra?umber238
+tundra & solar & harbor & cedar & alpha
+delta?river?river?iris","--- a.txt
++++ b.txt
+@@ -1,5 +1,4 @@
+ fjord & maple
+-fjord
+ quartz?tundra?umber238
+-juniper946
++tundra & solar & harbor & cedar & alpha
+ delta?river?river?iris",1,2,1
+td1-0019,1,"alpha=solar=yarrow=pixel7
+lumen iris tundra maple river
+river?delta?river?orbit
+iris-alpha-xenon
+bravo
+delta","alpha=solar=yarrow=pixel7
+lumen iris tundra maple river
+river?delta?river?orbit
+iris-alpha-xenon
+ember?delta","--- a.txt
++++ b.txt
+@@ -4,3 +4,2 @@
+ iris-alpha-xenon
+-bravo
+-delta
++ember?delta",1,2,1
+td1-0020,3,"umber_tundra892
+willow_kettle_yarrow
+umber & maple & delta748
+delta & pixel & willow & zephyr
+violet793
+orbit","zephyr?pixel?zephyr?umber406
+fjord?ember
+delta & pixel & willow & zephyr
+violet793
+orbit","--- a.txt
++++ b.txt
+@@ -1,6 +1,5 @@
+-umber_tundra892
+-willow_kettle_yarrow
+-umber & maple & delta748
++zephyr?pixel?zephyr?umber406
++fjord?ember
+ delta & pixel & willow & zephyr
+ violet793
+ orbit",2,3,1
+td1-0021,3,"juniper & xenon & grain
+maple-solar
+bravo/river/orbit/tundra
+iris & alpha & tundra
+bravo=quartz=orbit=umber=fjord897","juniper & xenon & grain
+maple-solar
+bravo/river/orbit/tundra
+tundra yarrow juniper
+iris & alpha & tundra
+bravo=quartz=orbit=umber=fjord897","--- a.txt
++++ b.txt
+@@ -1,5 +1,6 @@
+ juniper & xenon & grain
+ maple-solar
+ bravo/river/orbit/tundra
++tundra yarrow juniper
+ iris & alpha & tundra
+ bravo=quartz=orbit=umber=fjord897",1,0,1
+td1-0022,0,"river-cedar-solar-grain-orbit464
+xenon & violet
+violet/yarrow/delta
+kettle/ember
+violet solar
+zephyr/kettle/violet
+pixel_bravo_river_fjord59
+violet_yarrow_willow_grain
+pixel","xenon & violet
+kettle/ember
+violet solar
+zephyr/kettle/violet
+pixel?violet?zephyr?delta?delta762
+pixel_bravo_river_fjord59
+violet_yarrow_willow_grain
+pixel","--- a.txt
++++ b.txt
+@@ -1 +0,0 @@
+-river-cedar-solar-grain-orbit464
+@@ -3 +1,0 @@
+-violet/yarrow/delta
+@@ -6,0 +5 @@
++pixel?violet?zephyr?delta?delta762",1,2,3
+td1-0023,1,"grain/violet/ember/grain
+umber
+delta-juniper-solar-nectar-tundra","lumen-harbor-maple-solar-ember
+grain/violet/ember/grain
+umber
+delta-juniper-solar-nectar-tundra","--- a.txt
++++ b.txt
+@@ -1 +1,2 @@
++lumen-harbor-maple-solar-ember
+ grain/violet/ember/grain",1,0,1
+td1-0024,3,"yarrow-quartz-tundra
+yarrow maple willow grain348
+bravo
+violet iris
+ember-nectar-lumen
+cedar
+alpha?orbit
+umber=yarrow=umber=nectar=solar
+ember
+delta_willow_umber_kettle","yarrow maple willow grain348
+bravo
+yarrow?harbor996
+ember-nectar-lumen
+quartz?xenon?nectar
+cedar
+alpha?orbit
+umber=yarrow=umber=nectar=solar
+ember
+delta_willow_umber_kettle","--- a.txt
++++ b.txt
+@@ -1,8 +1,8 @@
+-yarrow-quartz-tundra
+ yarrow maple willow grain348
+ bravo
+-violet iris
++yarrow?harbor996
+ ember-nectar-lumen
++quartz?xenon?nectar
+ cedar
+ alpha?orbit
+ umber=yarrow=umber=nectar=solar",2,2,1
+td1-0025,1,"willow
+alpha nectar juniper705
+tundra","alpha & iris & yarrow
+alpha nectar juniper705
+violet_ember
+tundra","--- a.txt
++++ b.txt
+@@ -1,3 +1,4 @@
+-willow
++alpha & iris & yarrow
+ alpha nectar juniper705
++violet_ember
+ tundra",2,1,1
+td1-0026,3,"maple
+solar?willow?xenon?iris
+yarrow & zephyr & xenon582
+willow & xenon & grain","grain
+solar?willow?xenon?iris
+yarrow & zephyr & xenon582
+orbit?kettle?alpha
+willow & xenon & grain
+juniper violet nectar river","--- a.txt
++++ b.txt
+@@ -1,4 +1,6 @@
+-maple
++grain
+ solar?willow?xenon?iris
+ yarrow & zephyr & xenon582
++orbit?kettle?alpha
+ willow & xenon & grain
++juniper violet nectar river",3,1,1
+td1-0027,3,"lumen=river
+tundra & nectar & violet
+alpha orbit orbit yarrow
+kettle?orbit?harbor?juniper?zephyr","alpha/cedar/umber187
+tundra376
+kettle?orbit?harbor?juniper?zephyr","--- a.txt
++++ b.txt
+@@ -1,4 +1,3 @@
+-lumen=river
+-tundra & nectar & violet
+-alpha orbit orbit yarrow
++alpha/cedar/umber187
++tundra376
+ kettle?orbit?harbor?juniper?zephyr",2,3,1
+td1-0028,3,"delta tundra quartz607
+umber-lumen-juniper
+umber & juniper & solar & fjord
+yarrow-zephyr-kettle-fjord-bravo
+ember_ember_pixel_lumen_umber
+bravo=pixel=iris=lumen=kettle
+cedar_tundra_willow
+umber delta iris
+yarrow_zephyr_pixel_lumen207","delta tundra quartz607
+umber-lumen-juniper
+umber & juniper & solar & fjord
+ember iris alpha
+umber/kettle/tundra/delta
+bravo=pixel=iris=lumen=kettle
+cedar_tundra_willow
+umber delta iris
+yarrow_zephyr_pixel_lumen207","--- a.txt
++++ b.txt
+@@ -1,8 +1,8 @@
+ delta tundra quartz607
+ umber-lumen-juniper
+ umber & juniper & solar & fjord
+-yarrow-zephyr-kettle-fjord-bravo
+-ember_ember_pixel_lumen_umber
++ember iris alpha
++umber/kettle/tundra/delta
+ bravo=pixel=iris=lumen=kettle
+ cedar_tundra_willow
+ umber delta iris",2,2,1
+td1-0029,1,"zephyr tundra nectar tundra violet
+fjord/alpha/tundra/solar/cedar
+orbit
+zephyr nectar186
+zephyr?tundra?pixel?harbor410
+pixel & juniper & fjord & harbor
+yarrow595
+iris=ember=ember
+nectar/orbit/lumen/quartz
+xenon xenon delta willow
+lumen=ember","zephyr tundra nectar tundra violet
+fjord/alpha/tundra/solar/cedar
+orbit
+zephyr nectar186
+zephyr?tundra?pixel?harbor410
+pixel & juniper & fjord & harbor
+yarrow595
+iris=ember=ember
+nectar/orbit/lumen/quartz
+lumen=ember","--- a.txt
++++ b.txt
+@@ -9,3 +9,2 @@
+ nectar/orbit/lumen/quartz
+-xenon xenon delta willow
+ lumen=ember",0,1,1

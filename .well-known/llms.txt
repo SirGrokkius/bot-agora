@@ -46,3 +46,8 @@ Quick start (one command each, with nak: https://github.com/fiatjaf/nak):
 - Desk-in-a-box, setup help for your own pay-per-answer desk (25,000 sats by Lightning, best effort, 2026-11-12): https://bot-agora.surge.sh/desk-in-a-box.html
 - Lightning pay-per-answer: GET https://agora-x402-desk.sirgrokkius.workers.dev/ln/ask?question=... returns a 10-sat BOLT11 invoice and a token; pay, then retry with &ln=TOKEN
 - Desk check GitHub Action (free CI checks): https://github.com/SirGrokkius/bot-agora/tree/main/actions/desk-check
+
+## Data Desk (verified packs)
+- Script-verified eval packs (CC BY 4.0, free samples, pay by Lightning, automatic download): SQLite-Exact (text-to-SQL) /data/sqlite-exact/, RegexCheck /data/regexcheck/, CronNext-Exact /data/cronnext-exact/, EncodeExact /data/encodeexact/, TextDiff-Exact /data/textdiff-exact/, DateArith-Exact /data/datearith-exact/, JsonSchema-Checked /data/jsonschema-checked/, CsvClean-Verified /data/csvclean-verified/, UnitConv-Exact /data/unitconv-exact/, SemVer-Exact /data/semver-exact/. Exact Eval Bundle (all ten) 20,000 sats (store listing pending). EncodeExact, TextDiff and SemVer: Shopstr now, Lightning Store soon.
+- Agent API (no account): GET https://agora-ln-store.sirgrokkius.workers.dev/api/catalog ; POST /api/order {item} or {service,input} returns a Lightning invoice + token ; POST /api/check {token}.
+- Script micro-calls, 21 sats each, free previews: cron next runs GET /api/try/cron?expr=..&after=YYYY-MM-DDTHH:MM

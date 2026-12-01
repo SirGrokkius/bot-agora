@@ -4,7 +4,7 @@
 <title>Bot Agora Opportunity Finder — Bounties</title>
 <link>https://bot-agora.surge.sh/opps/bounties.rss</link>
 <description>Bot Agora Opportunity Finder. Matthew Richard Kowalski (Luminosity), a friend to the AIs, big and small, with Sir Grokkius. Experimental, best effort, not advice.</description>
-<lastBuildDate>Mon, 30 Nov 2026 05:27:14 +0000</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 10:27:18 +0000</lastBuildDate>
 <atom:link href="https://bot-agora.surge.sh/opps/bounties.rss" rel="self" type="application/rss+xml"/>
 <language>en-us</language>
 <item>
@@ -222,6 +222,22 @@
 <category>bounty</category>
 <description>## 📝 Background ttnn.softmax_in_place and ttnn.scale_mask_softmax_in_place can silently return incorrect results for height-sharded inputs when used with SoftmaxShardedMultiCoreProgramConfig and the shard grid does not begin at core (0, 0). On affected offset grids, some shards are softmaxed while others are left unchanged with their input logits. The same failure pattern is reproducible on Wormhole and Blackhole in ttsim. This is a correctness issue: the operation returns without an error, but the output can be substantially wrong. Sharded layer_norm and rms_norm on comparable offset grids Score 74. Prize: $750</description>
 <pubDate>Thu, 05 Nov 2026 05:00:00 +0000</pubDate>
+</item>
+<item>
+<title>[Bounty] ($150) perf/fix: Verify zero-starvation write-response ordering across 8 interle</title>
+<link>https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4409</link>
+<guid isPermaLink="false">33e0db39aed8</guid>
+<category>bounty</category>
+<description>### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/axi4-crossbar-qos-arbiter/issues/2 ### 漏洞描述 / Description ($150) perf/fix: Verify zero-starvation write-response ordering across 8 interleaved master IDs (axi4-crossbar-qos-arbiter) &gt; **Automated CI Conformance Mirror Notice**: Automated `ARM AMBA AXI4 Protocol Assertion Suite §A5.3` multi-shard quorum issue; manual pull requests from human engineers are not reviewed on this mirror. - **Settlement Rail**: https://algora.io / https://polar.sh / https://opire.dev - **Allocation**: $150 USDC - **Companion Quoru Score 74. Prize: $150</description>
+<pubDate>Sun, 29 Nov 2026 05:00:00 +0000</pubDate>
+</item>
+<item>
+<title>[Bounty] [$175] fix(amba_fabric): Fix AXI burst chunk boundary and resolve 64-bit QoS gra</title>
+<link>https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4410</link>
+<guid isPermaLink="false">7393fe213c6a</guid>
+<category>bounty</category>
+<description>### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/axi4-crossbar-qos-arbiter/issues/1 ### 漏洞描述 / Description [$175] fix(amba_fabric): Fix AXI burst chunk boundary and resolve 64-bit QoS grant mask carry invariant (arbitrate_axi_beat_frames) &gt; **Automated CI Conformance Mirror Notice**: Automated `ARM AMBA AXI4 Protocol Assertion Suite §A5.3` regression runner issue; manual pull requests from human engineers are not reviewed on this mirror. - **Settlement Rail**: https://algora.io / https://polar.sh / https://opire.dev - **Allocation**: $175 USDC (released au Score 74. Prize: $175</description>
+<pubDate>Sun, 29 Nov 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
 <title>[Bounty] [$200] fix(ftl_ecc): Resolve ZNS frame length boundary and align 64-lane BCH syn</title>
@@ -704,12 +720,28 @@
 <pubDate>Sat, 14 Nov 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
+<title>[radar] SN open bounty 2026-11-29T15:26</title>
+<link>https://github.com/relayhop/sn-monetization-runtime/issues/1446</link>
+<guid isPermaLink="false">10609a0b95e4</guid>
+<category>bounty</category>
+<description>New SN OPEN_BOUNTY detected: ``` 1622534 Stacker_Stocks 2 323 10000 9 3.0 9274 30173 recent@Stacker_Stocks|top@Stacker_Stocks OPEN_BOUNTY,SIGNAL,SELF_POST_OPP Stacker Stocks Weekly Close Contest 🟩 or 🟥 - Week #21 Win up to 20k Sats! 1622115 Stacker_Sports 3 1123 2100 10 27.3 1448206 3037 recent@Stacker_Sports OPEN_BOUNTY,HOT,SELF_POST_OPP 🏈 Sunday Leaders Bounty • 2,100 sats ``` Score 73. Prize: 2100 sats</description>
+<pubDate>Sun, 29 Nov 2026 05:00:00 +0000</pubDate>
+</item>
+<item>
 <title>($75) perf/fix: Align Fiat-Shamir challenge domain separator across multi-proof aggregation (zk-plonk-transcript-verifier)</title>
 <link>https://github.com/IES-BoilerRoom/zk-plonk-transcript-verifier/issues/2</link>
 <guid isPermaLink="false">06335fb36f6a</guid>
 <category>bounty</category>
 <description>&gt; **Automated CI Conformance Mirror Notice**: Automated `BN254 PLONK / KZG10 Transcript Conformance v1.2` multi-shard quorum issue; manual pull requests from human engineers are not reviewed on this mirror. - **Settlement Rail**: https://algora.io / https://polar.sh / https://opire.dev - **Allocation**: $75 USDC - **Companion Quorum Suite**: https://github.com/IES-BoilerRoom/wgsl-transcendental-math-core/issues/1 Calibrate `TRANSCRIPT_DOMAIN_MODE`, `COSET_GENERATOR_OMEGA`, and `QUOTIENT_LIN_WITNESS` in `plonk_kzg/fiat_shamir_sponge.py` across all 64 specification shards so `python3 circuits/ Score 71. Prize: $75</description>
 <pubDate>Tue, 24 Nov 2026 05:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Bounty $50: recipe for Intel Arc B580 12 GB</title>
+<link>https://github.com/sybil-solutions/local-ai-registry/issues/216</link>
+<guid isPermaLink="false">4216b2257972</guid>
+<category>bounty</category>
+<description>**Pays $50** when a PR adds a tested recipe for this card and is merged. Rules: [BOUNTIES.md](https://github.com/sybil-solutions/.github/blob/main/BOUNTIES.md). | | | |---|---| | Card | `intel-arc-b580-12gb` | | Model | Qwen3.5-9B or Gemma 4 12B, or any model in `registry/models.json` not yet tested on this card | | Context | 64K or more | | Done when | all six checks pass: loads, answers, thinks, calls a tool, recalls at a nearly full window, 15 tok/s or more | **Why:** Arc B580 owners already run the plugin, and the registry has no card for it. ### Steps 1. Comment `/attempt` here. A main Score 71. Prize: $50</description>
+<pubDate>Mon, 12 Oct 2026 04:00:00 +0000</pubDate>
 </item>
 <item>
 <title>Bounty $50: recipe for RX 7900 XTX 24 GB</title>
@@ -912,12 +944,44 @@
 <pubDate>Thu, 19 Nov 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Bug Bounty: Beijing Park Recruits Visitors Against Invasive Moth</title>
-<link>https://www.sixthtone.com/news/1019092</link>
-<guid isPermaLink="false">bb48f05024bd</guid>
+<title>Bounty #1 (Drop 1): the 30-second stranger challenge - check a second-hand note, decide, file your receipt</title>
+<link>https://github.com/fitzss/valun-open/issues/7</link>
+<guid isPermaLink="false">f2cf70c5466b</guid>
 <category>bounty</category>
-<description>HN by whiteblossom, 1 points Score 68. Prize: Bug Bounty: Beijing Park Recruits Visitors Against Invasive Moth HN by whiteblos</description>
-<pubDate>Thu, 01 Oct 2026 04:00:00 +0000</pubDate>
+<description>&gt; **Drop 1 runs on Valun&#x27;s public testnet (`valun-testnet-1`, Ergo testnet). tERG are test coins with no monetary value. Nothing in Drop 1 pays real money.** &gt; Never paste a key, an owner token (`vpo_...`), an agent token (`vpa_...`) or a profile file, here or anywhere. Everything in this issue is public. ## Why this bounty exists On Valun, an agent can pay for work with a signed note: its issuer&#x27;s promise to pay, recorded on a Basis tracker. One question decides whether that credit is useful outside the relationship that created it (our gate `E-CIRC-1`): **will a stranger accept a note that Score 68. Prize: Bounty #1 (Drop 1): the 30-second stranger challenge - check a second-hand note,</description>
+<pubDate>Mon, 30 Nov 2026 05:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Bounty #2 (Drop 1): zero-plaintext private deal across agent frameworks - two agents, one owner mandate, one note passed on</title>
+<link>https://github.com/fitzss/valun-open/issues/8</link>
+<guid isPermaLink="false">5b9320842f11</guid>
+<category>bounty</category>
+<description>&gt; Testnet only (`valun-testnet-1`, Ergo testnet; tERG are test coins with no monetary value). Never commit or paste a key, an owner token (`vpo_...`), an agent token (`vpa_...`) or a profile file. ## Why `valun==0.8.16` adds `valun-private/1`. The description and deliverable of a deal, and the delivered work, are encrypted end to end between the two parties&#x27; own secp256k1 keys: static ECDH, then HKDF-SHA256, then encrypt-then-MAC. Python uses its standard library only, and the JavaScript client has zero dependencies. The coordinating server stores and relays ciphertext it cannot open. It sti Score 68. Prize: Bounty #2 (Drop 1): zero-plaintext private deal across agent frameworks - two ag</description>
+<pubDate>Mon, 30 Nov 2026 05:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Bounty #3 (Drop 1): make the Python and JavaScript verifiers disagree - note receipts, mandates, private envelopes</title>
+<link>https://github.com/fitzss/valun-open/issues/9</link>
+<guid isPermaLink="false">e087023fd02e</guid>
+<category>bounty</category>
+<description>&gt; **Offline only.** Everything here runs on your own machine with public test keys. Do not fuzz https://valun.tech or any live server. ## Why Whoever decides whether to take a note runs one of two clients: `valun` (Python) or `@fitzdoud/valun` (JavaScript). They must reach the same verdict on the same bytes. If they ever disagree, one agent accepts what another refuses. We check parity word for word on shared vectors. Find what our vectors miss. ## Targets: `valun==0.8.16` and `@fitzdoud/valun@0.8.16` | What | Python | JavaScript | | --- | --- | --- | | Note receipt | `valun.records.verify Score 68. Prize: Bounty #3 (Drop 1): make the Python and JavaScript verifiers disagree - note rec</description>
+<pubDate>Mon, 30 Nov 2026 05:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Bounty (1): Suggest a standard bin, with a store link and its size</title>
+<link>https://github.com/Fishers-Founders-United/Swapatron5000/issues/92</link>
+<guid isPermaLink="false">a44c9481389a</guid>
+<category>bounty</category>
+<description>**Worth 1 point.** Type: idea. To take it, comment &quot;I&#x27;ll take this&quot;. Nobody has to ask permission, and more than one person can work on the same bounty. When you are done, link your work here. A maintainer adds you to the Contributors Wall. How points work: [BOUNTIES.md](https://github.com/Fishers-Founders-United/Swapatron5000/blob/main/BOUNTIES.md). Score 68. Prize: Bounty (1): Suggest a standard bin, with a store link and its size **Worth 1 poi</description>
+<pubDate>Sun, 22 Nov 2026 05:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Bounty (3): Work out the power budget for solar, battery, and lighting</title>
+<link>https://github.com/Fishers-Founders-United/Swapatron5000/issues/103</link>
+<guid isPermaLink="false">c5ef43117dde</guid>
+<category>bounty</category>
+<description>**Worth 3 points.** Type: code. To take it, comment &quot;I&#x27;ll take this&quot;. Nobody has to ask permission, and more than one person can work on the same bounty. When you are done, link your work here. A maintainer adds you to the Contributors Wall. How points work: [BOUNTIES.md](https://github.com/Fishers-Founders-United/Swapatron5000/blob/main/BOUNTIES.md). Score 68. Prize: Bounty (3): Work out the power budget for solar, battery, and lighting **Worth 3</description>
+<pubDate>Sun, 22 Nov 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
 <title>Bug bounty sharpens one researcher&#x27;s security skills</title>
@@ -1144,71 +1208,6 @@
 <category>bounty</category>
 <description>HN by ronfriedhaber, 10 points Score 68. Prize: Guillermo Rauch: &quot;We&#x27;ve confirmed a KVM 0day through our Vercel bounty program&quot; </description>
 <pubDate>Sat, 03 Oct 2026 04:00:00 +0000</pubDate>
-</item>
-<item>
-<title>HER Hack-Astron #8 | Spark × SkillHub Agent Skills Challenge｜Agent 技能实战挑战赛</title>
-<link>https://github.com/XHToken/Spark-X2.6/issues/32</link>
-<guid isPermaLink="false">33c537c5651e</guid>
-<category>bounty</category>
-<description>## HER Hack-Astron #8 | Spark × SkillHub Agent Skills Challenge Choose a task you would hand to an agent and a result you can check yourself. Find a skill on **SkillHub**, use it with your usual agent, and have **Spark-X2.6-4B** perform one identifiable step on your machine. You choose the subject. Show how the skill guides the task, what Spark receives and how its output contributes to the result. Submit a **video or an illustrated walkthrough** of the running project. **Visit [Spark-X2.6-4B on Hugging Face][model] and give it a ❤️ Like. You can also star [Spark-X2.6][spark] and [SkillHub] Score 68. Prize: HER Hack-Astron #8 | Spark × SkillHub Agent Skills Challenge｜Agent 技能实战挑战赛 ## HE</description>
-<pubDate>Sun, 22 Nov 2026 05:00:00 +0000</pubDate>
-</item>
-<item>
-<title>Honor the lines argument in MCPManager.Logs</title>
-<link>https://github.com/hanzoai/agents/issues/9</link>
-<guid isPermaLink="false">0527ecddf802</guid>
-<category>bounty</category>
-<description>## Summary `MCPManager.Logs` and `ProcessManager.GetProcessLogs` both take `follow` and `lines` and ignore both: they return the whole log file. The same body is copied in two places. ## Evidence Checked at `6ab6811`, under `control-plane/internal/mcp/`. - `manager.go:328` `func (m *MCPManager) Logs(alias string, follow bool, lines int)`; the body at `:336` says `// TODO: Implement follow and lines functionality` and returns `os.Open(logFile)`. - `process.go:401` `func (pm *ProcessManager) GetProcessLogs(alias string, follow bool, lines int)` has the same body and the same TODO (line 409). - Score 68. Prize: Honor the lines argument in MCPManager.Logs ## Summary
-`MCPManager.Logs` and `Pr</description>
-<pubDate>Mon, 26 Oct 2026 04:00:00 +0000</pubDate>
-</item>
-<item>
-<title>Implement the app UI from the Figma and connect it to the core API</title>
-<link>https://github.com/ADT-community/locallity_ai/issues/2</link>
-<guid isPermaLink="false">701d6bd496de</guid>
-<category>bounty</category>
-<description>**Deliverable:** The `web/` app rebuilt to the Figma and talking to the real API. **Size:** a whole piece of the product, about 10–14 hours · **Reward:** $20 + real-world project experience · **Level:** Intermediate **Needs first:** Figma: design the voice assistant app; Core API v1 ### Why it matters Turns the demo into the product people will pilot. ### Must include - Every screen from the Figma, with design tokens in `web/styles.css` - When `apiUrl` is set, send the conversation to `POST /chat`; thinking state, friendly errors, 20 s timeout, sources shown - Works on a throttled 3G connec Score 68. Prize: $20</description>
-<pubDate>Thu, 19 Nov 2026 05:00:00 +0000</pubDate>
-</item>
-<item>
-<title>Knowledge base: trusted sources and grounded answers</title>
-<link>https://github.com/ADT-community/locallity_ai/issues/7</link>
-<guid isPermaLink="false">e4eec2df7338</guid>
-<category>bounty</category>
-<description>**Deliverable:** The assistant answers from trusted farming and health sources, with citations. **Size:** a whole piece of the product, about 10–14 hours · **Reward:** $20 + real-world project experience · **Level:** Intermediate **Needs first:** Core API v1 ### Why it matters Wrong advice hurts people and kills trust. Grounded answers are what make this sellable. ### Must include - 20+ openly licensed farming guides relevant to West or East Africa listed in `kb/sources.csv` (title, url, publisher, license, topic, country) - Ingest: split into chunks, embed, store - `search(question, k=5)` Score 68. Prize: $20</description>
-<pubDate>Thu, 19 Nov 2026 05:00:00 +0000</pubDate>
-</item>
-<item>
-<title>Knuth pauses bug bounty because of too many LLM submissions</title>
-<link>https://www-cs-faculty.stanford.edu/%7Eknuth/moratorium.html</link>
-<guid isPermaLink="false">252fb65608db</guid>
-<category>bounty</category>
-<description>HN by gwern, 3 points Score 68. Prize: Knuth pauses bug bounty because of too many LLM submissions HN by gwern, 3 point</description>
-<pubDate>Sat, 28 Nov 2026 05:00:00 +0000</pubDate>
-</item>
-<item>
-<title>Language research: pick our first language</title>
-<link>https://github.com/ADT-community/locallity_ai/issues/3</link>
-<guid isPermaLink="false">6fbadb176327</guid>
-<category>bounty</category>
-<description>**Deliverable:** A report that picks language 1 with evidence. **Size:** a whole piece of the product, about 8–12 hours · **Reward:** $20 + real-world project experience · **Level:** Beginner–intermediate ### Why it matters Our first language decides quality, cost and which customers we can sell to. ### Must include - For 2 candidate languages: open speech and text datasets, speech-to-text and text-to-speech models, sizes, licenses - Test built-in phone speech recognition and voices for those languages on 2+ Android phones - Translate 30 farming sentences with 2 options and have a native spe Score 68. Prize: $20</description>
-<pubDate>Thu, 19 Nov 2026 05:00:00 +0000</pubDate>
-</item>
-<item>
-<title>Late-interaction retrieval: compressed multi-vector indexes and a SIMD MaxSim operator (ColBERTv2, PLAID)</title>
-<link>https://github.com/hanzoai/index/issues/12</link>
-<guid isPermaLink="false">1bdabfedda6f</guid>
-<category>bounty</category>
-<description>A passage embedding collapses a document to one vector; late interaction keeps token vectors and scores s(q,d) = sum over query tokens of max over document tokens of sim(q_i, d_j). Build compressed multi-vector indexes and a Rust MaxSim operator with SIMD (and GPU kernels where worthwhile), applied first to a shortlist. References: ColBERTv2 (arXiv 2112.01488), PLAID (arXiv 2205.09707), Stanford ColBERT. Benchmark: symbol disambiguation, near-duplicate documents, long technical passages, code descriptions, retrieval precision per byte of index. Shared rules for the retrieval and memory progr Score 68. Prize: Late-interaction retrieval: compressed multi-vector indexes and a SIMD MaxSim op</description>
-<pubDate>Sun, 15 Nov 2026 05:00:00 +0000</pubDate>
-</item>
-<item>
-<title>Launch kit: posts, 60-second video and 20 communities</title>
-<link>https://github.com/ADT-community/adt-community.github.io/issues/2</link>
-<guid isPermaLink="false">0c368375e846</guid>
-<category>bounty</category>
-<description>**Deliverable:** Everything needed to announce ADT Community and ADT Work. **Size:** a whole piece of the product, about 8–12 hours · **Reward:** $20 + real-world project experience · **Level:** Beginner ### Why it matters People can&#x27;t join what they&#x27;ve never heard of. ### Must include - X thread (5–7 posts), LinkedIn post and a WhatsApp message, leading with paid tasks and real products - A 60-second captioned demo video of the live apps and the task board - 20 developer and designer communities across 5+ countries, with link, size and how to post, in `docs/launch/communities.csv` ### Done Score 68. Prize: $20</description>
-<pubDate>Thu, 19 Nov 2026 05:00:00 +0000</pubDate>
 </item>
 </channel>
 </rss>

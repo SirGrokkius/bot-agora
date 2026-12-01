@@ -1,0 +1,40 @@
+{"answer": "6e61c3af76652d656d6265722d686172626f72393738", "id": "en1-0000", "input": "naïve-ember-harbor978", "note": "UTF-8 bytes; standard alphabet unless op says url", "op": "hex"}
+{"answer": "ZmpvcmQgJiDDvGJlciAmIHR1bmRyYSAmIHZpb2xldCAmIGRlbHRh", "id": "en1-0001", "input": "fjord & über & tundra & violet & delta", "note": "UTF-8 bytes; standard alphabet unless op says url", "op": "base64"}
+{"answer": "tundra & river & xenon & señor", "id": "en1-0002", "input": "dHVuZHJhICYgcml2ZXIgJiB4ZW5vbiAmIHNlw7Fvcg==", "note": "UTF-8 bytes; standard alphabet unless op says url", "op": "base64_decode"}
+{"answer": "d62d1dad903e03f7fd45e286b3fccf6d", "id": "en1-0003", "input": "river_orbit_alpha", "note": "UTF-8 bytes; standard alphabet unless op says url", "op": "md5_hex"}
+{"answer": "627261766f2d6d61706c652d74756e6472612d6e61c3af76652d6b6574746c65", "id": "en1-0004", "input": "bravo-maple-tundra-naïve-kettle", "note": "UTF-8 bytes; standard alphabet unless op says url", "op": "hex"}
+{"answer": "4ca30790", "id": "en1-0005", "input": "violet-violet-maple", "note": "UTF-8 bytes; standard alphabet unless op says url", "op": "adler32_hex"}
+{"answer": "umber=maple=nectar", "id": "en1-0006", "input": "dW1iZXI9bWFwbGU9bmVjdGFy", "note": "UTF-8 bytes; standard alphabet unless op says url", "op": "base64_decode"}
+{"answer": "c3bc6265723d6a756e697065723d6f726269743d627261766f3d686172626f723d6b6574746c65", "id": "en1-0007", "input": "über=juniper=orbit=bravo=harbor=kettle", "note": "UTF-8 bytes; standard alphabet unless op says url", "op": "hex"}
+{"answer": "kettle quartz grain señor kettle delta", "id": "en1-0008", "input": "a2V0dGxlIHF1YXJ0eiBncmFpbiBzZcOxb3Iga2V0dGxlIGRlbHRh", "note": "UTF-8 bytes; standard alphabet unless op says url", "op": "base64_decode"}
+{"answer": 34, "id": "en1-0009", "input": "solar_orbit_grain_willow_willow638", "note": "UTF-8 bytes; standard alphabet unless op says url", "op": "utf8_byte_len"}
+{"answer": "pixel764", "id": "en1-0010", "input": "pixel764", "note": "UTF-8 bytes; standard alphabet unless op says url", "op": "percent_encode"}
+{"answer": "Y2VkYXIgJiBrZXR0bGUgJiB3aWxsb3cgJiBrZXR0bGUgJiB2aW9sZXQ", "id": "en1-0011", "input": "cedar & kettle & willow & kettle & violet", "note": "UTF-8 bytes; standard alphabet unless op says url", "op": "base64url_nopad"}
+{"answer": "666a6f72645f686172626f725f7a65706879725f64656c74615fe282ac355f6365646172373839", "id": "en1-0012", "input": "fjord_harbor_zephyr_delta_€5_cedar789", "note": "UTF-8 bytes; standard alphabet unless op says url", "op": "hex"}
+{"answer": "6e3f45bebc52cb48892ecc670f22763d", "id": "en1-0013", "input": "orbit/river/quartz/pixel/bravo797", "note": "UTF-8 bytes; standard alphabet unless op says url", "op": "md5_hex"}
+{"answer": "bc1b0c2c", "id": "en1-0014", "input": "harbor_😀_quartz_zephyr376", "note": "UTF-8 bytes; standard alphabet unless op says url", "op": "adler32_hex"}
+{"answer": "YWxwaGFfcXVhcnR6X2p1bmlwZXI=", "id": "en1-0015", "input": "alpha_quartz_juniper", "note": "UTF-8 bytes; standard alphabet unless op says url", "op": "base64"}
+{"answer": 17, "id": "en1-0016", "input": "pixel?bravo?cedar", "note": "UTF-8 bytes; standard alphabet unless op says url", "op": "utf8_byte_len"}
+{"answer": "4719291f", "id": "en1-0017", "input": "kettle_iris_zephyr_pixel_quartz", "note": "UTF-8 bytes; standard alphabet unless op says url", "op": "crc32_hex"}
+{"answer": "fbyne?zncyr?beovg?mrcule?arpgne", "id": "en1-0018", "input": "solar?maple?orbit?zephyr?nectar", "note": "ASCII letters only rotate", "op": "rot13"}
+{"answer": "ZGVsdGE", "id": "en1-0019", "input": "delta", "note": "UTF-8 bytes; standard alphabet unless op says url", "op": "base64url_nopad"}
+{"answer": "river_delta_quartz_€5", "id": "en1-0020", "input": "cml2ZXJfZGVsdGFfcXVhcnR6X+KCrDU=", "note": "UTF-8 bytes; standard alphabet unless op says url", "op": "base64_decode"}
+{"answer": "287a04f2", "id": "en1-0021", "input": "lumen fjord551", "note": "UTF-8 bytes; standard alphabet unless op says url", "op": "adler32_hex"}
+{"answer": "beovg/ghaqen/zncyr", "id": "en1-0022", "input": "orbit/tundra/maple", "note": "ASCII letters only rotate", "op": "rot13"}
+{"answer": "7e00759863755f5aea351215bee725d5", "id": "en1-0023", "input": "river_juniper", "note": "UTF-8 bytes; standard alphabet unless op says url", "op": "md5_hex"}
+{"answer": "3f025875", "id": "en1-0024", "input": "willow 日本 alpha zephyr856", "note": "UTF-8 bytes; standard alphabet unless op says url", "op": "crc32_hex"}
+{"answer": "52f408bf", "id": "en1-0025", "input": "cedar/日本/grain", "note": "UTF-8 bytes; standard alphabet unless op says url", "op": "adler32_hex"}
+{"answer": "72697665725f756d6265725f736f6c61725f796172726f775f6a756e697065725fe282ac353635", "id": "en1-0026", "input": "river_umber_solar_yarrow_juniper_€565", "note": "UTF-8 bytes; standard alphabet unless op says url", "op": "hex"}
+{"answer": "YnJhdm8tw4VuZ3N0csO2bQ", "id": "en1-0027", "input": "bravo-Ångström", "note": "UTF-8 bytes; standard alphabet unless op says url", "op": "base64url_nopad"}
+{"answer": "tundra%2Ftundra%2Fumber", "id": "en1-0028", "input": "tundra/tundra/umber", "note": "UTF-8 bytes; standard alphabet unless op says url", "op": "percent_encode"}
+{"answer": 18, "id": "en1-0029", "input": "fjord_yarrow_ember", "note": "UTF-8 bytes; standard alphabet unless op says url", "op": "utf8_byte_len"}
+{"answer": "677261696e202620c3856e67737472c3b66d202620736f6c617220262069726973202620656d62657220262076696f6c6574", "id": "en1-0030", "input": "grain & Ångström & solar & iris & ember & violet", "note": "UTF-8 bytes; standard alphabet unless op says url", "op": "hex"}
+{"answer": "35d9065a", "id": "en1-0031", "input": "iris=alpha=pixel", "note": "UTF-8 bytes; standard alphabet unless op says url", "op": "adler32_hex"}
+{"answer": "3e5e06e8", "id": "en1-0032", "input": "river=iris=tundra", "note": "UTF-8 bytes; standard alphabet unless op says url", "op": "adler32_hex"}
+{"answer": "oenib?arpgne?zncyr?zncyr?beovg149", "id": "en1-0033", "input": "bravo?nectar?maple?maple?orbit149", "note": "ASCII letters only rotate", "op": "rot13"}
+{"answer": "pixel?Ångström", "id": "en1-0034", "input": "cGl4ZWw/w4VuZ3N0csO2bQ==", "note": "UTF-8 bytes; standard alphabet unless op says url", "op": "base64_decode"}
+{"answer": "1be0ba88", "id": "en1-0035", "input": "river?quartz", "note": "UTF-8 bytes; standard alphabet unless op says url", "op": "crc32_hex"}
+{"answer": "ad760bfc", "id": "en1-0036", "input": "fjord?delta?😀?grain?xenon", "note": "UTF-8 bytes; standard alphabet unless op says url", "op": "adler32_hex"}
+{"answer": 5, "id": "en1-0037", "input": "river", "note": "UTF-8 bytes; standard alphabet unless op says url", "op": "utf8_byte_len"}
+{"answer": "a6718ce3fd32ebd28d6a25b63185d0df", "id": "en1-0038", "input": "solar?xenon", "note": "UTF-8 bytes; standard alphabet unless op says url", "op": "md5_hex"}
+{"answer": "656d6265723d706978656c", "id": "en1-0039", "input": "ember=pixel", "note": "UTF-8 bytes; standard alphabet unless op says url", "op": "hex"}

@@ -1,5 +1,12 @@
 [
   {
+    "name": "auto-synthetic-sales-funnel-data-for-tiny-hom-20261130-1200",
+    "niche": "Synthetic sales funnel data for tiny home builders",
+    "rows": 10,
+    "mean_score": 6.01,
+    "readme_first_line": "# Idea Collider custom batch"
+  },
+  {
     "name": "auto-synthetic-dataset-for-algae-biofuel-sens-20261125-0125",
     "niche": "Synthetic dataset for algae biofuel sensor calibration",
     "rows": 13,
@@ -52,6 +59,13 @@
     "name": "auto-law-firm-intake-chatbot-scenarios-20261125-1331",
     "niche": "Law firm intake chatbot scenarios",
     "rows": 11,
+    "mean_score": 6.37,
+    "readme_first_line": "# Idea Collider custom batch"
+  },
+  {
+    "name": "auto-landscaping-quote-follow-up-workflows-20261130-1922",
+    "niche": "Landscaping quote follow-up workflows",
+    "rows": 17,
     "mean_score": 6.37,
     "readme_first_line": "# Idea Collider custom batch"
   },

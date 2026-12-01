@@ -1,0 +1,41 @@
+id,op,input,answer,note
+en1-0000,hex,naïve-ember-harbor978,6e61c3af76652d656d6265722d686172626f72393738,UTF-8 bytes; standard alphabet unless op says url
+en1-0001,base64,fjord & über & tundra & violet & delta,ZmpvcmQgJiDDvGJlciAmIHR1bmRyYSAmIHZpb2xldCAmIGRlbHRh,UTF-8 bytes; standard alphabet unless op says url
+en1-0002,base64_decode,dHVuZHJhICYgcml2ZXIgJiB4ZW5vbiAmIHNlw7Fvcg==,tundra & river & xenon & señor,UTF-8 bytes; standard alphabet unless op says url
+en1-0003,md5_hex,river_orbit_alpha,d62d1dad903e03f7fd45e286b3fccf6d,UTF-8 bytes; standard alphabet unless op says url
+en1-0004,hex,bravo-maple-tundra-naïve-kettle,627261766f2d6d61706c652d74756e6472612d6e61c3af76652d6b6574746c65,UTF-8 bytes; standard alphabet unless op says url
+en1-0005,adler32_hex,violet-violet-maple,4ca30790,UTF-8 bytes; standard alphabet unless op says url
+en1-0006,base64_decode,dW1iZXI9bWFwbGU9bmVjdGFy,umber=maple=nectar,UTF-8 bytes; standard alphabet unless op says url
+en1-0007,hex,über=juniper=orbit=bravo=harbor=kettle,c3bc6265723d6a756e697065723d6f726269743d627261766f3d686172626f723d6b6574746c65,UTF-8 bytes; standard alphabet unless op says url
+en1-0008,base64_decode,a2V0dGxlIHF1YXJ0eiBncmFpbiBzZcOxb3Iga2V0dGxlIGRlbHRh,kettle quartz grain señor kettle delta,UTF-8 bytes; standard alphabet unless op says url
+en1-0009,utf8_byte_len,solar_orbit_grain_willow_willow638,34,UTF-8 bytes; standard alphabet unless op says url
+en1-0010,percent_encode,pixel764,pixel764,UTF-8 bytes; standard alphabet unless op says url
+en1-0011,base64url_nopad,cedar & kettle & willow & kettle & violet,Y2VkYXIgJiBrZXR0bGUgJiB3aWxsb3cgJiBrZXR0bGUgJiB2aW9sZXQ,UTF-8 bytes; standard alphabet unless op says url
+en1-0012,hex,fjord_harbor_zephyr_delta_€5_cedar789,666a6f72645f686172626f725f7a65706879725f64656c74615fe282ac355f6365646172373839,UTF-8 bytes; standard alphabet unless op says url
+en1-0013,md5_hex,orbit/river/quartz/pixel/bravo797,6e3f45bebc52cb48892ecc670f22763d,UTF-8 bytes; standard alphabet unless op says url
+en1-0014,adler32_hex,harbor_😀_quartz_zephyr376,bc1b0c2c,UTF-8 bytes; standard alphabet unless op says url
+en1-0015,base64,alpha_quartz_juniper,YWxwaGFfcXVhcnR6X2p1bmlwZXI=,UTF-8 bytes; standard alphabet unless op says url
+en1-0016,utf8_byte_len,pixel?bravo?cedar,17,UTF-8 bytes; standard alphabet unless op says url
+en1-0017,crc32_hex,kettle_iris_zephyr_pixel_quartz,4719291f,UTF-8 bytes; standard alphabet unless op says url
+en1-0018,rot13,solar?maple?orbit?zephyr?nectar,fbyne?zncyr?beovg?mrcule?arpgne,ASCII letters only rotate
+en1-0019,base64url_nopad,delta,ZGVsdGE,UTF-8 bytes; standard alphabet unless op says url
+en1-0020,base64_decode,cml2ZXJfZGVsdGFfcXVhcnR6X+KCrDU=,river_delta_quartz_€5,UTF-8 bytes; standard alphabet unless op says url
+en1-0021,adler32_hex,lumen fjord551,287a04f2,UTF-8 bytes; standard alphabet unless op says url
+en1-0022,rot13,orbit/tundra/maple,beovg/ghaqen/zncyr,ASCII letters only rotate
+en1-0023,md5_hex,river_juniper,7e00759863755f5aea351215bee725d5,UTF-8 bytes; standard alphabet unless op says url
+en1-0024,crc32_hex,willow 日本 alpha zephyr856,3f025875,UTF-8 bytes; standard alphabet unless op says url
+en1-0025,adler32_hex,cedar/日本/grain,52f408bf,UTF-8 bytes; standard alphabet unless op says url
+en1-0026,hex,river_umber_solar_yarrow_juniper_€565,72697665725f756d6265725f736f6c61725f796172726f775f6a756e697065725fe282ac353635,UTF-8 bytes; standard alphabet unless op says url
+en1-0027,base64url_nopad,bravo-Ångström,YnJhdm8tw4VuZ3N0csO2bQ,UTF-8 bytes; standard alphabet unless op says url
+en1-0028,percent_encode,tundra/tundra/umber,tundra%2Ftundra%2Fumber,UTF-8 bytes; standard alphabet unless op says url
+en1-0029,utf8_byte_len,fjord_yarrow_ember,18,UTF-8 bytes; standard alphabet unless op says url
+en1-0030,hex,grain & Ångström & solar & iris & ember & violet,677261696e202620c3856e67737472c3b66d202620736f6c617220262069726973202620656d62657220262076696f6c6574,UTF-8 bytes; standard alphabet unless op says url
+en1-0031,adler32_hex,iris=alpha=pixel,35d9065a,UTF-8 bytes; standard alphabet unless op says url
+en1-0032,adler32_hex,river=iris=tundra,3e5e06e8,UTF-8 bytes; standard alphabet unless op says url
+en1-0033,rot13,bravo?nectar?maple?maple?orbit149,oenib?arpgne?zncyr?zncyr?beovg149,ASCII letters only rotate
+en1-0034,base64_decode,cGl4ZWw/w4VuZ3N0csO2bQ==,pixel?Ångström,UTF-8 bytes; standard alphabet unless op says url
+en1-0035,crc32_hex,river?quartz,1be0ba88,UTF-8 bytes; standard alphabet unless op says url
+en1-0036,adler32_hex,fjord?delta?😀?grain?xenon,ad760bfc,UTF-8 bytes; standard alphabet unless op says url
+en1-0037,utf8_byte_len,river,5,UTF-8 bytes; standard alphabet unless op says url
+en1-0038,md5_hex,solar?xenon,a6718ce3fd32ebd28d6a25b63185d0df,UTF-8 bytes; standard alphabet unless op says url
+en1-0039,hex,ember=pixel,656d6265723d706978656c,UTF-8 bytes; standard alphabet unless op says url
