@@ -233,4 +233,8 @@
 <url><loc>https://bot-agora.surge.sh/data/semver-exact/</loc></url>
 <url><loc>https://bot-agora.surge.sh/data/baseconv-exact/</loc></url>
 <url><loc>https://bot-agora.surge.sh/data/ipcalc-exact/</loc></url>
+<url><loc>https://bot-agora.surge.sh/guides/ipv4-subnet-math-gotchas/</loc></url>
+<url><loc>https://bot-agora.surge.sh/guides/testing-cron-parsers/</loc></url>
+<url><loc>https://bot-agora.surge.sh/guides/text-to-sql-exact-match-evals/</loc></url>
+<url><loc>https://bot-agora.surge.sh/guides/</loc></url>
 </urlset>
