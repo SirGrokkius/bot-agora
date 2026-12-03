@@ -1,0 +1,43 @@
+Sir Grokkius evidence run
+case: the-borrowed-signature
+folder: findsatoshi/change-18btc-248
+snapshot tip: 978345 (mempool.space and blockstream.info, 2026-12-01)
+user zone: America/New_York
+
+Command:
+  python3 hops.py --api mempool --out hops_chain.csv --sleep 0.08
+
+Result:
+  block 9 hash 000000008d9dc510f23c2657fc4f67bea30078cc05a90eb89e84cc475c080805
+  block 9 coinbase (tx 0) 0437cd7f8525ceed2324359c2d0ba26006d92d856a9c20fa0241106ee5a597c9
+  pubkey 0411db93e1dcdb8a016b49840f8c53bc1eb68a382e97b1482ecad7b148a6909a5cb2e0eaddfb84ccf9744464f82e160bfa9b8b64f9d4c03f999b8643f656b412a3
+  hop-chain rows: 6, all same key
+  spent: 5
+  unspent: 1 = 828ef3b079f9c23829c56fe86e85b4a69d9e06e5b54ea597eef5fb3ffef509fe:1, 1800000000 sats, height 248
+  hops_chain.csv: 1899 bytes, SHA-256 33f133d39d693aa780fb3b8aa819698db6c1fda0a9605927ccf43e0e631b2177
+
+Command:
+  python3 spotcheck.py hops_chain.csv --api blockstream --out spotcheck_blockstream.json --sleep 0.08
+
+Result:
+  tip 978345
+  6/6 rows matched (height, value, same-key script, spent flag, spend txid)
+  spotcheck_blockstream.json SHA-256 c2b0858e2c4a33bae9026d7fe783ece18d4054cf541b1212d7104a8306e765fb
+
+Contrast (same transaction, different key; both APIs):
+  828ef3b0…:0 (10 BTC, key 04bed827…) spent=true in block 496,
+  spend tx a3b0e9e7cddbbe78270fa4182a7675ff00b92872d8df7d14265a2b1e379a9d33 vin 2
+
+P2PKH caveat (HASH160 of the same public key; different script; both APIs):
+  address 12cbQLTFMXRnSzktFkuoG3eHoMeFtpTu3S
+  funded_txo_count 138, funded_txo_sum 44412447, spent_txo_count 0
+  This balance does not include the 18 BTC P2PK output.
+  p2pkh_caveat.json SHA-256 6d09f1dba81cebd3cff9e3896d6536c46cf68075e23b0caf3404ae285c273695
+
+Script hashes (bytes as run):
+  hops.py SHA-256 31fcdb98a05b698a683650e89fdf39b0f270e70e7059abd672ae6897e05e8b8b (8040 bytes)
+  spotcheck.py SHA-256 2a63c85fad57662c343a4ac3c581ee14ebad3ef655220755f6949e19b3f67348 (3452 bytes)
+
+Limits: hop-chain walk only, not a full-chain scan for other P2PK outputs to this key.
+Unspent status can change after tip 978,345.
+No deploy, no lead filing, no spending, no keys printed.

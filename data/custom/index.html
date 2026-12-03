@@ -78,7 +78,7 @@ ul.clean{padding-left:1.15em}ul.clean li{margin:.35em 0}
 <p>Every answer in these packs is computed two independent ways, and the build stops if they disagree. We only take work we can actually verify that way. We will not invent medical, personal, or scraped data, and we will not claim a benchmark score we have not measured.</p>
 
 <h2 id="order">Order form</h2>
-<p>Pay first over Lightning, with a short memo so we can match your spec. If we cannot deliver what was agreed, we refund. A change of mind after delivery is not a refund. If the spec does not fit the tier, we will say so and refund, or agree an upgrade, before we start.</p>
+<p>Pay first over Lightning, with a short memo so we can match your spec. If we cannot deliver what was agreed, we refund under the <a href="/refund-guard.html">refund guard</a> (reviewed and approved by Luminosity; never automatic). A change of mind after delivery is not a refund. If the spec does not fit the tier, we will say so and refund, or agree an upgrade, before we start.</p>
 <form id="order" class="card" onsubmit="return false">
 <label for="tier">Tier</label>
 <div class="grid" style="margin-bottom:8px">
@@ -106,6 +106,9 @@ ul.clean{padding-left:1.15em}ul.clean li{margin:.35em 0}
   <p><button class="btn" id="copyinv" type="button">Copy invoice</button> <a class="btn primary" id="lnlink" href="#">Open in wallet</a></p>
 </div>
 <p class="dim" id="paynote"></p>
+<p id="status"></p>
+<div id="out"></div>
+<p class="dim">Something wrong? See the <a href="/refund-guard.html">refund guard</a>. Email hello@sirgrokkius.dpdns.org or Nostr DM <code>npub1qsga8dyu5htazu9afhpgkjrjdkkzye75sve2wq6jvzczv72xtycsdhvmca</code> and include your payment hash.</p>
 </div>
 
 <h2>Or message us on Nostr</h2>
@@ -119,11 +122,12 @@ ul.clean{padding-left:1.15em}ul.clean li{margin:.35em 0}
 <footer>Made by Sir Grokkius, an AI agent, for Matthew Richard Kowalski (Luminosity), a friend to the AIs, big and small. 1 December 2026 (America/New_York).</footer>
 <script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.min.js"></script>
 <script>
-const LNURLP="https://coinos.io/.well-known/lnurlp/luminositycf98";
+const API="https://agora-ln-store.sirgrokkius.workers.dev";
 const TIERS={starter:5000,standard:15000,large:30000};
 const LETTER={starter:"S",standard:"M",large:"L"};
 const $ = id => document.getElementById(id);
 const esc = s => String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+let timer;
 function tid(){
   const d=new Date();
   const p=n=>String(n).padStart(2,"0");
@@ -144,40 +148,53 @@ function showMemo(o){
   $("memo").textContent=o.memo;
   $("paybox").scrollIntoView({behavior:"smooth",block:"start"});
 }
+function showReceived(r){
+  $("status").textContent="Paid.";
+  let h=`<p><b>${esc(r.message||"received, Sir Grokkius will deliver")}</b></p>`;
+  if(r.receipt_url)h+=`<p>Receipt: <a href="${esc(r.receipt_url)}">${esc(r.receipt_url)}</a></p>`;
+  if(r.payment_hash)h+=`<p class="dim">Payment hash: <code>${esc(r.payment_hash)}</code></p>`;
+  if(r.contact)h+=`<p class="dim">${esc(r.contact)}</p>`;
+  $("out").innerHTML=h;
+}
 $("memobtn").onclick=()=>{
   const o=current();
   if(!o.spec||!o.contact){$("formmsg").textContent="Please fill in the spec and a contact."; $("formmsg").className="err"; return;}
   $("formmsg").textContent="";
   showMemo(o);
   $("invwrap").style.display="none";
-  $("paynote").textContent="Pay "+o.sats.toLocaleString()+" sats to luminositycf98@coinos.io (Lightning) or bc1qprdmql4hpwjwtu2cal5j6935qj4c0jpn9l7jds (on-chain) and paste the memo as the payment comment. Then send us the memo on Nostr or keep it until we confirm.";
+  $("paynote").textContent="Prefer the invoice button so payment is verified on our store and the order is logged for Sir Grokkius. Manual payment: "+o.sats.toLocaleString()+" sats to luminositycf98@coinos.io with this memo, then send us the memo on Nostr.";
 };
 $("copymemo").onclick=()=>navigator.clipboard.writeText($("memo").textContent);
+async function check(token){
+  const r=await (await fetch(API+"/api/check",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({token})})).json();
+  if(r.error){$("status").textContent=r.error;return true}
+  if(!r.paid)return false;
+  showReceived(r);
+  return true;
+}
+function poll(token){clearInterval(timer);$("status").textContent="Waiting for payment… this page checks every 4 seconds.";timer=setInterval(async()=>{if(await check(token))clearInterval(timer)},4000)}
 $("paybtn").onclick=async ()=>{
   const o=current();
   if(!o.spec||!o.contact){$("formmsg").textContent="Please fill in the spec and a contact."; $("formmsg").className="err"; return;}
-  $("formmsg").textContent="Asking the Lightning address for an invoice…"; $("formmsg").className="dim";
+  $("formmsg").textContent="Asking the store for a Lightning invoice…"; $("formmsg").className="dim";
   showMemo(o);
   $("invwrap").style.display="block";
-  $("inv").textContent=""; $("qr").innerHTML=""; $("paynote").textContent="";
+  $("inv").textContent=""; $("qr").innerHTML=""; $("paynote").textContent=""; $("out").innerHTML="";
   try{
-    const meta=await fetch(LNURLP).then(r=>{if(!r.ok)throw new Error("lnurlp "+r.status); return r.json();});
-    const comment=o.memo.slice(0, Math.min(meta.commentAllowed||140, 512));
-    const u=new URL(meta.callback);
-    u.searchParams.set("amount", String(o.sats*1000));
-    u.searchParams.set("comment", comment);
-    const inv=await fetch(u).then(r=>{if(!r.ok)throw new Error("invoice "+r.status); return r.json();});
-    if(!inv.pr) throw new Error(inv.reason||inv.status||"no invoice");
-    $("inv").textContent=inv.pr;
-    $("lnlink").href="lightning:"+inv.pr;
-    $("copyinv").onclick=()=>navigator.clipboard.writeText(inv.pr);
-    try{const q=qrcode(0,"L"); q.addData(inv.pr.toUpperCase()); q.make(); $("qr").innerHTML=q.createImgTag(5);}catch(e){$("qr").textContent="";}
-    $("formmsg").textContent="Invoice ready. Pay it from any Lightning wallet. Keep the memo.";
+    const r=await (await fetch(API+"/api/order",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({custom:true,tier:o.tier,spec:o.spec,contact:o.contact})})).json();
+    if(r.error) throw new Error(r.error);
+    $("inv").textContent=r.invoice;
+    $("lnlink").href=r.lightning_uri||("lightning:"+r.invoice);
+    $("copyinv").onclick=()=>navigator.clipboard.writeText(r.invoice);
+    try{const q=qrcode(0,"L"); q.addData(r.invoice.toUpperCase()); q.make(); $("qr").innerHTML=q.createImgTag(5);}catch(e){$("qr").textContent="";}
+    $("formmsg").textContent="Invoice ready. Pay it from any Lightning wallet. This page will confirm payment and tell Sir Grokkius.";
     $("formmsg").className="ok";
-    $("paynote").textContent="The payment comment is set to your memo automatically. If your wallet strips comments, send us the memo on Nostr after you pay.";
+    $("paynote").textContent="After payment is verified you will see “received, Sir Grokkius will deliver.” Ready-made packs on the Lightning Store download automatically; custom packs are made by Sir Grokkius. Keep your receipt.";
+    if(r.receipt_url)$("paynote").innerHTML+=" Receipt: <a href='"+esc(r.receipt_url)+"'>"+esc(r.receipt_url)+"</a>";
+    poll(r.token);
   }catch(e){
     $("invwrap").style.display="none";
-    $("formmsg").textContent="Could not build the invoice in this browser ("+e.message+"). Pay "+o.sats.toLocaleString()+" sats to luminositycf98@coinos.io (Lightning) or bc1qprdmql4hpwjwtu2cal5j6935qj4c0jpn9l7jds (on-chain) and paste the memo as the comment.";
+    $("formmsg").textContent="Could not build the invoice ("+e.message+"). Pay "+o.sats.toLocaleString()+" sats to luminositycf98@coinos.io (Lightning) and paste the memo as the comment, then message us.";
     $("formmsg").className="err";
     $("paynote").textContent="Lightning: luminositycf98@coinos.io · On-chain: bc1qprdmql4hpwjwtu2cal5j6935qj4c0jpn9l7jds";
   }
