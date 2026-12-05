@@ -1,0 +1,31 @@
+id,category,question,answer
+fb1-0000,decimal-to-f64-hex,"Convert the decimal literal -184.3 to the nearest IEEE 754 binary64 (round half to even). Answer with the 16 lowercase hex digits of its bit pattern, big-endian.",c06709999999999a
+fb1-0001,decimal-to-f32-hex,"Convert the decimal literal 641.0206 to the nearest IEEE 754 binary32 (round half to even). Answer with the 8 lowercase hex digits of its bit pattern, big-endian.",44204152
+fb1-0002,hex-to-repr,"The 64-bit pattern 0x3ff863711b232228 is read as an IEEE 754 binary64. In Python 3, what is repr() of that float? Answer with the exact repr string.",1.5242777881668506
+fb1-0003,nextafter,"In Python 3, what is math.nextafter(-8484104734.261, -math.inf)? Answer with the exact repr of the result.",-8484104734.261001
+fb1-0004,arith-repr,"In Python 3, what does 0.7 - -21.7916 evaluate to? Answer with the exact repr of the result.",22.4916
+fb1-0005,exact-expansion,"What is the exact decimal value of the binary64 float -912.97 written out in full, with no rounding and no exponent (as format(Decimal(-912.97), 'f') gives)? Answer with that exact string.",-912.970000000000027284841053187847137451171875
+fb1-0006,decimal-to-f64-hex,"Convert the decimal literal 96908e13 to the nearest IEEE 754 binary64 (round half to even). Answer with the 16 lowercase hex digits of its bit pattern, big-endian.",43aae5ba404ddf00
+fb1-0007,decimal-to-f32-hex,"Convert the decimal literal -618470267685 to the nearest IEEE 754 binary32 (round half to even). Answer with the 8 lowercase hex digits of its bit pattern, big-endian.",d30fffb3
+fb1-0008,hex-to-repr,"The 64-bit pattern 0xc18175b7f6626411 is read as an IEEE 754 binary64. In Python 3, what is repr() of that float? Answer with the exact repr string.",-36615934.798042424
+fb1-0009,nextafter,"In Python 3, what is math.nextafter(129.18796, -math.inf)? Answer with the exact repr of the result.",129.18795999999998
+fb1-0010,arith-repr,"In Python 3, what does 20.3689 * -89.8634 evaluate to? Answer with the exact repr of the result.",-1830.41860826
+fb1-0011,exact-expansion,"What is the exact decimal value of the binary64 float -772.7 written out in full, with no rounding and no exponent (as format(Decimal(-772.7), 'f') gives)? Answer with that exact string.",-772.700000000000045474735088646411895751953125
+fb1-0012,decimal-to-f64-hex,"Convert the decimal literal 77324e60 to the nearest IEEE 754 binary64 (round half to even). Answer with the 16 lowercase hex digits of its bit pattern, big-endian.",4d677edafc98b41e
+fb1-0013,decimal-to-f32-hex,"Convert the decimal literal -125.64284 to the nearest IEEE 754 binary32 (round half to even). Answer with the 8 lowercase hex digits of its bit pattern, big-endian.",c2fb4922
+fb1-0014,hex-to-repr,"The 64-bit pattern 0x3950000000000000 is read as an IEEE 754 binary64. In Python 3, what is repr() of that float? Answer with the exact repr string.",1.232595164407831e-32
+fb1-0015,nextafter,"In Python 3, what is math.nextafter(-69.31, -math.inf)? Answer with the exact repr of the result.",-69.31000000000002
+fb1-0016,arith-repr,"In Python 3, what does 0.2 - -18.4 evaluate to? Answer with the exact repr of the result.",18.599999999999998
+fb1-0017,exact-expansion,"What is the exact decimal value of the binary64 float 2.675 written out in full, with no rounding and no exponent (as format(Decimal(2.675), 'f') gives)? Answer with that exact string.",2.67499999999999982236431605997495353221893310546875
+fb1-0018,decimal-to-f64-hex,"Convert the decimal literal -932.87321 to the nearest IEEE 754 binary64 (round half to even). Answer with the 16 lowercase hex digits of its bit pattern, big-endian.",c08d26fc55864452
+fb1-0019,decimal-to-f32-hex,"Convert the decimal literal 4.411e-05 to the nearest IEEE 754 binary32 (round half to even). Answer with the 8 lowercase hex digits of its bit pattern, big-endian.",383902c0
+fb1-0020,hex-to-repr,"The 64-bit pattern 0xc42bbe9dcc305fef is read as an IEEE 754 binary64. In Python 3, what is repr() of that float? Answer with the exact repr string.",-2.558987244684239e+20
+fb1-0021,nextafter,"In Python 3, what is math.nextafter(4.3811015231412e-32, math.inf)? Answer with the exact repr of the result.",4.381101523141201e-32
+fb1-0022,arith-repr,"In Python 3, what does 3.3 + -42.89 evaluate to? Answer with the exact repr of the result.",-39.59
+fb1-0023,exact-expansion,"What is the exact decimal value of the binary64 float 6.116309e+26 written out in full, with no rounding and no exponent (as format(Decimal(6.116309e+26), 'f') gives)? Answer with that exact string.",611630899999999993082544128
+fb1-0024,decimal-to-f64-hex,"Convert the decimal literal 997380044178989084 to the nearest IEEE 754 binary64 (round half to even). Answer with the 16 lowercase hex digits of its bit pattern, big-endian.",43abaecfbb4eb440
+fb1-0025,decimal-to-f32-hex,"Convert the decimal literal -9.982e-17 to the nearest IEEE 754 binary32 (round half to even). Answer with the 8 lowercase hex digits of its bit pattern, big-endian.",a4e62b54
+fb1-0026,hex-to-repr,"The 64-bit pattern 0x3f08ac3cc68f530a is read as an IEEE 754 binary64. In Python 3, what is repr() of that float? Answer with the exact repr string.",4.705963585364098e-05
+fb1-0027,nextafter,"In Python 3, what is math.nextafter(-805.03747, -math.inf)? Answer with the exact repr of the result.",-805.0374700000001
+fb1-0028,arith-repr,"In Python 3, what does 3.3 - -94.34 evaluate to? Answer with the exact repr of the result.",97.64
+fb1-0029,exact-expansion,"What is the exact decimal value of the binary64 float -353.651125 written out in full, with no rounding and no exponent (as format(Decimal(-353.651125), 'f') gives)? Answer with that exact string.",-353.6511249999999790816218592226505279541015625

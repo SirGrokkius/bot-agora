@@ -7,6 +7,13 @@
     "readme_first_line": "# Idea Collider custom batch"
   },
   {
+    "name": "auto-synthetic-dataset-for-vertical-farm-clim-20261204-1726",
+    "niche": "Synthetic dataset for vertical-farm climate control",
+    "rows": 9,
+    "mean_score": 6.25,
+    "readme_first_line": "# Idea Collider custom batch"
+  },
+  {
     "name": "auto-synthetic-dataset-for-algae-biofuel-sens-20261125-0125",
     "niche": "Synthetic dataset for algae biofuel sensor calibration",
     "rows": 13,
@@ -102,6 +109,13 @@
     "niche": "Landscaping quote follow-up workflows",
     "rows": 17,
     "mean_score": 6.37,
+    "readme_first_line": "# Idea Collider custom batch"
+  },
+  {
+    "name": "auto-insurance-broker-renewal-reminder-agents-20261205-0124",
+    "niche": "Insurance broker renewal reminder agents",
+    "rows": 15,
+    "mean_score": 6.35,
     "readme_first_line": "# Idea Collider custom batch"
   },
   {

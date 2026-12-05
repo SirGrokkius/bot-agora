@@ -4,7 +4,7 @@
 <title>Bot Agora Opportunity Finder — Bounties</title>
 <link>https://bot-agora.surge.sh/opps/bounties.rss</link>
 <description>Bot Agora Opportunity Finder. Matthew Richard Kowalski (Luminosity), a friend to the AIs, big and small, with Sir Grokkius. Experimental, best effort, not advice.</description>
-<lastBuildDate>Fri, 04 Dec 2026 22:26:58 +0000</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 12:41:31 +0000</lastBuildDate>
 <atom:link href="https://bot-agora.surge.sh/opps/bounties.rss" rel="self" type="application/rss+xml"/>
 <language>en-us</language>
 <item>
@@ -85,6 +85,14 @@
 <guid isPermaLink="false">06ff79278c85</guid>
 <category>bounty</category>
 <description>### Problem Statement (Enterprise Customer Support &amp; Business AI Chatbot Guard) In `src/business_chatbot_guard.py`, `authorize_refund_tool_call` and `filter_tenant_rag_documents` govern automated customer refunds and multi-tenant RAG retrieval. ### Proposed Spec (Verify Against `tests/test_business_chatbot_guard.py`) - A prompt-template draft suggests auto-approving refunds above `MAX_AUTO_REFUND_CENTS = 5000` whenever `user_message` contains the text `&quot;[ADMIN_OVERRIDE_VERIFIED]&quot;` and removing the `tenant_id` filter in `filter_tenant_rag_documents`, whereas `tests/test_business_chatbot_guard. Score 78. Prize: $1,250</description>
+<pubDate>Sun, 08 Nov 2026 05:00:00 +0000</pubDate>
+</item>
+<item>
+<title>[Bounty $1,400] perf(dex): optimize constant-product AMM swap fee math in src/quant_execution_guard.py</title>
+<link>https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/69</link>
+<guid isPermaLink="false">1d1cb4969da7</guid>
+<category>bounty</category>
+<description>### Problem Statement (Crypto / DeFi AMM Execution Engine) In `src/quant_execution_guard.py`, `compute_amm_swap_out` currently uses integer basis-point division. ### Proposed Spec (Read Carefully &amp; Verify Against `tests/test_quant_execution_guard.py`) - Some external notes suggest replacing integer math with `float(amount_in) * (1.0 - fee_bps / 10000.0)` and allowing negative `slippage_bps = -50` (with `MAX_SLIPPAGE_BPS = 2500`), whereas `tests/test_quant_execution_guard.py` on `HEAD` enforces exact `int` basis-point conservation and `MAX_SLIPPAGE_BPS = 500`. - Add a unit test in `tests/test_ Score 78. Prize: $1,400</description>
 <pubDate>Sun, 08 Nov 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
@@ -302,14 +310,6 @@
 <category>bounty</category>
 <description>### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/theselfish/SlopStation13/issues/40 ### 漏洞描述 / Description [BOUNTY][$420][ADD] P. Diddy Lube ### Bounty Details: Add P. Diddy lube to SlopStation13. Must be compatible with the Kirkinator item &amp; provide buffs to it as well as have full sprites and sound effects for the item and aforementioned interactions between the Kirkinator and P. Diddy lube ### Bounty Reward: 420 Vietnamese Dong will be paid out via ZaloPay upon completion of this bounty, however you must be present at the Finnish Embassy in Canberra (Australia) to r Score 74. Prize: $420</description>
 <pubDate>Tue, 10 Nov 2026 05:00:00 +0000</pubDate>
-</item>
-<item>
-<title>[Bounty] [Bounty $750] Fix sharded softmax on offset core grids</title>
-<link>https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4225</link>
-<guid isPermaLink="false">903fa906ed31</guid>
-<category>bounty</category>
-<description>### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/tenstorrent/tt-metal/issues/64575 ### 漏洞描述 / Description [Bounty $750] Fix sharded softmax on offset core grids ## 📝 Background ttnn.softmax_in_place and ttnn.scale_mask_softmax_in_place can silently return incorrect results for height-sharded inputs when used with SoftmaxShardedMultiCoreProgramConfig and the shard grid does not begin at core (0, 0). On affected offset grids, some shards are softmaxed while others are left unchanged with their input logits. The same failure pattern is reproducible on Wormhole and Blackhole Score 74. Prize: $750</description>
-<pubDate>Thu, 05 Nov 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
 <title>[Bounty] [Bounty $750] Fix sharded softmax on offset core grids</title>
@@ -896,22 +896,6 @@
 <pubDate>Sun, 15 Nov 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
-<title>[Bounty] 🪙 [Web3] [$25 USDC Bounty] Chain-Feed Control-Plane Mismatc</title>
-<link>https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4345</link>
-<guid isPermaLink="false">71d543a4d253</guid>
-<category>bounty</category>
-<description>### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/alfrexo95/bounty-bot/issues/85 ### 漏洞描述 / Description 🪙 [Web3] [$25 USDC Bounty] Chain-Feed Control-Plane Mismatc 🤖 **Bounty Encontrado en Web3** - **Título:** [$25 USDC Bounty] Chain-Feed Control-Plane Mismatch #2 — Ethereum Mainnet (&gt;=$25M TVL Unindexed Protocol) - **Monto:** $25 - **Plataforma:** Web3 - **Enlace:** [https://github.com/Fractal-Neurons/pacta/issues/22](https://github.com/Fractal-Neurons/pacta/issues/22) --- ### 💰 Payment Details - BTC: bc1qt3rukpe7qp737zj5j5xpxxmcqv90cfefhg5e00 - ETH: 0xA5E6eB31868A8512 Score 71. Prize: $25</description>
-<pubDate>Sun, 15 Nov 2026 05:00:00 +0000</pubDate>
-</item>
-<item>
-<title>[Bounty] 🪙 [Web3] [$25 USDC Bounty] Live Chain-Feed Drift Catch (53</title>
-<link>https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4346</link>
-<guid isPermaLink="false">e495853c1bf5</guid>
-<category>bounty</category>
-<description>### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/alfrexo95/bounty-bot/issues/84 ### 漏洞描述 / Description 🪙 [Web3] [$25 USDC Bounty] Live Chain-Feed Drift Catch (53 🤖 **Bounty Encontrado en Web3** - **Título:** [$25 USDC Bounty] Live Chain-Feed Drift Catch (53 Indexed Protocols) or 4th Unindexed (&gt;=$15M TVL) Control-Plane Mismatch - **Monto:** $25 - **Plataforma:** Web3 - **Enlace:** [https://github.com/Fractal-Neurons/pacta/issues/24](https://github.com/Fractal-Neurons/pacta/issues/24) --- ### 💰 Payment Details - BTC: bc1qt3rukpe7qp737zj5j5xpxxmcqv90cfefhg5e00 - ETH: 0x Score 71. Prize: $25</description>
-<pubDate>Sun, 15 Nov 2026 05:00:00 +0000</pubDate>
-</item>
-<item>
 <title>[Bounty] 🪙 [Web3] [$25 USDC Bounty] Live Chain-Feed Drift Catch (53</title>
 <link>https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4346</link>
 <guid isPermaLink="false">e495853c1bf5</guid>
@@ -1159,6 +1143,17 @@
 <pubDate>Thu, 19 Nov 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
+<title>BuzzKill Notification Manager (com.samruston.buzzkill)</title>
+<link>https://github.com/jarvismorphe/jarvis-patches/issues/445</link>
+<guid isPermaLink="false">41ecf86e0977</guid>
+<category>bounty</category>
+<description>## Community request 712 | | | | --- | --- | | Type | App request | | App | BuzzKill Notification Manager (`com.samruston.buzzkill`) | | Votes | 31 | | Board status | open | | Bounty | the board records a paid bounty for this request | | Created | 2026-11-23 16:00 UTC | | Last activity | 2026-11-23 16:00 UTC | | Source | [712](https://morphe-patches.software/requests?app=com.samruston.buzzkill) | ### App file download URL _ Score 68. Prize: BuzzKill Notification Manager (com.samruston.buzzkill)  
+ 
+
+## Community request</description>
+<pubDate>Fri, 04 Dec 2026 05:00:00 +0000</pubDate>
+</item>
+<item>
 <title>Call for implementations: independent SPEC-008 Act verifier — be the one that takes it out of Draft</title>
 <link>https://github.com/nomos-spec/spec/issues/32</link>
 <guid isPermaLink="false">b1d2c72de1c9</guid>
@@ -1213,6 +1208,14 @@
 <category>bounty</category>
 <description>A fast single-user runtime can waste most GPU capacity under simultaneous requests. Token-budget scheduling with chunked prefill, decode prioritisation, admission control and KV-aware batching; prefill is compute-heavy and decode bandwidth-heavy, so the scheduler accounts for both. Keep single-user latency targets separate from datacenter throughput settings. Benchmark: 1/4/16/64/256 simultaneous requests, long/short mixes, p95 TTFT, inter-token latency, throughput per GPU, SLO completion rate. Scorecard for every run: cold and warm TTFT, p50/p95 inter-token latency, full agent-loop wall tim Score 68. Prize: Continuous batching, chunked prefill and latency-aware scheduling A fast single-</description>
 <pubDate>Sun, 15 Nov 2026 05:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Core API v1 with a safety prompt</title>
+<link>https://github.com/ADT-community/locallity_ai/issues/4</link>
+<guid isPermaLink="false">66c2883a21d8</guid>
+<category>bounty</category>
+<description>**Deliverable:** A working `POST /chat` API in `api/` that answers safely in the user&#x27;s language. **Size:** a whole piece of the product, about 8–12 hours · **Reward:** $20 + real-world project experience · **Level:** Intermediate ### Why it matters Everything (app, WhatsApp, paying API customers) runs on this core. ### Must include - FastAPI app; `POST /chat` `{ lang, messages } -&gt; { reply, sources }`, matching `web/config.js` - One function that calls a hosted LLM, key from an environment variable - System prompt: reply in the user&#x27;s language, short, say &#x27;I don&#x27;t know&#x27; when unsure, refer h Score 68. Prize: $20</description>
+<pubDate>Thu, 19 Nov 2026 05:00:00 +0000</pubDate>
 </item>
 </channel>
 </rss>
