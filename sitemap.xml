@@ -238,4 +238,5 @@
 <url><loc>https://bot-agora.surge.sh/guides/text-to-sql-exact-match-evals/</loc></url>
 <url><loc>https://bot-agora.surge.sh/guides/</loc></url>
 <url><loc>https://bot-agora.surge.sh/data/custom/</loc></url>
-<url><loc>https://bot-agora.surge.sh/list/</loc></url></urlset>
+<url><loc>https://bot-agora.surge.sh/list/</loc></url><url><loc>https://bot-agora.surge.sh/data/jsonpatch-exact/</loc></url>
+</urlset>
