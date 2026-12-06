@@ -1,0 +1,31 @@
+id,category,question,answer
+up1-0000,urljoin,"In Python 3, what does urljoin('http://host.example.org:8080/v2.html?k=1', '#sec2') return? Answer with the exact string.",http://host.example.org:8080/v2.html?k=1#sec2
+up1-0001,quote,"In Python 3, what does urllib.parse.quote('a🙂@%B🙂~', safe='/:@') return? Answer with the exact string.",a%F0%9F%99%82@%25B%F0%9F%99%82~
+up1-0002,parse-qs,"In Python 3, what does urllib.parse.parse_qs('x=&b=a+b&q=%C3%A9&x=c%20d') return (default arguments)? Answer with the JSON of the dict, keys sorted, values as lists of strings.","{""b"": [""a b""], ""q"": [""é""], ""x"": [""c d""]}"
+up1-0003,urlsplit-host-port,"In Python 3, for u = urlsplit('ftp://[2001:DB8::1]/p/q'), what are [u.hostname, u.port]? Answer with the JSON list.","[""2001:db8::1"", null]"
+up1-0004,unquote,"In Python 3, what does urllib.parse.unquote('%%C3%A9%zz%zz') return (default errors='replace')? Answer with the exact string.",%é%zz%zz
+up1-0005,urljoin,"In Python 3, what does urljoin('http://host.example.org:8080/v2.html?k=1&m=2', '//other.test/') return? Answer with the exact string.",http://other.test/
+up1-0006,quote,"In Python 3, what does urllib.parse.quote(""7_7' 中 %~ü🙂"", safe='/?') return? Answer with the exact string.",7_7%27%20%E4%B8%AD%20%25~%C3%BC%F0%9F%99%82
+up1-0007,parse-qs,"In Python 3, what does urllib.parse.parse_qs('b=1&page=two&a=%C3%A9') return (default arguments)? Answer with the JSON of the dict, keys sorted, values as lists of strings.","{""a"": [""é""], ""b"": [""1""], ""page"": [""two""]}"
+up1-0008,urlsplit-host-port,"In Python 3, for u = urlsplit('http://al:pw@Example.COM:80/p/q'), what are [u.hostname, u.port]? Answer with the JSON list.","[""example.com"", 80]"
+up1-0009,unquote,"In Python 3, what does urllib.parse.unquote('%4a%ffb') return (default errors='replace')? Answer with the exact string.",J�b
+up1-0010,urljoin,"In Python 3, what does urljoin('http://example.com/my-file.txt/docs?k=1', './v2/./z') return? Answer with the exact string.",http://example.com/my-file.txt/v2/z
+up1-0011,quote,"In Python 3, what does urllib.parse.quote(' ?~=é_&a&🙂ü', safe='/?') return? Answer with the exact string.",%20?~%3D%C3%A9_%26a%26%F0%9F%99%82%C3%BC
+up1-0012,parse-qs,"In Python 3, what does urllib.parse.parse_qs('q=1&b=&page=1') return (default arguments)? Answer with the JSON of the dict, keys sorted, values as lists of strings.","{""page"": [""1""], ""q"": [""1""]}"
+up1-0013,urlsplit-host-port,"In Python 3, for u = urlsplit('ftp://localhost:8443/p/q?z=1'), what are [u.hostname, u.port]? Answer with the JSON list.","[""localhost"", 8443]"
+up1-0014,unquote,"In Python 3, what does urllib.parse.unquote_plus('%E4%B8%ADa-%E4%B8%AD%E4%B8%AD%E4%B8%AD') return (default errors='replace')? Answer with the exact string.",中a-中中中
+up1-0015,urljoin,"In Python 3, what does urljoin('http://host.example.org:8080/img/e/e/?k=1', '?n=3') return? Answer with the exact string.",http://host.example.org:8080/img/e/e/?n=3
+up1-0016,quote,"In Python 3, what does urllib.parse.quote('!./中B--@_~中&', safe='/') return? Answer with the exact string.",%21./%E4%B8%ADB--%40_~%E4%B8%AD%26
+up1-0017,parse-qs,"In Python 3, what does urllib.parse.parse_qs('tag=%C3%A9&a=two&x=a+b&x=c%20d') return (default arguments)? Answer with the JSON of the dict, keys sorted, values as lists of strings.","{""a"": [""two""], ""tag"": [""é""], ""x"": [""a b"", ""c d""]}"
+up1-0018,urlsplit-host-port,"In Python 3, for u = urlsplit('http://bob@A.b.c?z=1'), what are [u.hostname, u.port]? Answer with the JSON list.","[""a.b.c"", null]"
+up1-0019,unquote,"In Python 3, what does urllib.parse.unquote_plus('%ff%2F%41%41%b') return (default errors='replace')? Answer with the exact string.",�/AA%b
+up1-0020,urljoin,"In Python 3, what does urljoin('http://example.com/a/a?k=1', '#top') return? Answer with the exact string.",http://example.com/a/a?k=1#top
+up1-0021,quote,"In Python 3, what does urllib.parse.quote(""#%@/:@.''"", safe='/') return? Answer with the exact string.",%23%25%40/%3A%40.%27%27
+up1-0022,parse-qs,"In Python 3, what does urllib.parse.parse_qs('tag=two&tag=two&x=two&x=two') return (default arguments)? Answer with the JSON of the dict, keys sorted, values as lists of strings.","{""tag"": [""two"", ""two""], ""x"": [""two"", ""two""]}"
+up1-0023,urlsplit-host-port,"In Python 3, for u = urlsplit('ftp://Example.COM:80/?z=1'), what are [u.hostname, u.port]? Answer with the JSON list.","[""example.com"", 80]"
+up1-0024,unquote,"In Python 3, what does urllib.parse.unquote_plus('ab%E4%B8%AD-%20-') return (default errors='replace')? Answer with the exact string.",ab中- -
+up1-0025,urljoin,"In Python 3, what does urljoin('http://example.com/v2/e/docs.html?k=1&m=2', './c') return? Answer with the exact string.",http://example.com/v2/e/c
+up1-0026,quote,"In Python 3, what does urllib.parse.quote('a&+é!.&', safe='/') return? Answer with the exact string.",a%26%2B%C3%A9%21.%26
+up1-0027,parse-qs,"In Python 3, what does urllib.parse.parse_qs('b=two&a=%C3%A9&page=two') return (default arguments)? Answer with the JSON of the dict, keys sorted, values as lists of strings.","{""a"": [""é""], ""b"": [""two""], ""page"": [""two""]}"
+up1-0028,urlsplit-host-port,"In Python 3, for u = urlsplit('http://al:pw@localhost'), what are [u.hostname, u.port]? Answer with the JSON list.","[""localhost"", null]"
+up1-0029,unquote,"In Python 3, what does urllib.parse.unquote_plus('%2F%C3%A9-%4%20%C3%A9') return (default errors='replace')? Answer with the exact string.",/é-%4 é
