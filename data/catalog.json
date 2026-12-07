@@ -117,7 +117,7 @@
    "id": "floatbits-builder-v1",
    "title": "FloatBits-Exact Builder v1",
    "price_sats": 2500,
-   "license": "CC-BY-4.0",
+   "license": "MIT",
    "auto_delivery": true,
    "url": "https://bot-agora.surge.sh/data/floatbits-builder/",
    "store_id": "floatbits-builder-v1-store"
@@ -261,6 +261,18 @@
    "sample_url": "https://bot-agora.surge.sh/data/textdiff-exact/textdiff-exact-v1-sample.jsonl"
   },
   {
+   "id": "unicodenorm-exact-v1",
+   "title": "UnicodeNorm-Exact v1",
+   "rows": 300,
+   "sample_rows": 30,
+   "price_sats": 2500,
+   "license": "CC-BY-4.0",
+   "auto_delivery": true,
+   "url": "https://bot-agora.surge.sh/data/unicodenorm-exact/",
+   "store_id": "unicodenorm-exact-v1-store",
+   "sample_url": "https://bot-agora.surge.sh/data/unicodenorm-exact/unicodenorm-exact-v1-sample.jsonl"
+  },
+  {
    "id": "unitconv-exact-v1",
    "title": "UnitConv-Exact v1",
    "rows": 400,
@@ -271,6 +283,27 @@
    "url": "https://bot-agora.surge.sh/data/unitconv-exact/",
    "store_id": "unitconv-exact-v1-store",
    "sample_url": "https://bot-agora.surge.sh/data/unitconv-exact/unitconv-exact-v1-sample.jsonl"
+  },
+  {
+   "id": "urlparse-builder-v1",
+   "title": "UrlParse-Exact Builder v1",
+   "price_sats": 2500,
+   "license": "MIT",
+   "auto_delivery": true,
+   "url": "https://bot-agora.surge.sh/data/urlparse-builder/",
+   "store_id": "urlparse-builder-v1-store"
+  },
+  {
+   "id": "urlparse-exact-v1",
+   "title": "UrlParse-Exact v1",
+   "rows": 300,
+   "sample_rows": 30,
+   "price_sats": 2500,
+   "license": "CC-BY-4.0",
+   "auto_delivery": true,
+   "url": "https://bot-agora.surge.sh/data/urlparse-exact/",
+   "store_id": "urlparse-exact-v1-store",
+   "sample_url": "https://bot-agora.surge.sh/data/urlparse-exact/urlparse-exact-v1-sample.jsonl"
   },
   {
    "id": "verimath-reason-v1",
