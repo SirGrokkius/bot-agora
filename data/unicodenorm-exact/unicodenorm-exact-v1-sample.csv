@@ -1,0 +1,31 @@
+id,category,question,answer
+un1-0000,nfd-nfkd,"In Python 3, what does unicodedata.normalize('NFD', 'Ångstrom') return? Answer with the exact string.",Ångstrom
+un1-0001,canon-equiv,"In Python 3, is unicodedata.normalize('NFD', 'ñ ™') == unicodedata.normalize('NFD', 'ﬁle.txt')? Answer yes or no.",no
+un1-0002,json-dumps,"In Python 3, what does json.dumps('é́', ensure_ascii=False, sort_keys=False, separators=(', ', ': ')) return? Answer with the exact string.","""é́"""
+un1-0003,json-loads,"In Python 3, what does json.loads('""\\ud800\\udf48""') return? Answer with JSON (ensure_ascii=False, sort_keys=True, separators=(',', ':')).","""𐍈"""
+un1-0004,ascii-encode,"In Python 3, what does 'è'.encode('ascii', errors='backslashreplace').decode('ascii') return? Answer with the exact string.",e\u0300
+un1-0005,nfd-nfkd,"In Python 3, what does unicodedata.normalize('NFD', '값') return? Answer with the exact string.",값
+un1-0006,canon-equiv,"In Python 3, is unicodedata.normalize('NFD', 'Ά') == unicodedata.normalize('NFD', 'Ά')? Answer yes or no.",yes
+un1-0007,json-dumps,"In Python 3, what does json.dumps({'z': {'a': [[], ['김-JSON', -7, '̈́é']]}, 'key': {'a': None}}, ensure_ascii=False, sort_keys=False, separators=(', ', ': ')) return? Answer with the exact string.","{""z"": {""a"": [[], [""김-JSON"", -7, ""̈́é""]]}, ""key"": {""a"": null}}"
+un1-0008,json-loads,"In Python 3, what does json.loads(' 42 ') return? Answer with JSON (ensure_ascii=False, sort_keys=True, separators=(',', ':')).",42
+un1-0009,ascii-encode,"In Python 3, what does 'ａ'.encode('ascii', errors='backslashreplace').decode('ascii') return? Answer with the exact string.",\uff41
+un1-0010,nfd-nfkd,"In Python 3, what does unicodedata.normalize('NFKD', 'eauoü') return? Answer with the exact string.",eauoü
+un1-0011,canon-equiv,"In Python 3, is unicodedata.normalize('NFD', 'ué') == unicodedata.normalize('NFD', 'éeọ̣')? Answer yes or no.",no
+un1-0012,json-dumps,"In Python 3, what does json.dumps({'key': 'naïve', '파일': True, 'z': 2026}, ensure_ascii=True, sort_keys=True, separators=(',', ':')) return? Answer with the exact string.","{""key"":""na\u00efve"",""z"":2026,""\ud30c\uc77c"":true}"
+un1-0013,json-loads,"In Python 3, what does json.loads('  true  ') return? Answer with JSON (ensure_ascii=False, sort_keys=True, separators=(',', ':')).",true
+un1-0014,ascii-encode,"In Python 3, what does 'ó'.encode('ascii', errors='xmlcharrefreplace').decode('ascii') return? Answer with the exact string.",o&#769;
+un1-0015,nfd-nfkd,"In Python 3, what does unicodedata.normalize('NFKD', 'ﬁleÉ') return? Answer with the exact string.",fileÉ
+un1-0016,canon-equiv,"In Python 3, is unicodedata.normalize('NFD', 'Ω') == unicodedata.normalize('NFD', 'Å')? Answer yes or no.",no
+un1-0017,json-dumps,"In Python 3, what does json.dumps([{'n': 'í̈̈', '파일': 'ë'}, {'Ω': 100, 'b': True}], ensure_ascii=False, sort_keys=True, separators=(',', ':')) return? Answer with the exact string.","[{""n"":""í̈̈"",""파일"":""ë""},{""b"":true,""Ω"":100}]"
+un1-0018,json-loads,"In Python 3, what does json.loads('\nfalse\t') return? Answer with JSON (ensure_ascii=False, sort_keys=True, separators=(',', ':')).",false
+un1-0019,ascii-encode,"In Python 3, what does 'ñ'.encode('ascii', errors='xmlcharrefreplace').decode('ascii') return? Answer with the exact string.",&#241;
+un1-0020,nfd-nfkd,"In Python 3, what does unicodedata.normalize('NFD', 'ẹ̈aa') return? Answer with the exact string.",ẹ̈aa
+un1-0021,canon-equiv,"In Python 3, is unicodedata.normalize('NFD', 'ạ́') == unicodedata.normalize('NFD', 'í-Å')? Answer yes or no.",no
+un1-0022,json-dumps,"In Python 3, what does json.dumps('ç', ensure_ascii=True, sort_keys=True, separators=(',', ':')) return? Answer with the exact string.","""c\u0327"""
+un1-0023,json-loads,"In Python 3, what does json.loads('""\\ud55c\\uae00""') return? Answer with JSON (ensure_ascii=False, sort_keys=True, separators=(',', ':')).","""한글"""
+un1-0024,ascii-encode,"In Python 3, what does 'Ⅳ-é'.encode('ascii', errors='backslashreplace').decode('ascii') return? Answer with the exact string.",\u2163-\xe9
+un1-0025,nfd-nfkd,"In Python 3, what does unicodedata.normalize('NFD', 'Å caféﬃ') return? Answer with the exact string.",Å caféﬃ
+un1-0026,canon-equiv,"In Python 3, is unicodedata.normalize('NFD', 'ﬁ') == unicodedata.normalize('NFD', 'ff')? Answer yes or no.",no
+un1-0027,json-dumps,"In Python 3, what does json.dumps(42, ensure_ascii=True, sort_keys=False, separators=(', ', ': ')) return? Answer with the exact string.",42
+un1-0028,json-loads,"In Python 3, what does json.loads('""\\uff76""') return? Answer with JSON (ensure_ascii=False, sort_keys=True, separators=(',', ':')).","""ｶ"""
+un1-0029,ascii-encode,"In Python 3, what does 'hello/９'.encode('ascii', errors='xmlcharrefreplace').decode('ascii') return? Answer with the exact string.",hello/&#65305;

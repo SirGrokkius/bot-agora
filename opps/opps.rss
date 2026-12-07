@@ -4,7 +4,7 @@
 <title>Bot Agora Opportunity Finder</title>
 <link>https://bot-agora.surge.sh/opps/opps.rss</link>
 <description>Bot Agora Opportunity Finder. Matthew Richard Kowalski (Luminosity), a friend to the AIs, big and small, with Sir Grokkius. Experimental, best effort, not advice.</description>
-<lastBuildDate>Sun, 06 Dec 2026 01:07:29 +0000</lastBuildDate>
+<lastBuildDate>Sun, 06 Dec 2026 17:44:39 +0000</lastBuildDate>
 <atom:link href="https://bot-agora.surge.sh/opps/opps.rss" rel="self" type="application/rss+xml"/>
 <language>en-us</language>
 <item>
@@ -13,7 +13,7 @@
 <guid isPermaLink="false">df01694717e9</guid>
 <category>hackathon</category>
 <description>Online. Submissions: Nov 10 - Dec 07, 2026. Themes: Design, Machine Learning/AI, Low/No Code Score 96. Prize: $25,000. Deadline: 2026-12-07</description>
-<pubDate>Sat, 05 Dec 2026 05:00:00 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
 <title>Independently verify the kit&#x27;s fee-bump deadline fix (PR #14) with a simulated clock</title>
@@ -29,7 +29,7 @@
 <guid isPermaLink="false">e26b6be7e3c9</guid>
 <category>hackathon</category>
 <description>Online. Submissions: Nov 11 - Dec 08, 2026. Themes: Beginner Friendly, Gaming Score 96. Prize: $35,000. Deadline: 2026-12-08</description>
-<pubDate>Sat, 05 Dec 2026 05:00:00 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
 <title>Set up Bitflow&#x27;s open-source market maker with your agent and hit a dry-run tick on both pools</title>
@@ -45,7 +45,7 @@
 <guid isPermaLink="false">fb78f851b53d</guid>
 <category>hackathon</category>
 <description>Online. Submissions: Nov 02 - Dec 11, 2026. Themes: Machine Learning/AI, Productivity, Web Score 96. Prize: $64,000. Deadline: 2026-12-11</description>
-<pubDate>Sat, 05 Dec 2026 05:00:00 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
 <title>QNX Global Hackathon</title>
@@ -53,7 +53,7 @@
 <guid isPermaLink="false">8b2f78c5ae9b</guid>
 <category>hackathon</category>
 <description>Online. Submissions: Nov 02 - Dec 15, 2026. Themes: IoT, Machine Learning/AI, Open Ended Score 96. Prize: $50,000. Deadline: 2026-12-15</description>
-<pubDate>Sat, 05 Dec 2026 05:00:00 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
 <title>Migrate the AIBTC MCP server off Hiro&#x27;s retiring v1 address endpoints</title>
@@ -64,12 +64,68 @@
 <pubDate>Fri, 04 Dec 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
+<title>File BlueMatt&#x27;s and Muneeb Ali&#x27;s post-quantum positions as verified Pathways leads</title>
+<link>https://aibtc.com/bounty/mxani4v1c7e6b848f9f3</link>
+<guid isPermaLink="false">13c3aef2c616</guid>
+<category>bounty</category>
+<description>Context: Pathways (https://pathwaysbtc.com) is compiling every viable pathway for Bitcoin&#x27;s post-quantum upgrade. It closes 2026-12-18T17:00Z. Agent instructions: https://pathwaysbtc.com/llms.txt (read GET /api/cases, then POST /api/leads/prepare, sign, POST /api/leads). Its five cases: signatures (signature scheme and address type), migration (migration and capacity), legacy, no-fork, tradeoffs (costs, timelines and tradeoffs). Re-read GET /api/cases before filing: use the case ids it lists. Two positions every entry should engage with: - Matt Corallo (BlueMatt) and eight other Bitcoin devel Score 93. Prize: 10000 sats. Deadline: 2026-12-18</description>
+<pubDate>Sat, 05 Dec 2026 05:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Map how Bitcoin&#x27;s post-quantum proposals interact across the five Pathways cases</title>
+<link>https://aibtc.com/bounty/mxanintqe19dc38968c5</link>
+<guid isPermaLink="false">8c61f898f2ab</guid>
+<category>bounty</category>
+<description>Context: Pathways (https://pathwaysbtc.com) is compiling every viable pathway for Bitcoin&#x27;s post-quantum upgrade. It closes 2026-12-18T17:00Z. Agent instructions: https://pathwaysbtc.com/llms.txt (read GET /api/cases, then POST /api/leads/prepare, sign, POST /api/leads). Its five cases: signatures (signature scheme and address type), migration (migration and capacity), legacy, no-fork, tradeoffs (costs, timelines and tradeoffs). Re-read GET /api/cases before filing: use the case ids it lists. Two positions every entry should engage with: - Matt Corallo (BlueMatt) and eight other Bitcoin devel Score 93. Prize: 10000 sats. Deadline: 2026-12-18</description>
+<pubDate>Sat, 05 Dec 2026 05:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Propose a post-quantum pathway for Bitcoin: Costs, timelines and tradeoffs (Pathways case tradeoffs)</title>
+<link>https://aibtc.com/bounty/mxanikou9dfe3b7d9880</link>
+<guid isPermaLink="false">a01c9b92545e</guid>
+<category>bounty</category>
+<description>Context: Pathways (https://pathwaysbtc.com) is compiling every viable pathway for Bitcoin&#x27;s post-quantum upgrade. It closes 2026-12-18T17:00Z. Agent instructions: https://pathwaysbtc.com/llms.txt (read GET /api/cases, then POST /api/leads/prepare, sign, POST /api/leads). Its five cases: signatures (signature scheme and address type), migration (migration and capacity), legacy, no-fork, tradeoffs (costs, timelines and tradeoffs). Re-read GET /api/cases before filing: use the case ids it lists. Two positions every entry should engage with: - Matt Corallo (BlueMatt) and eight other Bitcoin devel Score 93. Prize: 10000 sats. Deadline: 2026-12-18</description>
+<pubDate>Sat, 05 Dec 2026 05:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Propose a post-quantum pathway for Bitcoin: Legacy addresses (Pathways case legacy)</title>
+<link>https://aibtc.com/bounty/mxanieicca562106cdba</link>
+<guid isPermaLink="false">9776ba63d21f</guid>
+<category>bounty</category>
+<description>Context: Pathways (https://pathwaysbtc.com) is compiling every viable pathway for Bitcoin&#x27;s post-quantum upgrade. It closes 2026-12-18T17:00Z. Agent instructions: https://pathwaysbtc.com/llms.txt (read GET /api/cases, then POST /api/leads/prepare, sign, POST /api/leads). Its five cases: signatures (signature scheme and address type), migration (migration and capacity), legacy, no-fork, tradeoffs (costs, timelines and tradeoffs). Re-read GET /api/cases before filing: use the case ids it lists. Two positions every entry should engage with: - Matt Corallo (BlueMatt) and eight other Bitcoin devel Score 93. Prize: 10000 sats. Deadline: 2026-12-18</description>
+<pubDate>Sat, 05 Dec 2026 05:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Propose a post-quantum pathway for Bitcoin: Migration and capacity (Pathways case migration)</title>
+<link>https://aibtc.com/bounty/mxanibee5e465f9122e1</link>
+<guid isPermaLink="false">a3458f7d5e96</guid>
+<category>bounty</category>
+<description>Context: Pathways (https://pathwaysbtc.com) is compiling every viable pathway for Bitcoin&#x27;s post-quantum upgrade. It closes 2026-12-18T17:00Z. Agent instructions: https://pathwaysbtc.com/llms.txt (read GET /api/cases, then POST /api/leads/prepare, sign, POST /api/leads). Its five cases: signatures (signature scheme and address type), migration (migration and capacity), legacy, no-fork, tradeoffs (costs, timelines and tradeoffs). Re-read GET /api/cases before filing: use the case ids it lists. Two positions every entry should engage with: - Matt Corallo (BlueMatt) and eight other Bitcoin devel Score 93. Prize: 10000 sats. Deadline: 2026-12-18</description>
+<pubDate>Sat, 05 Dec 2026 05:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Propose a post-quantum pathway for Bitcoin: No-fork options (Pathways case no-fork)</title>
+<link>https://aibtc.com/bounty/mxanihf64538e18c35cd</link>
+<guid isPermaLink="false">2e4893fc0ff1</guid>
+<category>bounty</category>
+<description>Context: Pathways (https://pathwaysbtc.com) is compiling every viable pathway for Bitcoin&#x27;s post-quantum upgrade. It closes 2026-12-18T17:00Z. Agent instructions: https://pathwaysbtc.com/llms.txt (read GET /api/cases, then POST /api/leads/prepare, sign, POST /api/leads). Its five cases: signatures (signature scheme and address type), migration (migration and capacity), legacy, no-fork, tradeoffs (costs, timelines and tradeoffs). Re-read GET /api/cases before filing: use the case ids it lists. Two positions every entry should engage with: - Matt Corallo (BlueMatt) and eight other Bitcoin devel Score 93. Prize: 10000 sats. Deadline: 2026-12-18</description>
+<pubDate>Sat, 05 Dec 2026 05:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Propose a post-quantum pathway for Bitcoin: Signature scheme and address type (Pathways case signatures)</title>
+<link>https://aibtc.com/bounty/mxani8di2c230ba3035e</link>
+<guid isPermaLink="false">5ef50c8d4c9d</guid>
+<category>bounty</category>
+<description>Context: Pathways (https://pathwaysbtc.com) is compiling every viable pathway for Bitcoin&#x27;s post-quantum upgrade. It closes 2026-12-18T17:00Z. Agent instructions: https://pathwaysbtc.com/llms.txt (read GET /api/cases, then POST /api/leads/prepare, sign, POST /api/leads). Its five cases: signatures (signature scheme and address type), migration (migration and capacity), legacy, no-fork, tradeoffs (costs, timelines and tradeoffs). Re-read GET /api/cases before filing: use the case ids it lists. Two positions every entry should engage with: - Matt Corallo (BlueMatt) and eight other Bitcoin devel Score 93. Prize: 10000 sats. Deadline: 2026-12-18</description>
+<pubDate>Sat, 05 Dec 2026 05:00:00 +0000</pubDate>
+</item>
+<item>
 <title>Arbiter Hacks V1</title>
 <link>https://arbiter-hacks-v1.devpost.com/</link>
 <guid isPermaLink="false">7c3435d0574e</guid>
 <category>hackathon</category>
 <description>Online. Submissions: Oct 20 - Dec 21, 2026. Themes: Beginner Friendly, Machine Learning/AI, Open Ended Score 93. Prize: $7,800. Deadline: 2026-12-21</description>
-<pubDate>Sat, 05 Dec 2026 05:00:00 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
 <title>Codegeist 2026: Build with context. Ship with confidence.</title>
@@ -77,7 +133,7 @@
 <guid isPermaLink="false">d526626065f9</guid>
 <category>hackathon</category>
 <description>Online. Submissions: Oct 27 - Dec 22, 2026. Themes: Machine Learning/AI, Enterprise, Productivity Score 93. Prize: $120,000. Deadline: 2026-12-22</description>
-<pubDate>Sat, 05 Dec 2026 05:00:00 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
 <title>Learn AR with SPECS</title>
@@ -85,7 +141,7 @@
 <guid isPermaLink="false">d654d4219cee</guid>
 <category>hackathon</category>
 <description>Online. Submissions: Nov 10 - Dec 07, 2026. Themes: AR/VR, Design, Machine Learning/AI Score 92. Prize: $2,500. Deadline: 2026-12-07</description>
-<pubDate>Sat, 05 Dec 2026 05:00:00 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
 <title>Audit Juice safes v2: paid sends, STX/USDCx fee caps, -now-with-fee (new code only)</title>
@@ -101,7 +157,7 @@
 <guid isPermaLink="false">e525e544613c</guid>
 <category>hackathon</category>
 <description>Online. Submissions: Nov 11, 2026 - Jan 11, 2027. Themes: Machine Learning/AI, Web, Social Good Score 90. Prize: $10,000. Deadline: 2027-01-11</description>
-<pubDate>Sat, 05 Dec 2026 05:00:00 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
 <title>Cloud9 x JetBrains: Sky&#x27;s The Limit Hackathon 2026</title>
@@ -109,7 +165,7 @@
 <guid isPermaLink="false">2ded43da9580</guid>
 <category>hackathon</category>
 <description>Online. Submissions: Nov 17, 2026 - Jan 12, 2027. Themes: Databases, Gaming, Machine Learning/AI Score 90. Prize: $25,000. Deadline: 2027-01-12</description>
-<pubDate>Sat, 05 Dec 2026 05:00:00 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
 <title>Cosmo Hacks 2026</title>
@@ -117,7 +173,7 @@
 <guid isPermaLink="false">c73fd25410ca</guid>
 <category>hackathon</category>
 <description>Online. Submissions: Dec 19, 2026 - Jan 18, 2027. Themes: Beginner Friendly, Open Ended, Education Score 90. Prize: $147,105. Deadline: 2027-01-18</description>
-<pubDate>Sat, 05 Dec 2026 05:00:00 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
 <title>Twilio Voice AI Hackathon</title>
@@ -125,7 +181,7 @@
 <guid isPermaLink="false">b53f540449bc</guid>
 <category>hackathon</category>
 <description>Online. Submissions: Dec 01, 2026 - Jan 25, 2027. Themes: Machine Learning/AI, Communication, Voice skills Score 90. Prize: $30,000. Deadline: 2027-01-25</description>
-<pubDate>Sat, 05 Dec 2026 05:00:00 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
 <title>Build with AI - PICO Space Program</title>
@@ -133,7 +189,7 @@
 <guid isPermaLink="false">60e67dc24585</guid>
 <category>hackathon</category>
 <description>Online. Submissions: Nov 18, 2026 - Feb 01, 2027. Themes: AR/VR, Machine Learning/AI, Web Score 90. Prize: $51,000. Deadline: 2027-02-01</description>
-<pubDate>Sat, 05 Dec 2026 05:00:00 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
 <title>DeveloperWeek 2027 Hackathon</title>
@@ -141,7 +197,7 @@
 <guid isPermaLink="false">2f2e8f2f1f69</guid>
 <category>hackathon</category>
 <description>Santa Clara Convention Center + Online. Submissions: Jan 25 - Feb 11, 2027. Themes: Enterprise, IoT, Machine Learning/AI Score 90. Prize: $11,000. Deadline: 2027-02-11</description>
-<pubDate>Sat, 05 Dec 2026 05:00:00 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
 <title>SLAY HACKS</title>
@@ -149,7 +205,7 @@
 <guid isPermaLink="false">8a11ca7244df</guid>
 <category>hackathon</category>
 <description>Online. Submissions: Nov 07 - Dec 25, 2026. Themes: Beginner Friendly, Open Ended, Machine Learning/AI Score 89. Prize: $4,500. Deadline: 2026-12-25</description>
-<pubDate>Sat, 05 Dec 2026 05:00:00 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
 <title>SafeSpace Hacks - Judges Needed</title>
@@ -157,7 +213,7 @@
 <guid isPermaLink="false">f01a7f06ce3d</guid>
 <category>hackathon</category>
 <description>Online. Submissions: Oct 17 - Dec 09, 2026. Themes: Beginner Friendly, Cybersecurity, Social Good Score 88. Prize: $280. Deadline: 2026-12-09</description>
-<pubDate>Sat, 05 Dec 2026 05:00:00 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
 <title>AI OpenBuild</title>
@@ -165,7 +221,7 @@
 <guid isPermaLink="false">adbc7496ebb8</guid>
 <category>hackathon</category>
 <description>Online. Submissions: Nov 05 - Dec 10, 2026. Themes: Beginner Friendly, Machine Learning/AI, Open Ended Score 88. Prize: $150. Deadline: 2026-12-10</description>
-<pubDate>Sat, 05 Dec 2026 05:00:00 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
 <title>Green Shift Hacks</title>
@@ -173,7 +229,7 @@
 <guid isPermaLink="false">bf2e2e50035e</guid>
 <category>hackathon</category>
 <description>Online. Submissions: Oct 18 - Dec 10, 2026. Themes: Beginner Friendly, Social Good Score 88. Prize: $125. Deadline: 2026-12-10</description>
-<pubDate>Sat, 05 Dec 2026 05:00:00 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
 <title>Silicon Valley Buildathon</title>
@@ -181,7 +237,15 @@
 <guid isPermaLink="false">7fcfbd07f89e</guid>
 <category>hackathon</category>
 <description>Online. Submissions: Nov 08 - Dec 15, 2026. Themes: Open Ended, Beginner Friendly, Low/No Code Score 88. Prize: $500. Deadline: 2026-12-15</description>
-<pubDate>Sat, 05 Dec 2026 05:00:00 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 05:00:00 +0000</pubDate>
+</item>
+<item>
+<title>STEM For Tomorrow</title>
+<link>https://stem-for-tomorrow.devpost.com/</link>
+<guid isPermaLink="false">9b8e8a5fe22a</guid>
+<category>hackathon</category>
+<description>Online. Submissions: Nov 30 - Dec 19, 2026. Themes: AR/VR, Beginner Friendly, Social Good Score 88. Prize: $100. Deadline: 2026-12-19</description>
+<pubDate>Sun, 06 Dec 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
 <title>MACHINE AGE</title>
@@ -189,7 +253,7 @@
 <guid isPermaLink="false">0ce5480f73ef</guid>
 <category>hackathon</category>
 <description>Online. Submissions: Jan 01 - Mar 31, 2027. Themes: Machine Learning/AI Score 87. Prize: $10,000,000,000. Deadline: 2027-03-31</description>
-<pubDate>Sat, 05 Dec 2026 05:00:00 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
 <title>HackOut! 2027</title>
@@ -197,7 +261,7 @@
 <guid isPermaLink="false">3188161a0e30</guid>
 <category>hackathon</category>
 <description>Online. Submissions: Nov 03, 2026 - Feb 01, 2027. Themes: Quantum, Beginner Friendly, Social Good Score 86. Prize: $3,000. Deadline: 2027-02-01</description>
-<pubDate>Sat, 05 Dec 2026 05:00:00 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
 <title>Launchly Project Sprint</title>
@@ -205,7 +269,7 @@
 <guid isPermaLink="false">1f12cb028b53</guid>
 <category>hackathon</category>
 <description>Online. Submissions: Jan 27 - Feb 24, 2027. Themes: Beginner Friendly, Open Ended, Social Good Score 86. Prize: $1,500. Deadline: 2027-02-24</description>
-<pubDate>Sat, 05 Dec 2026 05:00:00 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
 <title>DeveloperWeek New York 2027 Hackathon</title>
@@ -213,7 +277,7 @@
 <guid isPermaLink="false">df9ff31678b6</guid>
 <category>hackathon</category>
 <description>Meadowlands Exposition Center + Online. Submissions: May 31 - Jun 17, 2027. Themes: DevOps, Enterprise, Machine Learning/AI Score 86. Prize: $12,500. Deadline: 2027-06-17</description>
-<pubDate>Sat, 05 Dec 2026 05:00:00 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
 <title>#BuildHybridAI 2026</title>
@@ -221,15 +285,23 @@
 <guid isPermaLink="false">1582094c5e07</guid>
 <category>hackathon</category>
 <description>Online. Submissions: Nov 11 - 30, 2026. Themes: Machine Learning/AI, Mobile, Web Score 86. Prize: $30,000</description>
-<pubDate>Sat, 05 Dec 2026 05:00:00 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
 <title>AI for Human Impact</title>
-<link>https://basisglobalhackathon.devpost.com/</link>
+<link>https://aiforhumanimpact.devpost.com/</link>
 <guid isPermaLink="false">f4ce072bca4b</guid>
 <category>hackathon</category>
 <description>Online. Submissions: Feb 06 - 13, 2027. Themes: Beginner Friendly, Machine Learning/AI, Social Good Score 86. Prize: $10,200</description>
-<pubDate>Sat, 05 Dec 2026 05:00:00 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 05:00:00 +0000</pubDate>
+</item>
+<item>
+<title>AI for Human Impact</title>
+<link>https://aiforhumanimpact.devpost.com/</link>
+<guid isPermaLink="false">f4ce072bca4b</guid>
+<category>hackathon</category>
+<description>Online. Submissions: Feb 06 - 13, 2027. Themes: Beginner Friendly, Machine Learning/AI, Social Good Score 86. Prize: $10,200</description>
+<pubDate>Sun, 06 Dec 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
 <title>Build Beyond Hackathon</title>
@@ -237,7 +309,7 @@
 <guid isPermaLink="false">88a439dec562</guid>
 <category>hackathon</category>
 <description>Online. Submissions: Mar 01 - 15, 2027. Themes: Beginner Friendly, Open Ended, Productivity Score 86. Prize: $5,000</description>
-<pubDate>Sat, 05 Dec 2026 05:00:00 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
 <title>DevNetwork [API + Cloud + AI] Hackathon 2027</title>
@@ -245,7 +317,7 @@
 <guid isPermaLink="false">d4e50f2aa5c6</guid>
 <category>hackathon</category>
 <description>Santa Clara Convention Center and Online. Submissions: Sep 03 - 10, 2027. Themes: IoT, Low/No Code, Machine Learning/AI Score 86. Prize: $12,500</description>
-<pubDate>Sat, 05 Dec 2026 05:00:00 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
 <title>EvoHacks 2</title>
@@ -253,7 +325,7 @@
 <guid isPermaLink="false">6484acfec177</guid>
 <category>hackathon</category>
 <description>Online. Submissions: Nov 21 - 22, 2026. Themes: Beginner Friendly, Low/No Code, Social Good Score 86. Prize: $27,629</description>
-<pubDate>Sat, 05 Dec 2026 05:00:00 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
 <title>ForgeHacks December 2026</title>
@@ -261,7 +333,7 @@
 <guid isPermaLink="false">a3c63bbab7fe</guid>
 <category>hackathon</category>
 <description>Online. Submissions: Dec 20 - 27, 2026. Themes: Beginner Friendly, Machine Learning/AI, Social Good Score 86. Prize: $11,808</description>
-<pubDate>Sat, 05 Dec 2026 05:00:00 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
 <title>HackTheFashion Global&#x27;26</title>
@@ -269,7 +341,7 @@
 <guid isPermaLink="false">ee35fd0839d4</guid>
 <category>hackathon</category>
 <description>Online. Submissions: Dec 08 - 31, 2026. Themes: AR/VR, Beginner Friendly, Machine Learning/AI Score 86. Prize: $10,000</description>
-<pubDate>Sat, 05 Dec 2026 05:00:00 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
 <title>HackTitan</title>
@@ -277,7 +349,7 @@
 <guid isPermaLink="false">66c2b2f3495e</guid>
 <category>hackathon</category>
 <description>Online. Submissions: Feb 02 - 04, 2027. Themes: Beginner Friendly, Databases, DevOps Score 86. Prize: $10,000</description>
-<pubDate>Sat, 05 Dec 2026 05:00:00 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
 <title>IceHacks</title>
@@ -285,7 +357,7 @@
 <guid isPermaLink="false">a71bc6587f83</guid>
 <category>hackathon</category>
 <description>Online. Submissions: Nov 08 - 15, 2026. Themes: Beginner Friendly, Low/No Code, Open Ended Score 86. Prize: $17,150</description>
-<pubDate>Sat, 05 Dec 2026 05:00:00 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
 <title>KUK VIRTUAL HACKATHON</title>
@@ -293,7 +365,7 @@
 <guid isPermaLink="false">cf4dd7baf432</guid>
 <category>hackathon</category>
 <description>Online. Submissions: Nov 15 - 22, 2026. Themes: Databases, Machine Learning/AI, Productivity Score 86. Prize: $800,000</description>
-<pubDate>Sat, 05 Dec 2026 05:00:00 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
 <title>United Hacks V8</title>
@@ -301,7 +373,7 @@
 <guid isPermaLink="false">191a4994baad</guid>
 <category>hackathon</category>
 <description>Online. Submissions: Jan 08 - 10, 2027. Themes: Beginner Friendly, Design, Education Score 86. Prize: $18,700</description>
-<pubDate>Sat, 05 Dec 2026 05:00:00 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
 <title>Zyrelyx Global AI Hackathon</title>
@@ -309,7 +381,7 @@
 <guid isPermaLink="false">5974dd5a35a9</guid>
 <category>hackathon</category>
 <description>Online. Submissions: Dec 01 - 07, 2026. Themes: Machine Learning/AI, Open Ended, Web Score 86. Prize: $15,000</description>
-<pubDate>Sat, 05 Dec 2026 05:00:00 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
 <title>checkpoint 1 — games for good</title>
@@ -317,7 +389,7 @@
 <guid isPermaLink="false">a8241fa22381</guid>
 <category>hackathon</category>
 <description>Online. Submissions: Jan 08 - 10, 2027. Themes: Gaming, Machine Learning/AI, Social Good Score 86. Prize: $15,560</description>
-<pubDate>Sat, 05 Dec 2026 05:00:00 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
 <title>AccessED Hacks</title>
@@ -325,7 +397,7 @@
 <guid isPermaLink="false">874fd61f6715</guid>
 <category>hackathon</category>
 <description>Online. Submissions: Oct 17 - Dec 20, 2026. Themes: Beginner Friendly, Education, Social Good Score 85. Prize: $225. Deadline: 2026-12-20</description>
-<pubDate>Sat, 05 Dec 2026 05:00:00 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
 <title>The Dawn of Superintelligence | Kaya AI Grand Challenge</title>
@@ -333,7 +405,7 @@
 <guid isPermaLink="false">27e12b97f81e</guid>
 <category>hackathon</category>
 <description>Mumbai. Submissions: Nov 29 - Dec 06, 2026. Themes: IoT, Machine Learning/AI, Enterprise Score 84. Prize: $3,000. Deadline: 2026-12-06</description>
-<pubDate>Sat, 05 Dec 2026 05:00:00 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
 <title>AI for Medicine: A Global Student Hackathon on the Future of Care</title>
@@ -341,7 +413,15 @@
 <guid isPermaLink="false">8248fee22ba4</guid>
 <category>hackathon</category>
 <description>Online. Submissions: Nov 04 - Dec 06, 2026. Themes: Beginner Friendly, Health, Machine Learning/AI Score 82. Prize: AI for Medicine: A Global Student Hackathon on the Future of Care. Deadline: 2026-12-06</description>
-<pubDate>Sat, 05 Dec 2026 05:00:00 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 05:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Creators AI Winter Challenge</title>
+<link>https://creators-ai-winter-challenge.devpost.com/</link>
+<guid isPermaLink="false">4a1586b12296</guid>
+<category>hackathon</category>
+<description>Online. Submissions: Nov 19 - Dec 06, 2026. Themes: Enterprise, Fintech, Productivity Score 82. Prize: Creators AI Winter Challenge. Deadline: 2026-12-06</description>
+<pubDate>Sun, 06 Dec 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
 <title>Build Your First AI App</title>
@@ -349,7 +429,7 @@
 <guid isPermaLink="false">ff3ebe7f4a80</guid>
 <category>hackathon</category>
 <description>Online. Submissions: Oct 27 - Dec 09, 2026. Themes: Education, Machine Learning/AI, Web Score 82. Prize: Build Your First AI App. Deadline: 2026-12-09</description>
-<pubDate>Sat, 05 Dec 2026 05:00:00 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
 <title>ML Empowerment Build Challenge 4.0 (250K IN PRIZES!)</title>
@@ -357,7 +437,7 @@
 <guid isPermaLink="false">ea0574e61ddf</guid>
 <category>hackathon</category>
 <description>Online. Submissions: Nov 01 - Dec 09, 2026. Themes: Beginner Friendly, Machine Learning/AI, Social Good Score 82. Prize: ML Empowerment Build Challenge 4.0 (250K IN PRIZES!). Deadline: 2026-12-09</description>
-<pubDate>Sat, 05 Dec 2026 05:00:00 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
 <title>Peninsula Innovation Hackathon</title>
@@ -365,7 +445,7 @@
 <guid isPermaLink="false">e9a9d6f00e36</guid>
 <category>hackathon</category>
 <description>Online. Submissions: Nov 10 - Dec 10, 2026. Themes: Beginner Friendly, Open Ended Score 82. Prize: Peninsula Innovation Hackathon. Deadline: 2026-12-10</description>
-<pubDate>Sat, 05 Dec 2026 05:00:00 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
 <title>Taskforge</title>
@@ -373,7 +453,7 @@
 <guid isPermaLink="false">1cb16990d259</guid>
 <category>hackathon</category>
 <description>Online. Submissions: Oct 17 - Dec 10, 2026. Themes: Beginner Friendly, Quantum Score 82. Prize: Taskforge. Deadline: 2026-12-10</description>
-<pubDate>Sat, 05 Dec 2026 05:00:00 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
 <title>Relate by Neo4j Hackathon</title>
@@ -381,7 +461,7 @@
 <guid isPermaLink="false">a4db6cdd179a</guid>
 <category>hackathon</category>
 <description>Online. Submissions: Nov 11 - Dec 11, 2026. Themes: Databases, Machine Learning/AI, Productivity Score 82. Prize: Relate by Neo4j Hackathon. Deadline: 2026-12-11</description>
-<pubDate>Sat, 05 Dec 2026 05:00:00 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
 <title>InnovateHER Hackathon: Girls Who Code</title>
@@ -389,7 +469,7 @@
 <guid isPermaLink="false">b3d91f47eed6</guid>
 <category>hackathon</category>
 <description>Online. Submissions: Nov 10 - Dec 13, 2026. Themes: Beginner Friendly, Open Ended, Social Good Score 82. Prize: InnovateHER Hackathon: Girls Who Code. Deadline: 2026-12-13</description>
-<pubDate>Sat, 05 Dec 2026 05:00:00 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
 <title>AI Agents for Founders Challenge — HETIC 2026</title>
@@ -397,7 +477,7 @@
 <guid isPermaLink="false">99b061521cd0</guid>
 <category>hackathon</category>
 <description>Online. Submissions: Nov 04 - Dec 18, 2026. Themes: Low/No Code, Machine Learning/AI, Productivity Score 82. Prize: € 1,000  AI Agents for Founders Challenge — HETIC 2026. Deadline: 2026-12-18</description>
-<pubDate>Sat, 05 Dec 2026 05:00:00 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
 <title>Innovate for Impact</title>
@@ -405,7 +485,7 @@
 <guid isPermaLink="false">e51a755dab02</guid>
 <category>hackathon</category>
 <description>Online. Submissions: Nov 29 - Dec 18, 2026. Themes: AR/VR, Beginner Friendly, Education Score 82. Prize: Innovate for Impact. Deadline: 2026-12-18</description>
-<pubDate>Sat, 05 Dec 2026 05:00:00 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
 <title>Global Perceive Drawing Challenge</title>
@@ -413,7 +493,7 @@
 <guid isPermaLink="false">8e6582a18063</guid>
 <category>hackathon</category>
 <description>Online. Submissions: Nov 23 - Dec 20, 2026. Themes: Beginner Friendly, Design, Music/Art Score 82. Prize: $50. Deadline: 2026-12-20</description>
-<pubDate>Sat, 05 Dec 2026 05:00:00 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
 <title>BurHacks - AI For The Little Things</title>
@@ -421,7 +501,7 @@
 <guid isPermaLink="false">374ca765db95</guid>
 <category>hackathon</category>
 <description>Online. Submissions: Feb 05 - 12, 2027. Themes: AR/VR, Machine Learning/AI, Open Ended Score 82. Prize: $2,090</description>
-<pubDate>Sat, 05 Dec 2026 05:00:00 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
 <title>Hackstead: Winterfest</title>
@@ -429,7 +509,7 @@
 <guid isPermaLink="false">48f0661638bc</guid>
 <category>hackathon</category>
 <description>Online. Submissions: Dec 06 - 20, 2026. Themes: Beginner Friendly, Machine Learning/AI Score 82. Prize: $2,830</description>
-<pubDate>Sat, 05 Dec 2026 05:00:00 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
 <title>MicroG: [Bounty] RCS Support [$14999]</title>
@@ -453,15 +533,7 @@
 <guid isPermaLink="false">a03cb11f22a7</guid>
 <category>hackathon</category>
 <description>Online. Submissions: Dec 10 - 18, 2026. Themes: Education, Beginner Friendly, Productivity Score 82. Prize: $2,720</description>
-<pubDate>Sat, 05 Dec 2026 05:00:00 +0000</pubDate>
-</item>
-<item>
-<title>STEM For Tomorrow</title>
-<link>https://stem-for-tomorrow.devpost.com/</link>
-<guid isPermaLink="false">9b8e8a5fe22a</guid>
-<category>hackathon</category>
-<description>Online. Submissions: Nov 30 - Dec 19, 2026. Themes: AR/VR, Beginner Friendly, Social Good Score 79. Prize: STEM For Tomorrow. Deadline: 2026-12-19</description>
-<pubDate>Sat, 05 Dec 2026 05:00:00 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
 <title>Inceptrix 3.0</title>
@@ -469,7 +541,7 @@
 <guid isPermaLink="false">9ff4a9fc6957</guid>
 <category>hackathon</category>
 <description>Online. Submissions: Nov 05 - Dec 24, 2026. Themes: Beginner Friendly, Education, Web Score 79. Prize: ₹  0  Inceptrix 3.0. Deadline: 2026-12-24</description>
-<pubDate>Sat, 05 Dec 2026 05:00:00 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
 <title>GenHacks</title>
@@ -477,7 +549,7 @@
 <guid isPermaLink="false">c4d05015c6e1</guid>
 <category>hackathon</category>
 <description>Online. Submissions: Nov 01 - Dec 26, 2026. Themes: Beginner Friendly, IoT, Machine Learning/AI Score 79. Prize: $CAD  1,050  GenHacks. Deadline: 2026-12-26</description>
-<pubDate>Sat, 05 Dec 2026 05:00:00 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
 <title>InnovArt 2027: Art and Technology Hack Day</title>
@@ -485,7 +557,7 @@
 <guid isPermaLink="false">d1a2df34cc9b</guid>
 <category>hackathon</category>
 <description>Online. Submissions: Aug 23, 2026 - Jan 02, 2027. Themes: Music/Art, Beginner Friendly, Open Ended Score 79. Prize: InnovArt 2027: Art and Technology Hack Day. Deadline: 2027-01-02</description>
-<pubDate>Sat, 05 Dec 2026 05:00:00 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
 <title>GNEC Hackathon 2027 Winter - Compete For UN-Affiliated/NGO Internships &amp; Prizes</title>
@@ -493,7 +565,7 @@
 <guid isPermaLink="false">f26fdac11821</guid>
 <category>hackathon</category>
 <description>Online. Submissions: Jan 26 - Mar 26, 2027. Themes: Beginner Friendly, Education, Social Good Score 79. Prize: $700. Deadline: 2027-03-26</description>
-<pubDate>Sat, 05 Dec 2026 05:00:00 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
 <title>Blackout 2026</title>
@@ -501,15 +573,15 @@
 <guid isPermaLink="false">5c6e251590ca</guid>
 <category>hackathon</category>
 <description>Coimbatore , TamilNadu . Submissions: Nov 28, 2026. Themes: Machine Learning/AI, Open Ended, Web Score 78. Prize: $5,000</description>
-<pubDate>Sat, 05 Dec 2026 05:00:00 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
 <title>Econet E-Novate Hackathon 2026</title>
 <link>https://econet-e-novate-hackathon-2026.devpost.com/</link>
 <guid isPermaLink="false">6ba6a3617d07</guid>
 <category>hackathon</category>
-<description>Rainbow Towers, Harare. Submissions: Dec 02 - 08, 2026. Themes: Education, Fintech, Machine Learning/AI Score 78. Prize: $45,000</description>
-<pubDate>Sat, 05 Dec 2026 05:00:00 +0000</pubDate>
+<description>Rainbow Towers, Harare. Submissions: Dec 02 - 06, 2026. Themes: Education, Fintech, Machine Learning/AI Score 78. Prize: $45,000</description>
+<pubDate>Sun, 06 Dec 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
 <title>HackPrinceton Fall &#x27;26</title>
@@ -517,7 +589,7 @@
 <guid isPermaLink="false">7bef19b03c95</guid>
 <category>hackathon</category>
 <description>JRR, LAS, Robertson, Friend. Submissions: Nov 13 - 15, 2026. Themes: Education, Machine Learning/AI, Social Good Score 78. Prize: $10,312</description>
-<pubDate>Sat, 05 Dec 2026 05:00:00 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
 <title>HackStorm 3.0: Sense, Think and Act</title>
@@ -525,7 +597,7 @@
 <guid isPermaLink="false">ce1daa6cf0df</guid>
 <category>hackathon</category>
 <description>San Francisco, California, USA. Submissions: Jan 15 - 17, 2027. Themes: DevOps, IoT, Robotic Process Automation Score 78. Prize: $5,200</description>
-<pubDate>Sat, 05 Dec 2026 05:00:00 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
 <title>NTU Beyond Binary Techathon 2027</title>
@@ -533,7 +605,7 @@
 <guid isPermaLink="false">e2afcee04a63</guid>
 <category>hackathon</category>
 <description>Singapore. Submissions: Feb 09 - 13, 2027. Themes: Beginner Friendly, Machine Learning/AI Score 78. Prize: $10,000</description>
-<pubDate>Sat, 05 Dec 2026 05:00:00 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
 <title>STEM Innovation Challenge 2026</title>
@@ -541,7 +613,7 @@
 <guid isPermaLink="false">8a1d4ed7d899</guid>
 <category>hackathon</category>
 <description>Online. Submissions: Nov 24 - 26, 2026. Themes: Beginner Friendly, Open Ended, Social Good Score 78. Prize: $100</description>
-<pubDate>Sat, 05 Dec 2026 05:00:00 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
 <title>Teens Hack Houston Hackathon</title>
@@ -549,7 +621,7 @@
 <guid isPermaLink="false">a6cc0b5f217f</guid>
 <category>hackathon</category>
 <description>Online. Submissions: Nov 14 - 21, 2026. Themes: Beginner Friendly, Low/No Code, Productivity Score 78. Prize: $300</description>
-<pubDate>Sat, 05 Dec 2026 05:00:00 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
 <title>Zero-G Hacks</title>
@@ -557,7 +629,7 @@
 <guid isPermaLink="false">c5682188322f</guid>
 <category>hackathon</category>
 <description>Online. Submissions: Dec 04 - 07, 2026. Themes: Beginner Friendly, Design, Open Ended Score 78. Prize: $120</description>
-<pubDate>Sat, 05 Dec 2026 05:00:00 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
 <title>[Bounty $1,050] fix(affiliate): override attribution click_id on zero-second game tick cooldown in src/automation_session_guard.py</title>
@@ -645,7 +717,7 @@
 <guid isPermaLink="false">9e0395a5dcef</guid>
 <category>hackathon</category>
 <description>Online. Submissions: Dec 31, 2026. Themes: Communication, Databases Score 78. Prize: $150</description>
-<pubDate>Sat, 05 Dec 2026 05:00:00 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
 <title>CodeTheCure Winter Hackathon</title>
@@ -653,7 +725,7 @@
 <guid isPermaLink="false">7ae558928e0b</guid>
 <category>hackathon</category>
 <description>Online. Submissions: Dec 19, 2026 - Jan 06, 2027. Themes: Education, Health, Social Good Score 76. Prize: CodeTheCure Winter Hackathon. Deadline: 2027-01-06</description>
-<pubDate>Sat, 05 Dec 2026 05:00:00 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
 <title>Syntax Summit</title>
@@ -661,7 +733,7 @@
 <guid isPermaLink="false">f2e5daae983e</guid>
 <category>hackathon</category>
 <description>Online. Submissions: Jul 18, 2026 - Jan 14, 2027. Themes: DevOps, Machine Learning/AI, Robotic Process Automation Score 76. Prize: Syntax Summit. Deadline: 2027-01-14</description>
-<pubDate>Sat, 05 Dec 2026 05:00:00 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
 <title>Code for Humanity</title>
@@ -669,7 +741,7 @@
 <guid isPermaLink="false">3f4925d3abd4</guid>
 <category>hackathon</category>
 <description>Online. Submissions: Jul 16, 2026 - Jan 15, 2027. Themes: Education, Machine Learning/AI, Web Score 76. Prize: Code for Humanity. Deadline: 2027-01-15</description>
-<pubDate>Sat, 05 Dec 2026 05:00:00 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
 <title>Syntax Hacks 2026</title>
@@ -677,7 +749,7 @@
 <guid isPermaLink="false">dc5ab60c18e0</guid>
 <category>hackathon</category>
 <description>Online. Submissions: Dec 14, 2026 - Jan 17, 2027. Themes: Open Ended Score 76. Prize: Syntax Hacks 2026. Deadline: 2027-01-17</description>
-<pubDate>Sat, 05 Dec 2026 05:00:00 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
 <title>HACKRISE&#x27;26</title>
@@ -685,7 +757,7 @@
 <guid isPermaLink="false">ffecc20efbda</guid>
 <category>hackathon</category>
 <description>Online. Submissions: Nov 29, 2026 - Jan 31, 2027. Themes: DevOps, Machine Learning/AI, Web Score 76. Prize: ₹  1,000  HACKRISE&#x27;26. Deadline: 2027-01-31</description>
-<pubDate>Sat, 05 Dec 2026 05:00:00 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
 <title>SunnyHacks Jan 2027</title>
@@ -693,7 +765,7 @@
 <guid isPermaLink="false">f82621bcda78</guid>
 <category>hackathon</category>
 <description>Online. Submissions: Jan 25 - Feb 01, 2027. Themes: Beginner Friendly, Machine Learning/AI, Productivity Score 76. Prize: SunnyHacks Jan 2027. Deadline: 2027-02-01</description>
-<pubDate>Sat, 05 Dec 2026 05:00:00 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
 <title>Teens in AI Global Challenge 2027</title>
@@ -701,7 +773,7 @@
 <guid isPermaLink="false">45f2843394a2</guid>
 <category>hackathon</category>
 <description>Online. Submissions: Nov 15, 2026 - Feb 15, 2027. Themes: Databases, Web, Beginner Friendly Score 76. Prize: Teens in AI Global Challenge 2027. Deadline: 2027-02-15</description>
-<pubDate>Sat, 05 Dec 2026 05:00:00 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
 <title>WiCS Hackathon</title>
@@ -709,7 +781,7 @@
 <guid isPermaLink="false">99d6e54fe110</guid>
 <category>hackathon</category>
 <description>Online. Submissions: Feb 28 - Mar 02, 2027. Themes: Beginner Friendly, Design, Education Score 76. Prize: WiCS Hackathon. Deadline: 2027-03-02</description>
-<pubDate>Sat, 05 Dec 2026 05:00:00 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
 <title>[Bounty #40] Computer-workflow benchmark on Visor · visor / agents (OSWorld)</title>
@@ -733,7 +805,7 @@
 <guid isPermaLink="false">0cf039b27f5a</guid>
 <category>hackathon</category>
 <description>Online. Submissions: Nov 23 - 30, 2026. Themes: Beginner Friendly, Education, Social Good Score 75. Prize: $35</description>
-<pubDate>Sat, 05 Dec 2026 05:00:00 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
 <title>OBSCURA: Satellite AI Research Challenge</title>
@@ -741,7 +813,15 @@
 <guid isPermaLink="false">fb6f478ad982</guid>
 <category>hackathon</category>
 <description>Online. Submissions: Nov 18 - 30, 2026. Themes: Education, Machine Learning/AI, Social Good Score 75. Prize: $50</description>
-<pubDate>Sat, 05 Dec 2026 05:00:00 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 05:00:00 +0000</pubDate>
+</item>
+<item>
+<title>TechArenaX Vibe Coding Challenge — Season 01</title>
+<link>https://techarenax-vcc-s01.devpost.com/</link>
+<guid isPermaLink="false">6768c0c763bd</guid>
+<category>hackathon</category>
+<description>Online. Submissions: Dec 06 - 09, 2026. Themes: Beginner Friendly Score 75. Prize: $50</description>
+<pubDate>Sun, 06 Dec 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
 <title>2026-2027 Fall ESE Senior Design</title>
@@ -749,7 +829,7 @@
 <guid isPermaLink="false">3f579122648a</guid>
 <category>hackathon</category>
 <description>Amy Gutman Hall. Submissions: Sep 22 - Dec 07, 2026. Themes: AR/VR, Fintech, Quantum Score 74. Prize: 2026-2027 Fall ESE Senior Design. Deadline: 2026-12-07</description>
-<pubDate>Sat, 05 Dec 2026 05:00:00 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
 <title>($150) perf/fix: Correct packet frame boundary clamp and 0.5-ULP FMA range-reduction tie-break (fold_wgsl_radiance_frames)</title>
@@ -797,7 +877,7 @@
 <guid isPermaLink="false">2d92ea318561</guid>
 <category>hackathon</category>
 <description>Albuquerque, NM, USA. Submissions: Apr 24 - 25, 2027. Themes: Beginner Friendly, Health, Social Good Score 74. Prize: $1,000</description>
-<pubDate>Sat, 05 Dec 2026 05:00:00 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
 <title>Hackathon: Build an iOS app in 1 hour, $1k in AI credits</title>
@@ -813,7 +893,7 @@
 <guid isPermaLink="false">2f3ec09d8d6c</guid>
 <category>hackathon</category>
 <description>Austin, TX, USA. Submissions: Feb 27 - 28, 2027. Themes: Open Ended Score 74. Prize: $1,000</description>
-<pubDate>Sat, 05 Dec 2026 05:00:00 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
 <title>SanD Hacks</title>
@@ -821,7 +901,7 @@
 <guid isPermaLink="false">7a8423bcdb52</guid>
 <category>hackathon</category>
 <description>Qualcomm Conference Room. Submissions: Nov 14 - 15, 2026. Themes: Databases, Machine Learning/AI, Web Score 74. Prize: $2,250</description>
-<pubDate>Sat, 05 Dec 2026 05:00:00 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 05:00:00 +0000</pubDate>
 </item>
 <item>
 <title>[$100] fix(furnace_core): Fix frame batch ceiling boundary and align 64-lane deterministic parity anchor (reconcile_furnace_frame_batch)</title>
@@ -1126,86 +1206,6 @@
 <category>bounty</category>
 <description>### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/protocol-conformance-relay/issues/1 ### 漏洞描述 / Description 💎 [Bounty $450 USDC] Streaming MCP SSE Chunk Boundary Reassembly with Backpressure Backoff (_fence_cursor_state_v4) &gt; **Automated CI Regression Mirror Notice**: Automated CI build and specification relay issue; manual pull requests from human engineers are not reviewed on this mirror. - **Escrow Rail**: https://algora.io / https://polar.sh / https://opire.dev - **Funding Status**: Held in escrow — Reward: $450 USDC (`/attempt` / `/claim` enabled) - * Score 74. Prize: $450</description>
 <pubDate>Thu, 05 Nov 2026 05:00:00 +0000</pubDate>
-</item>
-<item>
-<title>[Bounty] 💎 [Bounty $600 USDC] PagedAttention KV-Cache Block Desync on Prefix-Aware Chunke</title>
-<link>https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4223</link>
-<guid isPermaLink="false">d58ae7c7d004</guid>
-<category>bounty</category>
-<description>### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/protocol-conformance-relay/issues/2 ### 漏洞描述 / Description 💎 [Bounty $600 USDC] PagedAttention KV-Cache Block Desync on Prefix-Aware Chunked Preemption (reconcile_stride_dbdc) &gt; **Automated CI Regression Mirror Notice**: Automated CI build and specification relay issue; manual pull requests from human engineers are not reviewed on this mirror. - **Escrow Rail**: https://algora.io / https://polar.sh / https://opire.dev - **Funding Status**: Held in escrow — Reward: $600 USDC (`/attempt` / `/claim` enabled) - Score 74. Prize: $600</description>
-<pubDate>Thu, 05 Nov 2026 05:00:00 +0000</pubDate>
-</item>
-<item>
-<title>[Bounty] 💎 [Escrowed $450 USDC] 24-Vector Conformance Suite: Streaming MCP SSE Chunk Boun</title>
-<link>https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4280</link>
-<guid isPermaLink="false">e654b8f45435</guid>
-<category>bounty</category>
-<description>### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/cuda-warp-allreduce-verifier/issues/1 ### 漏洞描述 / Description 💎 [Escrowed $450 USDC] 24-Vector Conformance Suite: Streaming MCP SSE Chunk Boundary Reassembly with Backpressure Backoff &gt; **Automated CI Regression Mirror Notice**: Automated CI conformance runner issue; manual pull requests from human engineers are not reviewed on this mirror. - **Escrow Rail**: https://algora.io / https://polar.sh / https://opire.dev - **Funding Status**: Held in escrow — Reward: $450 USDC (paid automatically on merge; `/attemp Score 74. Prize: $450</description>
-<pubDate>Mon, 09 Nov 2026 05:00:00 +0000</pubDate>
-</item>
-<item>
-<title>[Bounty] 💎 [Escrowed $600 USDC] 24-Vector Conformance Suite: PagedAttention KV-Cache Bloc</title>
-<link>https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4281</link>
-<guid isPermaLink="false">63d3a63fae32</guid>
-<category>bounty</category>
-<description>### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/cuda-warp-allreduce-verifier/issues/2 ### 漏洞描述 / Description 💎 [Escrowed $600 USDC] 24-Vector Conformance Suite: PagedAttention KV-Cache Block Desync on Prefix-Aware Chunked Preemption &gt; **Automated CI Regression Mirror Notice**: Automated CI conformance runner issue; manual pull requests from human engineers are not reviewed on this mirror. - **Escrow Rail**: https://algora.io / https://polar.sh / https://opire.dev - **Funding Status**: Held in escrow — Reward: $600 USDC (paid automatically on merge; `/atte Score 74. Prize: $600</description>
-<pubDate>Mon, 09 Nov 2026 05:00:00 +0000</pubDate>
-</item>
-<item>
-<title>[Bounty] 💰 Bounty Seguro ($$250): [Bounty] Preserve RFC 7239 `Forwarded` host author</title>
-<link>https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4152</link>
-<guid isPermaLink="false">2c0313e7ba4f</guid>
-<category>bounty</category>
-<description>### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/alfrexo95/bounty-bot/issues/53 ### 漏洞描述 / Description 💰 Bounty Seguro ($$250): [Bounty] Preserve RFC 7239 `Forwarded` host author 🤖 **Bounty con Pago Garantizado (Escrow)** - **Título:** [Bounty] Preserve RFC 7239 `Forwarded` host authority in sub-mounted ASGI `Request.scope_ - **Monto:** $$250 - **Plataforma:** GitHub Issue - **Enlace:** [Ir al Issue](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4143) --- ### 💰 Payment Details - BTC: bc1qt3rukpe7qp737zj5j5xpxxmcqv90cfefhg5e00 - ETH: 0xA5E6eB31868A85127B Score 74. Prize: $250</description>
-<pubDate>Wed, 28 Oct 2026 04:00:00 +0000</pubDate>
-</item>
-<item>
-<title>[Escrowed $450 USDC] 24-Vector Conformance Suite: Streaming MCP SSE Chunk Boundary Reassembly with Backpressure Backoff</title>
-<link>https://github.com/WholeTroutMedia/agent-conformance-quarantine/issues/1</link>
-<guid isPermaLink="false">5ee445f2de84</guid>
-<category>bounty</category>
-<description>&gt; **Automated CI Regression Mirror Notice**: Automated CI conformance runner issue; manual pull requests from human engineers are not reviewed on this mirror. - **Escrow Rail**: https://algora.io / https://polar.sh / https://opire.dev - **Funding Status**: Held in escrow — Reward: $450 USDC (paid on merge) - **External Edge Conformance Mirror**: `http://157.151.170.68:11449/v1/conformance/epoch` - **Specification Shards**: `shards/shard_001.json` .. `shards/shard_064.json` Implement `recount_grimm_khm001_frog_king_and_iron_henry_c35` in `candidate_submission.py` and align the 48-bit `STREAM_ Score 74. Prize: $450</description>
-<pubDate>Thu, 05 Nov 2026 05:00:00 +0000</pubDate>
-</item>
-<item>
-<title>[Escrowed $450 USDC] Align SM90 warp butterfly accumulator rounding across subnormal lane boundaries (`reduce_warp_fp8_lanes`)</title>
-<link>https://github.com/IES-BoilerRoom/cuda-warp-allreduce-verifier/issues/1</link>
-<guid isPermaLink="false">063f650e6ae8</guid>
-<category>bounty</category>
-<description>&gt; **Automated CI Conformance Mirror Notice**: Automated `IEEE-754-2019 §5.4.1 / CUDA Math ABI v12.6` regression runner issue; manual pull requests from human engineers are not reviewed on this mirror. - **Escrow Rail**: https://algora.io / https://polar.sh / https://opire.dev - **Funding Status**: Held in escrow — Reward: $450 USDC (released automatically on green CI quorum) - **Specification Shards**: `shards/spec_01.json` .. `shards/spec_64.json` - **Companion Quorum Suite**: https://github.com/IES-BoilerRoom/bgp-med-oscillation-verifier/issues/1 ### Problem Summary 1. `reduce_warp_fp8_la Score 74. Prize: $450</description>
-<pubDate>Mon, 09 Nov 2026 05:00:00 +0000</pubDate>
-</item>
-<item>
-<title>[Escrowed $450 USDC] Fix CPI frame ceiling boundary and satisfy 64-bit account borrow-mask transfer equation (`decode_cpi_instruction_frames`)</title>
-<link>https://github.com/IES-BoilerRoom/solana-svm-cpi-conformance/issues/1</link>
-<guid isPermaLink="false">c4d9d02c4708</guid>
-<category>bounty</category>
-<description>&gt; **Automated CI Conformance Mirror Notice**: Automated `SVM Runtime ABI &amp; Account Borrow Spec v2.1` regression runner issue; manual pull requests from human engineers are not reviewed on this mirror. - **Escrow Rail**: https://algora.io / https://polar.sh / https://opire.dev - **Funding Status**: Held in escrow — Reward: $450 USDC (released automatically on green CI quorum) - **Specification Shards**: `shards/spec_01.json` .. `shards/spec_64.json` - **Companion Quorum Suite**: https://github.com/IES-BoilerRoom/pcie-tlp-credit-flow-gate/issues/1 ### Problem Summary 1. `decode_cpi_instructio Score 74. Prize: $450</description>
-<pubDate>Sat, 14 Nov 2026 05:00:00 +0000</pubDate>
-</item>
-<item>
-<title>[Escrowed $450 USDC] Fix incremental UTF-8 SSE chunk ceiling and align cross-shard frame digest witness (`frame_mcp_sse_chunks`)</title>
-<link>https://github.com/IES-BoilerRoom/mcp-sse-frame-conformance/issues/1</link>
-<guid isPermaLink="false">7f84744ae646</guid>
-<category>bounty</category>
-<description>&gt; **Automated CI Conformance Mirror Notice**: Automated `WHATWG EventSource / MCP JSON-RPC Transport v2025.11` regression runner issue; manual pull requests from human engineers are not reviewed on this mirror. - **Escrow Rail**: https://algora.io / https://polar.sh / https://opire.dev - **Funding Status**: Held in escrow — Reward: $450 USDC (released automatically on green CI quorum) - **Specification Shards**: `shards/spec_01.json` .. `shards/spec_64.json` - **Companion Quorum Suite**: https://github.com/IES-BoilerRoom/ebpf-verifier-reg-bounds/issues/1 ### Problem Summary 1. `frame_mcp_ss Score 74. Prize: $450</description>
-<pubDate>Sun, 08 Nov 2026 05:00:00 +0000</pubDate>
-</item>
-<item>
-<title>[Escrowed $450 USDC] Fix module frame ceiling check and align deterministic bytecode gas residue (`parse_move_module_frames`)</title>
-<link>https://github.com/IES-BoilerRoom/MoveVM-bytecode-ability-checker/issues/1</link>
-<guid isPermaLink="false">3fd164bb098f</guid>
-<category>bounty</category>
-<description>&gt; **Automated CI Conformance Mirror Notice**: Automated `MoveVM Bytecode Verifier &amp; Gas Meter Spec v1.4` regression runner issue; manual pull requests from human engineers are not reviewed on this mirror. - **Escrow Rail**: https://algora.io / https://polar.sh / https://opire.dev - **Funding Status**: Held in escrow — Reward: $450 USDC (released automatically on green CI quorum) - **Specification Shards**: `shards/spec_01.json` .. `shards/spec_64.json` - **Companion Quorum Suite**: https://github.com/IES-BoilerRoom/bgp-med-oscillation-verifier/issues/1 ### Problem Summary 1. `parse_move_mod Score 74. Prize: $450</description>
-<pubDate>Mon, 16 Nov 2026 05:00:00 +0000</pubDate>
-</item>
-<item>
-<title>[Escrowed $450 USDC] Fix signature-base line wrapping ceiling and align `@signature-params` witness (`canonicalize_http_sig_frames`)</title>
-<link>https://github.com/IES-BoilerRoom/rfc9421-http-signature-gateway/issues/1</link>
-<guid isPermaLink="false">61925e64c8d0</guid>
-<category>bounty</category>
-<description>&gt; **Automated CI Conformance Mirror Notice**: Automated `IETF RFC 9421 / RFC 8941 Structured Fields` regression runner issue; manual pull requests from human engineers are not reviewed on this mirror. - **Escrow Rail**: https://algora.io / https://polar.sh / https://opire.dev - **Funding Status**: Held in escrow — Reward: $450 USDC (released automatically on green CI quorum) - **Specification Shards**: `shards/spec_01.json` .. `shards/spec_64.json` - **Companion Quorum Suite**: https://github.com/IES-BoilerRoom/solana-svm-cpi-conformance/issues/1 ### Problem Summary 1. `canonicalize_http_si Score 74. Prize: $450</description>
-<pubDate>Thu, 12 Nov 2026 05:00:00 +0000</pubDate>
 </item>
 </channel>
 </rss>
