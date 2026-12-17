@@ -1,0 +1,670 @@
+{
+ "generated": "2026-12-17",
+ "source": "NASA OSDR; metadata from osdr-atlas catalog/osdr_studies.csv, file counts from OSDR file listings on 2026-12-17",
+ "note": "has_chlorophyll/has_phenotype/has_imaging are keyword flags from the catalog and need manual review",
+ "studies": [
+  {
+   "osd_id": "OSD-22",
+   "title": "Root transcriptome remodeling of Arabidopsis in response to high levels of magnesium sulfate",
+   "organism": "Arabidopsis thaliana",
+   "flight_or_ground": "Ground",
+   "project_type": "Ground Study",
+   "mission": null,
+   "flight_program": null,
+   "assays": [
+    "DNA microarray"
+   ],
+   "tissue": [
+    "Plant Roots"
+   ],
+   "factors": [
+    "soil environment exposure",
+    "Time",
+    "Genotype"
+   ],
+   "has_chlorophyll": false,
+   "has_phenotype": true,
+   "has_imaging": false,
+   "file_count": 31,
+   "total_size_bytes": 286566040,
+   "file_categories": {
+    "Study Metadata Files": 1,
+    "GeneLab Processed Microarray Data Files": 10,
+    "Microarray Data Files": 20
+   },
+   "measurement_extracts": [],
+   "url": "https://osdr.nasa.gov/bio/repo/data/studies/OSD-22"
+  },
+  {
+   "osd_id": "OSD-46",
+   "title": "Gamma radiation and HZE treatment of seedlings in Arabidopsis",
+   "organism": "Arabidopsis thaliana",
+   "flight_or_ground": "Ground",
+   "project_type": "Ground Study",
+   "mission": null,
+   "flight_program": null,
+   "assays": [
+    "DNA microarray"
+   ],
+   "tissue": [],
+   "factors": [
+    "Ionizing Radiation",
+    "Exposure Duration",
+    "Time of Sample Collection After Treatment",
+    "Genotype",
+    "Age",
+    "Absorbed Radiation Dose"
+   ],
+   "has_chlorophyll": false,
+   "has_phenotype": true,
+   "has_imaging": false,
+   "file_count": 56,
+   "total_size_bytes": 1733552272,
+   "file_categories": {
+    "Study Metadata Files": 1,
+    "GeneLab Processed Microarray Data Files": 11,
+    "Microarray Data Files": 44
+   },
+   "measurement_extracts": [],
+   "url": "https://osdr.nasa.gov/bio/repo/data/studies/OSD-46"
+  },
+  {
+   "osd_id": "OSD-120",
+   "title": "Genetic dissection of the Arabidopsis spaceflight transcriptome: Are some responses dispensable for the physiological adaptation of plants to spaceflight?",
+   "organism": "Arabidopsis thaliana",
+   "flight_or_ground": "Flight",
+   "project_type": "Spaceflight Study",
+   "mission": "SpaceX-3",
+   "flight_program": "International Space Station (ISS)",
+   "assays": [
+    "RNA Sequencing (RNA-Seq)",
+    "Photography"
+   ],
+   "tissue": [],
+   "factors": [
+    "Ecotype",
+    "Spaceflight",
+    "Treatment"
+   ],
+   "has_chlorophyll": false,
+   "has_phenotype": true,
+   "has_imaging": true,
+   "file_count": 851,
+   "total_size_bytes": 364101453397,
+   "file_categories": {
+    "Study Metadata Files": 1,
+    "GeneLab Processed RNA-Seq Files": 608,
+    "RNA-Seq": 36,
+    "Morphometric Photography": 204,
+    "Supplemental Materials": 2
+   },
+   "measurement_extracts": [],
+   "url": "https://osdr.nasa.gov/bio/repo/data/studies/OSD-120"
+  },
+  {
+   "osd_id": "OSD-121",
+   "title": "Biological Research in Canisters-16 (BRIC-16): Transcriptomics, Glycomics, and Morphometric photography.",
+   "organism": "Arabidopsis thaliana",
+   "flight_or_ground": "Flight",
+   "project_type": "Spaceflight Study",
+   "mission": "STS-131",
+   "flight_program": "STS-131",
+   "assays": [
+    "DNA microarray",
+    "Image analysis",
+    "ELISA"
+   ],
+   "tissue": [],
+   "factors": [
+    "Spaceflight"
+   ],
+   "has_chlorophyll": false,
+   "has_phenotype": true,
+   "has_imaging": true,
+   "file_count": 46,
+   "total_size_bytes": 401180237,
+   "file_categories": {
+    "Study Metadata Files": 1,
+    "GeneLab Processed Microarray Data Files": 11,
+    "Morphometric Photography": 6,
+    "Microarray Data Files": 6,
+    "Glycomics": 1,
+    "Supplemental Materials": 21
+   },
+   "measurement_extracts": [],
+   "url": "https://osdr.nasa.gov/bio/repo/data/studies/OSD-121"
+  },
+  {
+   "osd_id": "OSD-147",
+   "title": "Arg1 functions in the physiological adaptation of undifferentiated plant cells to spaceflight",
+   "organism": "Arabidopsis thaliana",
+   "flight_or_ground": "Flight",
+   "project_type": "Spaceflight Study",
+   "mission": "SpaceX-2",
+   "flight_program": "International Space Station (ISS)",
+   "assays": [
+    "DNA microarray"
+   ],
+   "tissue": [
+    "hypocotyl cell culture"
+   ],
+   "factors": [
+    "Spaceflight",
+    "Genotype"
+   ],
+   "has_chlorophyll": false,
+   "has_phenotype": true,
+   "has_imaging": false,
+   "file_count": 33,
+   "total_size_bytes": 462789948,
+   "file_categories": {
+    "GeneLab Processed Microarray Data Files": 11,
+    "Microarray Data Files": 21,
+    "Study Metadata Files": 1
+   },
+   "measurement_extracts": [],
+   "url": "https://osdr.nasa.gov/bio/repo/data/studies/OSD-147"
+  },
+  {
+   "osd_id": "OSD-205",
+   "title": "HSFA2 functions in the physiological adaptation of undifferentiated plant cells to spaceflight microgravity environment",
+   "organism": "Arabidopsis thaliana",
+   "flight_or_ground": "Flight",
+   "project_type": "Spaceflight Study",
+   "mission": "SpaceX-2",
+   "flight_program": "International Space Station (ISS)",
+   "assays": [
+    "DNA microarray"
+   ],
+   "tissue": [],
+   "factors": [
+    "Spaceflight",
+    "Genotype"
+   ],
+   "has_chlorophyll": false,
+   "has_phenotype": true,
+   "has_imaging": false,
+   "file_count": 44,
+   "total_size_bytes": 418653291,
+   "file_categories": {
+    "GeneLab Processed Microarray Data Files": 11,
+    "Microarray Data Files": 32,
+    "Study Metadata Files": 1
+   },
+   "measurement_extracts": [],
+   "url": "https://osdr.nasa.gov/bio/repo/data/studies/OSD-205"
+  },
+  {
+   "osd_id": "OSD-210",
+   "title": "Approaches for Surveying Cosmic Radiation Damage in Large Populations of Arabidopsis thaliana Seeds \u2013 Antarctic Balloons and Particle Beams",
+   "organism": "Arabidopsis thaliana",
+   "flight_or_ground": "High Altitude",
+   "project_type": "High Altitude Study",
+   "mission": null,
+   "flight_program": "Cosmic Ray Exposure Sequencing Science (CRESS)",
+   "assays": [
+    "nucleotide sequencing"
+   ],
+   "tissue": [],
+   "factors": [
+    "Ionizing Radiation Categorized by Source",
+    "Genotype",
+    "Ionizing Radiation"
+   ],
+   "has_chlorophyll": false,
+   "has_phenotype": true,
+   "has_imaging": false,
+   "file_count": 6,
+   "total_size_bytes": 2070076335,
+   "file_categories": {
+    "Study Metadata Files": 1,
+    "Whole Genome Sequencing Data": 5
+   },
+   "measurement_extracts": [],
+   "url": "https://osdr.nasa.gov/bio/repo/data/studies/OSD-210"
+  },
+  {
+   "osd_id": "OSD-218",
+   "title": "Plant development on ISS differs from the development on the ground and is influenced by the genetic background",
+   "organism": "Arabidopsis thaliana",
+   "flight_or_ground": "Flight",
+   "project_type": "Spaceflight Study",
+   "mission": "SpaceX-5",
+   "flight_program": "International Space Station (ISS)",
+   "assays": [
+    "RNA Sequencing (RNA-Seq)"
+   ],
+   "tissue": [],
+   "factors": [
+    "Age",
+    "Spaceflight",
+    "Cultivar"
+   ],
+   "has_chlorophyll": true,
+   "has_phenotype": true,
+   "has_imaging": false,
+   "file_count": 652,
+   "total_size_bytes": 430290408716,
+   "file_categories": {
+    "Study Metadata Files": 1,
+    "GeneLab Processed RNA-Seq Files": 544,
+    "RNA-Seq": 107
+   },
+   "measurement_extracts": [],
+   "url": "https://osdr.nasa.gov/bio/repo/data/studies/OSD-218"
+  },
+  {
+   "osd_id": "OSD-251",
+   "title": "RNAseq analysis of the response of Arabidopsis thaliana to fractional gravity under blue-light stimulation during spaceflight",
+   "organism": "Arabidopsis thaliana",
+   "flight_or_ground": "Flight",
+   "project_type": "Spaceflight Study",
+   "mission": "SpaceX-2  SpaceX-4",
+   "flight_program": "International Space Station (ISS)",
+   "assays": [
+    "RNA Sequencing (RNA-Seq)"
+   ],
+   "tissue": [
+    "Seedlings"
+   ],
+   "factors": [
+    "Spaceflight",
+    "Altered Gravity"
+   ],
+   "has_chlorophyll": false,
+   "has_phenotype": true,
+   "has_imaging": false,
+   "file_count": 393,
+   "total_size_bytes": 389469900786,
+   "file_categories": {
+    "Study Metadata Files": 1,
+    "RNA-Seq": 40,
+    "GeneLab Processed RNA-Seq Files": 352
+   },
+   "measurement_extracts": [],
+   "url": "https://osdr.nasa.gov/bio/repo/data/studies/OSD-251"
+  },
+  {
+   "osd_id": "OSD-321",
+   "title": "Relevance of Unfolded Protein Response to Spaceflight-Induced Transcriptional Reprogramming in Arabidopsis",
+   "organism": "Arabidopsis thaliana",
+   "flight_or_ground": "Flight",
+   "project_type": "Spaceflight Study",
+   "mission": "SpaceX-12",
+   "flight_program": "International Space Station (ISS)",
+   "assays": [
+    "RNA Sequencing (RNA-Seq)"
+   ],
+   "tissue": [
+    "Seedlings"
+   ],
+   "factors": [
+    "Spaceflight",
+    "Genotype"
+   ],
+   "has_chlorophyll": false,
+   "has_phenotype": true,
+   "has_imaging": false,
+   "file_count": 604,
+   "total_size_bytes": 212181412034,
+   "file_categories": {
+    "Study Metadata Files": 1,
+    "RNA-Seq": 45,
+    "GeneLab Processed RNA-Seq Files": 558
+   },
+   "measurement_extracts": [],
+   "url": "https://osdr.nasa.gov/bio/repo/data/studies/OSD-321"
+  },
+  {
+   "osd_id": "OSD-346",
+   "title": "RNAseq analysis of the response of Arabidopsis thaliana phytochrome mutants (PhyA, PhyB) to fractional gravity under blue-light stimulation during spaceflight",
+   "organism": "Arabidopsis thaliana",
+   "flight_or_ground": "Flight",
+   "project_type": "Spaceflight Study",
+   "mission": "SpaceX-2",
+   "flight_program": "International Space Station (ISS)",
+   "assays": [
+    "RNA Sequencing (RNA-Seq)"
+   ],
+   "tissue": [],
+   "factors": [
+    "Genotype",
+    "Spaceflight",
+    "Altered Gravity",
+    "Treatment"
+   ],
+   "has_chlorophyll": false,
+   "has_phenotype": true,
+   "has_imaging": false,
+   "file_count": 683,
+   "total_size_bytes": 1591113390316,
+   "file_categories": {
+    "Study Metadata Files": 1,
+    "GeneLab Processed RNA-Seq Files": 609,
+    "RNA-Seq": 73
+   },
+   "measurement_extracts": [],
+   "url": "https://osdr.nasa.gov/bio/repo/data/studies/OSD-346"
+  },
+  {
+   "osd_id": "OSD-476",
+   "title": "Plants grown in Apollo lunar regolith present stress-associated transcriptomes that inform prospects for lunar exploration",
+   "organism": "Arabidopsis thaliana",
+   "flight_or_ground": "Ground",
+   "project_type": "Ground Study",
+   "mission": null,
+   "flight_program": null,
+   "assays": [
+    "RNA Sequencing (RNA-Seq)",
+    "Image analysis"
+   ],
+   "tissue": [
+    "aboveground biomass"
+   ],
+   "factors": [
+    "Treatment"
+   ],
+   "has_chlorophyll": false,
+   "has_phenotype": true,
+   "has_imaging": true,
+   "file_count": 457,
+   "total_size_bytes": 839406297882,
+   "file_categories": {
+    "Study Metadata Files": 1,
+    "GeneLab Processed RNA-Seq Files": 349,
+    "RNA-Seq": 41,
+    "Supplemental Materials": 1,
+    "Morphometric Photography": 65
+   },
+   "measurement_extracts": [],
+   "url": "https://osdr.nasa.gov/bio/repo/data/studies/OSD-476"
+  },
+  {
+   "osd_id": "OSD-518",
+   "title": "Opposing influences of TAC1 and LAZY1 on Lateral Shoot Orientation in Arabidopsis",
+   "organism": "Arabidopsis thaliana",
+   "flight_or_ground": "Ground",
+   "project_type": "Ground Study",
+   "mission": null,
+   "flight_program": null,
+   "assays": [
+    "RNA Sequencing (RNA-Seq)"
+   ],
+   "tissue": [],
+   "factors": [
+    "Genotype",
+    "Treatment"
+   ],
+   "has_chlorophyll": false,
+   "has_phenotype": true,
+   "has_imaging": false,
+   "file_count": 304,
+   "total_size_bytes": 92861936740,
+   "file_categories": {
+    "Study Metadata Files": 1,
+    "GeneLab Processed RNA-Seq Files": 281,
+    "RNA-Seq": 22
+   },
+   "measurement_extracts": [],
+   "url": "https://osdr.nasa.gov/bio/repo/data/studies/OSD-518"
+  },
+  {
+   "osd_id": "OSD-522",
+   "title": "Integrative Transcriptomics and Proteomics Profiling of Arabidopsis thaliana Elucidates Novel Mechanisms Underlying Spaceflight Adaptation",
+   "organism": "Arabidopsis thaliana",
+   "flight_or_ground": "Flight",
+   "project_type": "Spaceflight Study",
+   "mission": "SpaceX-13  SpaceX-14",
+   "flight_program": "International Space Station (ISS)",
+   "assays": [
+    "mass spectrometry",
+    "RNA Sequencing (RNA-Seq)"
+   ],
+   "tissue": [],
+   "factors": [
+    "Organism Part",
+    "Spaceflight"
+   ],
+   "has_chlorophyll": true,
+   "has_phenotype": true,
+   "has_imaging": false,
+   "file_count": 274,
+   "total_size_bytes": 603079128948,
+   "file_categories": {
+    "Study Metadata Files": 1,
+    "GeneLab Processed RNA-Seq Files": 216,
+    "RNA-Seq": 25,
+    "Proteomics Data Files": 32
+   },
+   "measurement_extracts": [],
+   "url": "https://osdr.nasa.gov/bio/repo/data/studies/OSD-522"
+  },
+  {
+   "osd_id": "OSD-565",
+   "title": "Utilizing the KSC Fixation Tube to Conduct Human-Tended Plant Biology Experiments on a Suborbital Spaceflight",
+   "organism": "Arabidopsis thaliana",
+   "flight_or_ground": "Ground",
+   "project_type": "Ground Study",
+   "mission": null,
+   "flight_program": null,
+   "assays": [
+    "RNA Sequencing (RNA-Seq)"
+   ],
+   "tissue": [],
+   "factors": [
+    "Treatment",
+    "Organism Part",
+    "Microgravity Simulation"
+   ],
+   "has_chlorophyll": true,
+   "has_phenotype": false,
+   "has_imaging": false,
+   "file_count": 605,
+   "total_size_bytes": 1671019704044,
+   "file_categories": {
+    "Study Metadata Files": 1,
+    "GeneLab Processed RNA-Seq Files": 513,
+    "RNA-Seq": 91
+   },
+   "measurement_extracts": [],
+   "url": "https://osdr.nasa.gov/bio/repo/data/studies/OSD-565"
+  },
+  {
+   "osd_id": "OSD-622",
+   "title": "Microgravity effects on leaf morphology, cell structure, carbon metabolism and mRNA expression of dwarf wheat",
+   "organism": "Triticum aestivum",
+   "flight_or_ground": "Flight",
+   "project_type": "Spaceflight Study",
+   "mission": "STS-110",
+   "flight_program": "International Space Station (ISS)",
+   "assays": [
+    "DNA microarray"
+   ],
+   "tissue": [],
+   "factors": [
+    "Spaceflight",
+    "Age at sample harvest",
+    "Gravity environment at imbibition",
+    "duration"
+   ],
+   "has_chlorophyll": true,
+   "has_phenotype": true,
+   "has_imaging": true,
+   "file_count": 9,
+   "total_size_bytes": 27718256,
+   "file_categories": {
+    "Study Metadata Files": 1,
+    "Microarray Data Files": 8
+   },
+   "measurement_extracts": [],
+   "url": "https://osdr.nasa.gov/bio/repo/data/studies/OSD-622"
+  },
+  {
+   "osd_id": "OSD-624",
+   "title": "Arabidopsis transcriptome in Virgin Galactic human-tended suborbital spaceflight",
+   "organism": "Arabidopsis thaliana",
+   "flight_or_ground": "High Altitude",
+   "project_type": "High Altitude Study",
+   "mission": "Unity 22",
+   "flight_program": "Virgin Galactic SpaceShipTwo",
+   "assays": [
+    "RNA Sequencing (RNA-Seq)"
+   ],
+   "tissue": [],
+   "factors": [
+    "Time",
+    "Altered Gravity",
+    "Organism Part"
+   ],
+   "has_chlorophyll": false,
+   "has_phenotype": true,
+   "has_imaging": false,
+   "file_count": 674,
+   "total_size_bytes": 1767069185295,
+   "file_categories": {
+    "Study Metadata Files": 1,
+    "GeneLab Processed RNA-Seq Files": 600,
+    "RNA-Seq": 73
+   },
+   "measurement_extracts": [],
+   "url": "https://osdr.nasa.gov/bio/repo/data/studies/OSD-624"
+  },
+  {
+   "osd_id": "OSD-678",
+   "title": "Light has a principal role in the Arabidopsis transcriptomic response to the spaceflight environment",
+   "organism": "Arabidopsis thaliana",
+   "flight_or_ground": "Flight",
+   "project_type": "Spaceflight Study",
+   "mission": "SpaceX-3",
+   "flight_program": "ISS National Laboratory",
+   "assays": [
+    "RNA Sequencing (RNA-Seq)"
+   ],
+   "tissue": [],
+   "factors": [
+    "Spaceflight",
+    "Ecotype",
+    "Treatment",
+    "Genotype"
+   ],
+   "has_chlorophyll": false,
+   "has_phenotype": true,
+   "has_imaging": false,
+   "file_count": 682,
+   "total_size_bytes": 1620239622233,
+   "file_categories": {
+    "Study Metadata Files": 1,
+    "GeneLab Processed RNA-Seq Files": 608,
+    "RNA-Seq": 73
+   },
+   "measurement_extracts": [],
+   "url": "https://osdr.nasa.gov/bio/repo/data/studies/OSD-678"
+  },
+  {
+   "osd_id": "OSD-750",
+   "title": "Effects of Lunar Regolith Simulant on Potato Growth, Nutrition, and Gene Expression",
+   "organism": "Solanum tuberosum",
+   "flight_or_ground": "Ground",
+   "project_type": "Ground Study",
+   "mission": null,
+   "flight_program": null,
+   "assays": [
+    "RNA Sequencing (RNA-Seq)",
+    "Plant Material Biomass",
+    "Chlorophyll Fluorescence",
+    "mass spectrometry",
+    "3D Multispectral Imaging"
+   ],
+   "tissue": [],
+   "factors": [
+    "Treatment",
+    "Growth Medium Type",
+    "Compost Percent",
+    "Vermicompost non-autoclaved",
+    "Vermicompost autoclaved"
+   ],
+   "has_chlorophyll": true,
+   "has_phenotype": true,
+   "has_imaging": true,
+   "file_count": 63,
+   "total_size_bytes": 60705110260,
+   "file_categories": {
+    "Study Metadata Files": 1,
+    "GeneLab Processed RNA-Seq Files": 1,
+    "RNA-Seq": 41,
+    "photosynthesis": 3,
+    "plant growth": 4,
+    "Supplemental Materials": 6,
+    "Multispectral Image Analysis": 5,
+    "Metabolomics Data Files": 2
+   },
+   "measurement_extracts": [
+    "osd750_chlorophyll_fluorescence.csv",
+    "osd750_plant_growth.csv",
+    "osd750_exp2_tuber_mass.csv",
+    "osd750_multispectral_daily.csv"
+   ],
+   "url": "https://osdr.nasa.gov/bio/repo/data/studies/OSD-750"
+  },
+  {
+   "osd_id": "OSD-767",
+   "title": "Stress and light spectral quality influence the transcriptome of a tomato crop on the International Space Station",
+   "organism": "Solanum lycopersicum",
+   "flight_or_ground": "Flight",
+   "project_type": "Spaceflight Study",
+   "mission": "SpaceX-26",
+   "flight_program": "International Space Station (ISS)",
+   "assays": [
+    "RNA Sequencing (RNA-Seq)"
+   ],
+   "tissue": [],
+   "factors": [
+    "Spaceflight",
+    "light regimen",
+    "Organism Part"
+   ],
+   "has_chlorophyll": false,
+   "has_phenotype": true,
+   "has_imaging": false,
+   "file_count": 638,
+   "total_size_bytes": 599441494975,
+   "file_categories": {
+    "Study Metadata Files": 1,
+    "GeneLab Processed RNA-Seq Files": 563,
+    "RNA-Seq": 74
+   },
+   "measurement_extracts": [],
+   "url": "https://osdr.nasa.gov/bio/repo/data/studies/OSD-767"
+  },
+  {
+   "osd_id": "OSD-971",
+   "title": "Genetic alterations of the putrescine metabolic pathway attenuate plant responses to spaceflight",
+   "organism": "Arabidopsis thaliana",
+   "flight_or_ground": "Flight",
+   "project_type": "Spaceflight Study",
+   "mission": "SpaceX-23",
+   "flight_program": "International Space Station (ISS)",
+   "assays": [
+    "RNA Sequencing (RNA-Seq)"
+   ],
+   "tissue": [],
+   "factors": [
+    "Spaceflight",
+    "Organism Part",
+    "Genotype"
+   ],
+   "has_chlorophyll": true,
+   "has_phenotype": true,
+   "has_imaging": false,
+   "file_count": 147,
+   "total_size_bytes": 178940567304,
+   "file_categories": {
+    "Study Metadata Files": 1,
+    "RNA-Seq": 145,
+    "GeneLab Processed RNA-Seq Files": 1
+   },
+   "measurement_extracts": [],
+   "url": "https://osdr.nasa.gov/bio/repo/data/studies/OSD-971"
+  }
+ ]
+}
