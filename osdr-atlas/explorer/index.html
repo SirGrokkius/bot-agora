@@ -51,7 +51,7 @@ footer{max-width:1200px;margin:20px auto 40px;padding:16px 20px;border-top:1px s
  <div class="card"><b>Experiment 2 tuber mass by treatment</b><div class="note">59 days after planting. Mean tuber mass (g), with the standard error, plus individual replicates.</div><div id="cTub"></div></div>
  <div class="card"><b>Canopy greenness over time (3D multispectral imaging)</b><div class="note">Daily mean NDVI by treatment. <select id="mMetric"><option value="ndvi_average_mean">NDVI</option><option value="greenness_average_mean">Greenness</option><option value="psri_average_mean">PSRI (senescence)</option><option value="digital_biomass_mm3_mean">Digital biomass (mm³)</option></select></div><div id="cMs"></div><div class="legend" id="lMs"></div></div>
 </div>
-<div class="card" id="obs"><b>Early observations (descriptive, not statistical tests)</b><ul id="obsList" class="note"></ul></div>
+<div class="card" id="obs"><b>Observations</b><div class="note">Group codes decoded from the OSD-750 metadata: ADK = Adkins-series sandy soil (Oregon), the terrestrial reference; LMS = LMS-1E lunar mare simulant; compost = vermicompost, % by volume. In the multispectral chart, Control-sand-100/85/70 = Adkins soil with 0/15/30% compost, and Regolith-100/85/70 = LMS-1E with 0/15/30% compost. Experiment 2 codes: JSC = JSC-1A, LHS = LHS-1E, NUW = NUW-LHT-5M, OPR = OPRH4W30, each with 5% vermicompost.</div><ul id="obsList" class="note"></ul></div>
 </main>
 <footer>
 <p>Data are courtesy of the NASA Open Science Data Repository (<a href="https://osdr.nasa.gov/bio/repo">https://osdr.nasa.gov/bio/repo</a>). Please cite OSDR as its FAQ requests: Gebre S G, Scott R T, Saravia-Butler A M, Lopez D K, Sanders L M, and Costes S V, (2024). "NASA Open Science Data Repository: Open Science for Life in Space." Nucleic Acids Research, 53(D1): D1697-D1710. <a href="https://doi.org/10.1093/nar/gkae1116">https://doi.org/10.1093/nar/gkae1116</a>. Cite individual datasets with the citation given on each OSDR study page. OSDR data remains subject to the OSDR Terms and Conditions.</p>
@@ -118,11 +118,12 @@ function lines(el,xs,series,ylabel){
 const legend=(el,series)=>el.innerHTML=series.map(s=>'<span><i class="sw" style="background:'+s.color+'"></i>'+esc(s.name)+'</span>').join('');
 function stat(rows,key){const a=rows.map(r=>num(r[key])).filter(v=>v!=null);return a.length?{m:mean(a),e:se(a),n:a.length}:null}
 
+const SOIL_NAMES={ADK:'Adkins sandy soil (reference)',LMS:'LMS-1E lunar mare simulant'};
 async function loadOSD750(){
  const get=async f=>csv(await getText(f));
  const [chl,gro,tub,ms]=await Promise.all(['osd750_chlorophyll_fluorescence.csv','osd750_plant_growth.csv','osd750_exp2_tuber_mass.csv','osd750_multispectral_daily.csv'].map(get));
  const soils=[...new Set(gro.map(r=>r.soil))].sort(), comps=[...new Set(gro.map(r=>+r.compost_percent))].sort((a,b)=>a-b);
- const soilSeries=soils.map((s,i)=>({name:s+' soil',color:PAL[i]}));
+ const soilSeries=soils.map((s,i)=>({name:SOIL_NAMES[s]||s,color:PAL[i]}));
  groupedBars($('#cGrowth'),comps.map(c=>({label:c+'% compost',vals:soils.map(s=>stat(gro.filter(r=>r.soil==s&&+r.compost_percent==c),'total_wet_biomass_g'))})),soilSeries,{ylabel:'total wet biomass (g)',xlabel:'compost share of growth medium'});
  legend($('#lGrowth'),soilSeries);
  // chlorophyll: two metrics, normalized? show SPAD on left group, phi2 separately -> use grouped by compost with soil series for SPAD; phi2 in tooltip
@@ -140,11 +141,12 @@ async function loadOSD750(){
  const tb=t=>stat(tub.filter(r=>r.treatment==t),'tuber_mass_g').m.toFixed(1);
  const last=dates[dates.length-1],msv=t=>{const r=ms.find(x=>x.treatment==t&&x.date==last);return r};
  $('#obsList').innerHTML=[
-  'Experiment 1 harvest: LMS plants at 0% compost averaged '+g('LMS',0,'total_wet_biomass_g')+' g total wet biomass, versus '+g('ADK',0,'total_wet_biomass_g')+' g for ADK. At 30% compost LMS reached '+g('LMS',30,'total_wet_biomass_g')+' g, close to ADK at '+g('ADK',30,'total_wet_biomass_g')+' g. Compost share appears to matter much more for LMS.',
-  'Tuber biomass moved the same way: LMS '+g('LMS',0,'total_tuber_wet_biomass_g')+' g at 0% compost and '+g('LMS',30,'total_tuber_wet_biomass_g')+' g at 30%.',
-  'Experiment 2: mean tuber mass was '+tb('ADK')+' g for ADK and '+tb('NUW')+' g for NUW, while LMS, OPR, JSC and LHS clustered around 13–14 g.',
+  'Experiment 1 harvest: LMS-1E plants at 0% compost averaged '+g('LMS',0,'total_wet_biomass_g')+' g total wet biomass, versus '+g('ADK',0,'total_wet_biomass_g')+' g for Adkins soil. At 30% compost LMS-1E reached '+g('LMS',30,'total_wet_biomass_g')+' g, close to Adkins soil at '+g('ADK',30,'total_wet_biomass_g')+' g. Compost share appears to matter much more for LMS-1E.',
+  'Tuber biomass moved the same way: LMS-1E '+g('LMS',0,'total_tuber_wet_biomass_g')+' g at 0% compost and '+g('LMS',30,'total_tuber_wet_biomass_g')+' g at 30%.',
+  'Experiment 2: mean tuber mass was '+tb('ADK')+' g for Adkins soil and '+tb('NUW')+' g for NUW, while LMS, OPR, JSC and LHS clustered around 13–14 g.',
   'Multispectral imaging: on '+last+', digital biomass was '+(msv('Regolith-70')?(+msv('Regolith-70').digital_biomass_mm3_mean/1e6).toFixed(2):'—')+' million mm³ for Regolith-70 versus '+(msv('Control-Sand-70')?(+msv('Control-Sand-70').digital_biomass_mm3_mean/1e6).toFixed(2):'—')+' million mm³ for Control-Sand-70.',
-  'Replicate counts are small (3–6 plants per group), so these are leads to test, not conclusions. The soil codes (ADK, LMS, and so on) are shown as OSDR records them.'
+  'Statistics (Experiment 1 total wet biomass): one-way ANOVA across the 6 groups F(5,21) = 9.85, p = 5.9e-5; Kruskal-Wallis H(5) = 13.75, p = 0.017; soil x compost interaction F(2,21) = 9.76, p = 0.001. LMS-1E rose from 9.3 g at 0% compost to 26.6 g at 30% (Tukey p = 0.0002, Hedges g = 4.4), while Adkins soil barely changed with compost.',
+  'Limits: only 3–6 plants per group, a ground greenhouse study with one simulant and one cultivar, and compost also dilutes the simulant, so these are strong leads, not final conclusions. Full write-up: <a href="https://github.com/SirGrokkius/bot-agora/blob/main/osdr-atlas/findings/osd-750-compost.md">osdr-atlas/findings/osd-750-compost.md</a>.'
  ].map(x=>'<li>'+x+'</li>').join('');
 }
 loadStudies().catch(e=>{$('#count').textContent='Could not load data/plant_studies.json: '+e});
